@@ -1,0 +1,148 @@
+corrplot 0.95 loaded=== S_07 Correlation & Regression Analysis ===
+Run timestamp: 2026-12-20 00:49:15 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Plots directory : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_S07 
+
+Total rows: 10 | Complete cases for factors: 9 
+Factor columns: productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+
+Pearson Correlation (productivity vs Sensitivity): 0.4781237 
+
+--- Correlation Matrix (All Complete Cases) ---
+                                           productivity Work_effectively
+productivity                                     1.0000          -0.6345
+Work_effectively                                -0.6345           1.0000
+performance_decrease_under_thermal_and_Air       0.9491          -0.6949
+Sensitivity                                      0.4781          -0.6612
+performance_decrease_under_noise_and_light       0.8715          -0.6922
+Combined_Effect_of_Air_thermal_noise_light       0.9443          -0.6766
+                                           performance_decrease_under_thermal_and_Air Sensitivity
+productivity                                                                   0.9491      0.4781
+Work_effectively                                                              -0.6949     -0.6612
+performance_decrease_under_thermal_and_Air                                     1.0000      0.3450
+Sensitivity                                                                    0.3450      1.0000
+performance_decrease_under_noise_and_light                                     0.9621      0.1828
+Combined_Effect_of_Air_thermal_noise_light                                     0.9472      0.4536
+                                           performance_decrease_under_noise_and_light
+productivity                                                                   0.8715
+Work_effectively                                                              -0.6922
+performance_decrease_under_thermal_and_Air                                     0.9621
+Sensitivity                                                                    0.1828
+performance_decrease_under_noise_and_light                                     1.0000
+Combined_Effect_of_Air_thermal_noise_light                                     0.8613
+                                           Combined_Effect_of_Air_thermal_noise_light
+productivity                                                                   0.9443
+Work_effectively                                                              -0.6766
+performance_decrease_under_thermal_and_Air                                     0.9472
+Sensitivity                                                                    0.4536
+performance_decrease_under_noise_and_light                                     0.8613
+Combined_Effect_of_Air_thermal_noise_light                                     1.0000
+--- Linear Model (All Complete Cases) ---
+
+Call:
+lm(formula = performance_decrease_under_thermal_and_Air ~ Combined_Effect_of_Air_thermal_noise_light, 
+    data = noNAData)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.57727 -0.12549 -0.04091  0.19572  0.48149 
+
+Coefficients:
+                                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                                0.008882   0.112385   0.079 0.939218    
+Combined_Effect_of_Air_thermal_noise_light 1.465571   0.187432   7.819 0.000105 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.3308 on 7 degrees of freedom
+Multiple R-squared:  0.8973,	Adjusted R-squared:  0.8826 
+F-statistic: 61.14 on 1 and 7 DF,  p-value: 0.0001054
+
+Slope (a): 1.465571 
+Intercept (b): 0.008882162 
+`geom_smooth()` using formula = 'y ~ x'
+
+--- Outlier Detection (1.5 * IQR of residuals) ---
+Error range: -0.5772651 to 0.4814864 
+IQR: 0.3212122 | Threshold: 0.4818182 
+Number of outliers: 1 
+Maximum absolute residual: 0.5772651 
+Variance of residuals: 0.09574787 
+SD of residuals: 0.3094315 
+`geom_smooth()` using formula = 'y ~ x'
+
+--- Linear Model (Outliers Removed) ---
+
+Call:
+lm(formula = performance_decrease_under_thermal_and_Air ~ Combined_Effect_of_Air_thermal_noise_light, 
+    data = clean_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.30989 -0.17011 -0.03809  0.14656  0.40408 
+
+Coefficients:
+                                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                                 0.08321    0.09199   0.905    0.401    
+Combined_Effect_of_Air_thermal_noise_light  1.48278    0.14467  10.250 5.03e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.255 on 6 degrees of freedom
+Multiple R-squared:  0.946,	Adjusted R-squared:  0.937 
+F-statistic: 105.1 on 1 and 6 DF,  p-value: 5.031e-05
+
+Clean Slope (a): 1.482785 
+Clean Intercept (b): 0.08321254 
+Clean Error range: -0.3098889 to 0.4040833 
+Clean Max abs residual: 0.4040833 
+Clean Variance of residuals: 0.05573898 
+Clean SD of residuals: 0.2360911 
+Clean SSE: 0.3901729 
+`geom_smooth()` using formula = 'y ~ x'
+
+--- Correlation Matrix (Outliers Removed) ---
+                                           productivity Work_effectively
+productivity                                     1.0000          -0.6802
+Work_effectively                                -0.6802           1.0000
+performance_decrease_under_thermal_and_Air       0.9688          -0.6850
+Sensitivity                                      0.4834          -0.7857
+performance_decrease_under_noise_and_light       0.9547          -0.6486
+Combined_Effect_of_Air_thermal_noise_light       0.9446          -0.7349
+                                           performance_decrease_under_thermal_and_Air Sensitivity
+productivity                                                                   0.9688      0.4834
+Work_effectively                                                              -0.6850     -0.7857
+performance_decrease_under_thermal_and_Air                                     1.0000      0.3944
+Sensitivity                                                                    0.3944      1.0000
+performance_decrease_under_noise_and_light                                     0.9845      0.2875
+Combined_Effect_of_Air_thermal_noise_light                                     0.9726      0.4534
+                                           performance_decrease_under_noise_and_light
+productivity                                                                   0.9547
+Work_effectively                                                              -0.6486
+performance_decrease_under_thermal_and_Air                                     0.9845
+Sensitivity                                                                    0.2875
+performance_decrease_under_noise_and_light                                     1.0000
+Combined_Effect_of_Air_thermal_noise_light                                     0.9558
+                                           Combined_Effect_of_Air_thermal_noise_light
+productivity                                                                   0.9446
+Work_effectively                                                              -0.7349
+performance_decrease_under_thermal_and_Air                                     0.9726
+Sensitivity                                                                    0.4534
+performance_decrease_under_noise_and_light                                     0.9558
+Combined_Effect_of_Air_thermal_noise_light                                     1.0000
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+
+Saved PDF : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_07_regression_plots.pdf 
+Saved PNGs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_S07 
+Saved TXT : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_07_regression_summary.txt 
+Saved CSVs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Files written (S_07 + plots):
+[1] "S_07_correlation_matrix_clean.csv"    "S_07_correlation_matrix_raw.csv"     
+[3] "S_07_model_comparison.csv"            "S_07_outliers.csv"                   
+[5] "S_07_regression_plots.pdf"            "S_07_regression_predictions_grid.csv"
+[7] "S_07_regression_summary.txt"         
+Warning message:
+In scan(file = file, what = what, sep = sep, quote = quote, dec = dec,  :
+  EOF within quoted string

@@ -1,0 +1,16 @@
+
+T04 ANCOVA demographic covariates - SUMMARY
+===========================================
+ Dataset    What_It_Tests                                                      N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric     Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                             Significant_Means                                                 
+ Continuous Adjusted main effect of each demographic covariate (nested F-test)   102          2             0                      2               0                    partial eta2           0.7776                1          Large                   productivity ~ height (partial eta2 = 1.000) Demographic explains outcome variance beyond the other five scores
+ Continuous Predictor x demographic interaction (nested F-test)                   12      0                 0                  0                   0                    Delta R2 (interaction) 0.0005            0.0614         Negligible              NA                                           Slopes differ across demographic groups                           
+
+Headline metrics
+================
+ Metric                                                 Value                                                                           
+ Outcomes x covariates                                  102                                                                             
+ Covariates with a group of n < 5                       102                                                                             
+ Interaction models with aliased (rank-deficient) terms 102                                                                             
+ Note                                                   Groups with very small n make dummy-variable tests fragile; see Small_Group_Flag
+
+Figure pages written: 6 

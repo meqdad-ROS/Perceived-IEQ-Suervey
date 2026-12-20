@@ -1,0 +1,386 @@
+=== S_03.1 Confirmatory Factor Analysis (Alternative Model) ===
+Run timestamp: 2026-12-19 23:08:30 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Plots directory : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_cfa_alternative 
+
+CFA complete cases: 211 | Variables: 22                                                                   
+
+--- Model Fit & Summary ---
+lavaan 0.6-21 ended normally after 57 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        56
+
+  Number of observations                           211
+
+Model Test User Model:
+                                                      
+  Test statistic                               601.876
+  Degrees of freedom                               154
+  P-value (Chi-square)                           0.000
+
+Model Test Baseline Model:
+
+  Test statistic                              2650.884
+  Degrees of freedom                               190
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.818
+  Tucker-Lewis Index (TLI)                       0.775
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)              -5355.585
+  Loglikelihood unrestricted model (H1)      -5054.647
+                                                      
+  Akaike (AIC)                               10823.170
+  Bayesian (BIC)                             11010.874
+  Sample-size adjusted Bayesian (SABIC)      10833.431
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.117
+  90 Percent confidence interval - lower         0.108
+  90 Percent confidence interval - upper         0.127
+  P-value H_0: RMSEA <= 0.050                    0.000
+  P-value H_0: RMSEA >= 0.080                    1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.089
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Expected
+  Information saturated (h1) model          Structured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  MR4 =~                                                                
+    D_r_qlty_ch___    1.000                               0.867    0.860
+    D_thrml_chn___    1.038    0.067   15.385    0.000    0.900    0.862
+    D_ns_chngs_d__    0.789    0.093    8.478    0.000    0.683    0.643
+    D_lghtng_ch___    0.925    0.099    9.374    0.000    0.801    0.750
+  MR2 =~                                                                
+    Wrk_ffc_______    1.000                               1.070    0.833
+    Wr_E__________    0.964    0.072   13.412    0.000    1.032    0.799
+    Wrk_ffc_______    1.137    0.072   15.698    0.000    1.217    0.902
+    Wrk_Effc______    0.999    0.076   13.138    0.000    1.069    0.787
+  MR1 =~                                                                
+    Prfrmnc_______    1.000                               0.638    0.629
+    D_ns_chngs_d__    0.307    0.125    2.456    0.014    0.196    0.184
+    D_lghtng_ch___    0.043    0.127    0.334    0.738    0.027    0.025
+    Hw____________    1.411    0.155    9.095    0.000    0.900    0.835
+    IEQ_mprvmnt_b_    0.825    0.114    7.224    0.000    0.526    0.596
+  MR3 =~                                                                
+    Snstv_t_r_qlt_    1.000                               0.840    0.767
+    Snstv_t_thrm__    1.081    0.094   11.450    0.000    0.907    0.801
+    Snstv_t_ns_sn_    0.971    0.095   10.208    0.000    0.815    0.717
+    Snstv_t_lght__    0.985    0.088   11.169    0.000    0.827    0.782
+    Prfrmnc_______    0.340    0.088    3.888    0.000    0.286    0.284
+  MR5 =~                                                                
+    Whn_th________    1.000                               1.072    1.000
+  MR6 =~                                                                
+    Infrmd_bt_IEQ_    1.000                               0.449    0.398
+    Prfrmnc_d_____    1.652    0.321    5.152    0.000    0.742    0.716
+    Prfrmn________    1.757    0.334    5.265    0.000    0.789    0.807
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  MR4 ~~                                                                
+    MR3               0.473    0.073    6.461    0.000    0.651    0.651
+    MR6               0.249    0.058    4.328    0.000    0.639    0.639
+    MR1               0.345    0.061    5.624    0.000    0.624    0.624
+  MR3 ~~                                                                
+    MR6               0.193    0.049    3.894    0.000    0.510    0.510
+  MR1 ~~                                                                
+    MR6               0.211    0.050    4.190    0.000    0.738    0.738
+  MR4 ~~                                                                
+    MR2               0.134    0.072    1.865    0.062    0.145    0.145
+    MR5               0.501    0.079    6.357    0.000    0.539    0.539
+  MR2 ~~                                                                
+    MR1              -0.040    0.056   -0.710    0.478   -0.058   -0.058
+    MR3               0.171    0.072    2.369    0.018    0.190    0.190
+    MR5              -0.030    0.083   -0.357    0.721   -0.026   -0.026
+    MR6               0.029    0.040    0.723    0.470    0.061    0.061
+  MR1 ~~                                                                
+    MR3               0.248    0.055    4.539    0.000    0.463    0.463
+    MR5               0.536    0.080    6.721    0.000    0.783    0.783
+  MR3 ~~                                                                
+    MR5               0.454    0.078    5.807    0.000    0.505    0.505
+  MR5 ~~                                                                
+    MR6               0.314    0.070    4.497    0.000    0.652    0.652
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .Whn_th________    0.000                               0.000    0.000
+   .D_r_qlty_ch___    0.263    0.038    6.917    0.000    0.263    0.260
+   .D_thrml_chn___    0.280    0.041    6.876    0.000    0.280    0.257
+   .D_ns_chngs_d__    0.458    0.051    8.935    0.000    0.458    0.405
+   .D_lghtng_ch___    0.470    0.055    8.602    0.000    0.470    0.412
+   .Wrk_ffc_______    0.505    0.065    7.763    0.000    0.505    0.306
+   .Wr_E__________    0.604    0.072    8.365    0.000    0.604    0.362
+   .Wrk_ffc_______    0.338    0.061    5.561    0.000    0.338    0.186
+   .Wrk_Effc______    0.701    0.082    8.518    0.000    0.701    0.380
+   .Prfrmnc_______    0.621    0.068    9.102    0.000    0.621    0.604
+   .Hw____________    0.352    0.062    5.709    0.000    0.352    0.303
+   .IEQ_mprvmnt_b_    0.503    0.054    9.296    0.000    0.503    0.645
+   .Snstv_t_r_qlt_    0.492    0.061    8.023    0.000    0.492    0.411
+   .Snstv_t_thrm__    0.458    0.062    7.444    0.000    0.458    0.358
+   .Snstv_t_ns_sn_    0.627    0.073    8.621    0.000    0.627    0.486
+   .Snstv_t_lght__    0.436    0.056    7.804    0.000    0.436    0.389
+   .Prfrmnc_______    0.927    0.091   10.137    0.000    0.927    0.919
+   .Infrmd_bt_IEQ_    1.069    0.109    9.830    0.000    1.069    0.841
+   .Prfrmnc_d_____    0.523    0.069    7.622    0.000    0.523    0.487
+   .Prfrmn________    0.333    0.060    5.540    0.000    0.333    0.348
+    MR4               0.751    0.099    7.553    0.000    1.000    1.000
+    MR2               1.146    0.159    7.215    0.000    1.000    1.000
+    MR1               0.407    0.086    4.745    0.000    1.000    1.000
+    MR3               0.705    0.113    6.242    0.000    1.000    1.000
+    MR5               1.149    0.112   10.271    0.000    1.000    1.000
+    MR6               0.202    0.074    2.728    0.006    1.000    1.000
+
+
+--- Parameter Estimates ---
+                                                                                lhs op
+1                                                                               MR4 =~
+2                                                                               MR4 =~
+3                                                                               MR4 =~
+4                                                                               MR4 =~
+5                                                                               MR2 =~
+6                                                                               MR2 =~
+7                                                                               MR2 =~
+8                                                                               MR2 =~
+9                                                                               MR1 =~
+10                                                                              MR1 =~
+11                                                                              MR1 =~
+12                                                                              MR1 =~
+13                                                                              MR1 =~
+14                                                                              MR3 =~
+15                                                                              MR3 =~
+16                                                                              MR3 =~
+17                                                                              MR3 =~
+18                                                                              MR3 =~
+19                                                                              MR5 =~
+20              When_thermal_lighting_discomfort_combined_how_does_this_impact_work ~~
+21                                                                              MR6 =~
+22                                                                              MR6 =~
+23                                                                              MR6 =~
+24                                                                              MR4 ~~
+25                                                                              MR4 ~~
+26                                                                              MR4 ~~
+27                                                                              MR3 ~~
+28                                                                              MR1 ~~
+29                              Do_air_quality_changes_directly_impact_productivity ~~
+30                                  Do_thermal_changes_directly_impact_productivity ~~
+31                                    Do_noise_changes_directly_impact_productivity ~~
+32                                 Do_lighting_changes_directly_impact_productivity ~~
+33                              Work_effectively_if_only_air_quality_is_not_optimal ~~
+34 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences ~~
+35                          Work_effectively_if_only_thermal_comfort_is_not_optimal ~~
+36                                    Work_Effective_even_if_noise_sound_isnt_ideal ~~
+37                      Performance_decrease_if_excessive_noise_or_complete_silence ~~
+38          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor ~~
+39                                               IEQ_improvement_boosts_performance ~~
+40                                                 Sensitive_to_air_quality_changes ~~
+41                                           Sensitive_to_thermal_condition_changes ~~
+42                                                 Sensitive_to_noise_sound_changes ~~
+43                                                 Sensitive_to_light_level_changes ~~
+44                            Performance_decrease_if_lighting_not_in_comfort_range ~~
+45                                                    Informed_about_IEQ_parameters ~~
+46                                      Performance_decrease_if_air_quality_is_poor ~~
+47                  Performance_decrease_if_thermal_conditions_not_in_comfort_range ~~
+48                                                                              MR4 ~~
+49                                                                              MR2 ~~
+50                                                                              MR1 ~~
+51                                                                              MR3 ~~
+52                                                                              MR5 ~~
+53                                                                              MR6 ~~
+54                                                                              MR4 ~~
+55                                                                              MR4 ~~
+56                                                                              MR2 ~~
+57                                                                              MR2 ~~
+58                                                                              MR2 ~~
+59                                                                              MR2 ~~
+60                                                                              MR1 ~~
+61                                                                              MR1 ~~
+62                                                                              MR3 ~~
+63                                                                              MR5 ~~
+                                                                                rhs    est    se      z
+1                               Do_air_quality_changes_directly_impact_productivity  1.000 0.000     NA
+2                                   Do_thermal_changes_directly_impact_productivity  1.038 0.067 15.385
+3                                     Do_noise_changes_directly_impact_productivity  0.789 0.093  8.478
+4                                  Do_lighting_changes_directly_impact_productivity  0.925 0.099  9.374
+5                               Work_effectively_if_only_air_quality_is_not_optimal  1.000 0.000     NA
+6  Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences  0.964 0.072 13.412
+7                           Work_effectively_if_only_thermal_comfort_is_not_optimal  1.137 0.072 15.698
+8                                     Work_Effective_even_if_noise_sound_isnt_ideal  0.999 0.076 13.138
+9                       Performance_decrease_if_excessive_noise_or_complete_silence  1.000 0.000     NA
+10                                    Do_noise_changes_directly_impact_productivity  0.307 0.125  2.456
+11                                 Do_lighting_changes_directly_impact_productivity  0.043 0.127  0.334
+12          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor  1.411 0.155  9.095
+13                                               IEQ_improvement_boosts_performance  0.825 0.114  7.224
+14                                                 Sensitive_to_air_quality_changes  1.000 0.000     NA
+15                                           Sensitive_to_thermal_condition_changes  1.081 0.094 11.450
+16                                                 Sensitive_to_noise_sound_changes  0.971 0.095 10.208
+17                                                 Sensitive_to_light_level_changes  0.985 0.088 11.169
+18                            Performance_decrease_if_lighting_not_in_comfort_range  0.340 0.088  3.888
+19              When_thermal_lighting_discomfort_combined_how_does_this_impact_work  1.000 0.000     NA
+20              When_thermal_lighting_discomfort_combined_how_does_this_impact_work  0.000 0.000     NA
+21                                                    Informed_about_IEQ_parameters  1.000 0.000     NA
+22                                      Performance_decrease_if_air_quality_is_poor  1.652 0.321  5.152
+23                  Performance_decrease_if_thermal_conditions_not_in_comfort_range  1.757 0.334  5.265
+24                                                                              MR3  0.473 0.073  6.461
+25                                                                              MR6  0.249 0.058  4.328
+26                                                                              MR1  0.345 0.061  5.624
+27                                                                              MR6  0.193 0.049  3.894
+28                                                                              MR6  0.211 0.050  4.190
+29                              Do_air_quality_changes_directly_impact_productivity  0.263 0.038  6.917
+30                                  Do_thermal_changes_directly_impact_productivity  0.280 0.041  6.876
+31                                    Do_noise_changes_directly_impact_productivity  0.458 0.051  8.935
+32                                 Do_lighting_changes_directly_impact_productivity  0.470 0.055  8.602
+33                              Work_effectively_if_only_air_quality_is_not_optimal  0.505 0.065  7.763
+34 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences  0.604 0.072  8.365
+35                          Work_effectively_if_only_thermal_comfort_is_not_optimal  0.338 0.061  5.561
+36                                    Work_Effective_even_if_noise_sound_isnt_ideal  0.701 0.082  8.518
+37                      Performance_decrease_if_excessive_noise_or_complete_silence  0.621 0.068  9.102
+38          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor  0.352 0.062  5.709
+39                                               IEQ_improvement_boosts_performance  0.503 0.054  9.296
+40                                                 Sensitive_to_air_quality_changes  0.492 0.061  8.023
+41                                           Sensitive_to_thermal_condition_changes  0.458 0.062  7.444
+42                                                 Sensitive_to_noise_sound_changes  0.627 0.073  8.621
+43                                                 Sensitive_to_light_level_changes  0.436 0.056  7.804
+44                            Performance_decrease_if_lighting_not_in_comfort_range  0.927 0.091 10.137
+45                                                    Informed_about_IEQ_parameters  1.069 0.109  9.830
+46                                      Performance_decrease_if_air_quality_is_poor  0.523 0.069  7.622
+47                  Performance_decrease_if_thermal_conditions_not_in_comfort_range  0.333 0.060  5.540
+48                                                                              MR4  0.751 0.099  7.553
+49                                                                              MR2  1.146 0.159  7.215
+50                                                                              MR1  0.407 0.086  4.745
+51                                                                              MR3  0.705 0.113  6.242
+52                                                                              MR5  1.149 0.112 10.271
+53                                                                              MR6  0.202 0.074  2.728
+54                                                                              MR2  0.134 0.072  1.865
+55                                                                              MR5  0.501 0.079  6.357
+56                                                                              MR1 -0.040 0.056 -0.710
+57                                                                              MR3  0.171 0.072  2.369
+58                                                                              MR5 -0.030 0.083 -0.357
+59                                                                              MR6  0.029 0.040  0.723
+60                                                                              MR3  0.248 0.055  4.539
+61                                                                              MR5  0.536 0.080  6.721
+62                                                                              MR5  0.454 0.078  5.807
+63                                                                              MR6  0.314 0.070  4.497
+   pvalue ci.lower ci.upper std.lv std.all
+1      NA    1.000    1.000  0.867   0.860
+2   0.000    0.906    1.170  0.900   0.862
+3   0.000    0.606    0.971  0.683   0.643
+4   0.000    0.731    1.118  0.801   0.750
+5      NA    1.000    1.000  1.070   0.833
+6   0.000    0.823    1.105  1.032   0.799
+7   0.000    0.995    1.279  1.217   0.902
+8   0.000    0.850    1.148  1.069   0.787
+9      NA    1.000    1.000  0.638   0.629
+10  0.014    0.062    0.552  0.196   0.184
+11  0.738   -0.207    0.292  0.027   0.025
+12  0.000    1.107    1.715  0.900   0.835
+13  0.000    0.601    1.048  0.526   0.596
+14     NA    1.000    1.000  0.840   0.767
+15  0.000    0.896    1.266  0.907   0.801
+16  0.000    0.784    1.157  0.815   0.717
+17  0.000    0.812    1.158  0.827   0.782
+18  0.000    0.169    0.512  0.286   0.284
+19     NA    1.000    1.000  1.072   1.000
+20     NA    0.000    0.000  0.000   0.000
+21     NA    1.000    1.000  0.449   0.398
+22  0.000    1.024    2.281  0.742   0.716
+23  0.000    1.103    2.411  0.789   0.807
+24  0.000    0.330    0.617  0.651   0.651
+25  0.000    0.136    0.362  0.639   0.639
+26  0.000    0.225    0.466  0.624   0.624
+27  0.000    0.096    0.289  0.510   0.510
+28  0.000    0.113    0.310  0.738   0.738
+29  0.000    0.189    0.338  0.263   0.260
+30  0.000    0.200    0.360  0.280   0.257
+31  0.000    0.357    0.558  0.458   0.405
+32  0.000    0.363    0.578  0.470   0.412
+33  0.000    0.377    0.632  0.505   0.306
+34  0.000    0.463    0.746  0.604   0.362
+35  0.000    0.219    0.458  0.338   0.186
+36  0.000    0.540    0.862  0.701   0.380
+37  0.000    0.487    0.755  0.621   0.604
+38  0.000    0.231    0.473  0.352   0.303
+39  0.000    0.397    0.609  0.503   0.645
+40  0.000    0.372    0.612  0.492   0.411
+41  0.000    0.338    0.579  0.458   0.358
+42  0.000    0.485    0.770  0.627   0.486
+43  0.000    0.326    0.545  0.436   0.389
+44  0.000    0.748    1.106  0.927   0.919
+45  0.000    0.856    1.282  1.069   0.841
+46  0.000    0.389    0.658  0.523   0.487
+47  0.000    0.215    0.450  0.333   0.348
+48  0.000    0.556    0.946  1.000   1.000
+49  0.000    0.835    1.457  1.000   1.000
+50  0.000    0.239    0.575  1.000   1.000
+51  0.000    0.484    0.926  1.000   1.000
+52  0.000    0.930    1.368  1.000   1.000
+53  0.006    0.057    0.347  1.000   1.000
+54  0.062   -0.007    0.276  0.145   0.145
+55  0.000    0.346    0.655  0.539   0.539
+56  0.478   -0.149    0.070 -0.058  -0.058
+57  0.018    0.030    0.312  0.190   0.190
+58  0.721   -0.192    0.133 -0.026  -0.026
+59  0.470   -0.050    0.108  0.061   0.061
+60  0.000    0.141    0.355  0.463   0.463
+61  0.000    0.379    0.692  0.783   0.783
+62  0.000    0.301    0.607  0.505   0.505
+63  0.000    0.177    0.451  0.652   0.652
+
+Factor score summary:
+      MR4               MR2               MR1                MR3               MR5          
+ Min.   :-2.6803   Min.   :-1.8487   Min.   :-2.17239   Min.   :-2.3450   Min.   :-2.91469  
+ 1st Qu.:-0.5894   1st Qu.:-0.8548   1st Qu.:-0.31099   1st Qu.:-0.4106   1st Qu.:-0.91469  
+ Median : 0.1380   Median :-0.0399   Median : 0.07275   Median : 0.2057   Median : 0.08531  
+ Mean   : 0.0000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000  
+ 3rd Qu.: 0.6510   3rd Qu.: 0.8308   3rd Qu.: 0.44379   3rd Qu.: 0.4633   3rd Qu.: 1.08531  
+ Max.   : 1.1240   Max.   : 1.7516   Max.   : 0.87763   Max.   : 1.1713   Max.   : 1.08531  
+      MR6          
+ Min.   :-1.46042  
+ 1st Qu.:-0.24318  
+ Median : 0.05377  
+ Mean   : 0.00000  
+ 3rd Qu.: 0.29654  
+ Max.   : 0.66135  
+No id variables; using all as measure variables
+Saved PDF : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_03.1_cfa_model_diagram_alternative.pdf 
+Saved PNGs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_cfa_alternative 
+Saved TXT : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_03.1_CFA_Alternative_summary.txt 
+Saved CSV : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_03.1_cfa_factors_output_ALTERNATIVE.csv (and fit/parameter CSVs in result/)
+Files written (S_03.1 + plots):
+[1] "S_03.1_CFA_Alternative_summary.txt"        "S_03.1_cfa_factors_output_ALTERNATIVE.csv"
+[3] "S_03.1_cfa_fit_measures.csv"               "S_03.1_cfa_model_diagram_alternative.pdf" 
+[5] "S_03.1_cfa_parameter_estimates.csv"       
+Warning messages:
+1: In qgraph::qgraph(Edgelist, labels = nLab, bidirectional = Bidir,  :
+  The following arguments are not documented and likely not arguments of qgraph and thus ignored: main
+2: In qgraph::qgraph(Edgelist, labels = nLab, bidirectional = Bidir,  :
+  The following arguments are not documented and likely not arguments of qgraph and thus ignored: main
+3: In qgraph::qgraph(Edgelist, labels = nLab, bidirectional = Bidir,  :
+  The following arguments are not documented and likely not arguments of qgraph and thus ignored: main
+4: In qgraph::qgraph(Edgelist, labels = nLab, bidirectional = Bidir,  :
+  The following arguments are not documented and likely not arguments of qgraph and thus ignored: main
+5: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'CFA Alternative — Fit Indices (bounded 0–1)' in 'mbcsToSbcs': - substituted for — (U+2014)
+6: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'CFA Alternative — Fit Indices (bounded 0–1)' in 'mbcsToSbcs': - substituted for – (U+2013)
+7: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'CFA Alternative — Fit Indices (unbounded)' in 'mbcsToSbcs': - substituted for — (U+2014)
+8: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'CFA Alternative — Standardized Factor Loadings' in 'mbcsToSbcs': - substituted for — (U+2014)
+9: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'CFA Alternative — Latent Factor Correlations (standardized)' in 'mbcsToSbcs': - substituted for — (U+2014)
+10: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'CFA Alternative — Residual Correlations' in 'mbcsToSbcs': - substituted for — (U+2014)

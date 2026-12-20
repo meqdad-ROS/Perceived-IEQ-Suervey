@@ -1,0 +1,64 @@
+Run started : 2026-12-19 19:27:56 
+Output dir  : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/review-comment/result/Occupation_Cohort 
+
+Factor-score file not found. Rebuilding the four CFA factor scores from raw data...
+CFA converged: TRUE 
+
+Wave sizes:
+
+Wave 1 Wave 2 
+   364    208 
+
+Occupation by wave:
+               
+                Wave 1 Wave 2
+  active-work        0     54
+  house wife         9      7
+  lab-work           0      7
+  more-movement     36     91
+  office-work      313     46
+  outdoor-work       6      3
+
+Occupation x wave association:
+     chi2 df     V
+1 261.555  5 0.676
+
+Wave effects (Welch t, Hedges g):
+         score M_diff      t  df        p      g   p_holm
+1  Sensitivity  0.189   3.20 369 1.50e-03  0.292 1.50e-03
+2  Performance -0.940 -16.86 458 5.43e-50 -1.434 2.17e-49
+3 Th_AQ_Effect  0.642   8.92 316 3.97e-17  0.859 1.19e-16
+4 Li_So_Effect  0.333   5.21 323 3.37e-07  0.498 6.74e-07
+
+Core sample:
+        
+         Wave 1 Wave 2
+  Office    313     46
+  Mobile     36     91
+
+Occupation effect adjusted for wave (Office vs Mobile):
+       outcome   occ_F occ_p occ_pEta2 wave_F   wave_p wave_pEta2  int_F int_p
+1  Sensitivity 1.57534 0.210  3.28e-03   1.79 1.81e-01    0.00373 0.0124 0.911
+2  Performance 0.07058 0.791  1.47e-04 134.24 1.55e-27    0.21890 0.3084 0.579
+3 Th_AQ_Effect 0.21806 0.641  4.55e-04  42.52 1.78e-10    0.08152 1.8898 0.170
+4 Li_So_Effect 0.00382 0.951  7.97e-06  10.58 1.22e-03    0.02162 0.1497 0.699
+  df_res
+1    479
+2    479
+3    479
+4    479
+
+Office minus Mobile within each wave:
+         contrast   wave estimate    SE  df t.ratio p.value      outcome
+1 Office - Mobile Wave 1   0.0966 0.118 478   0.817   0.414  Sensitivity
+2 Office - Mobile Wave 2   0.1150 0.118 478   0.975   0.330  Sensitivity
+3 Office - Mobile Wave 1  -0.0239 0.120 478  -0.199   0.842  Performance
+4 Office - Mobile Wave 2   0.0691 0.120 478   0.578   0.564  Performance
+5 Office - Mobile Wave 1   0.0815 0.130 478   0.629   0.529 Th_AQ_Effect
+6 Office - Mobile Wave 2  -0.1674 0.129 478  -1.295   0.196 Th_AQ_Effect
+7 Office - Mobile Wave 1   0.0265 0.117 478   0.227   0.821 Li_So_Effect
+8 Office - Mobile Wave 2  -0.0366 0.116 478  -0.314   0.753 Li_So_Effect
+
+Plots saved to: result/Occupation_Cohort/plots.pdf 
+
+DONE. Results saved in result/Occupation_Cohort 

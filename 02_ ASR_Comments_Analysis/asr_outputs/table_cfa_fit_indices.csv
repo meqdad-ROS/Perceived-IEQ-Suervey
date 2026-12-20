@@ -1,0 +1,3 @@
+Model,n,ChiSq,df,p,CFI,TLI,RMSEA,RMSEA_90CI,SRMR
+Pooled 4-Factor CFA (13 items),580,68.27,59,0.1913,0.71,0.617,0.016,"[0.000, 0.032]",0.035
+Wave 2 6-Factor CFA (22 items),216,115.68,155,0.9922,1,-1.051,0,"[0.000, 0.000]",0.051

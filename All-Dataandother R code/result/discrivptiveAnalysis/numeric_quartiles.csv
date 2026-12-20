@@ -1,0 +1,14 @@
+"variable","X0.","X25.","X50.","X75.","X100."
+"AQ.sensitivity",1,3,4,5,5
+"TC.sensitivity",1,3,4,5,5
+"SQ.sensitivity",1,3,4,5,5
+"LQ.sensitivity",1,3,4,5,5
+"Performance.under.AQ",1,2,3,4,5
+"Performance.under.TC",1,1,2,3,5
+"Performance.under.LQ",1,2,3,4,5
+"Performance.under.SQ",1,2,3,4,5
+"Effect...LQ",1,3,3,4,5
+"Effect...SQ",1,3,4,5,5
+"Effect...AQ",1,3,4,5,5
+"Effect...TC",1,3,4,5,5
+"Other.AQ...conditions",1,3,4,5,5

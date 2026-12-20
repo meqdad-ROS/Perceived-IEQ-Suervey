@@ -1,0 +1,3 @@
+"Dataset","Correlation_Type","N_Complete_Cases","N_Variables","KMO_Overall","KMO_Label","Bartlett_ChiSq","Bartlett_df","P_Bartlett","Suitable_For_FA"
+"Continuous","pearson",9,6,0.579462555551876,"Miserable",59.0085041207606,15,0.00000037312654500365,TRUE
+"Ranked","polychoric",211,22,0.802016007758361,"Meritorious",3761.7618760429,231,0,TRUE

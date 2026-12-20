@@ -1,0 +1,170 @@
+﻿Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 21 cols
+Complete observations retained: 572 
+
+=== Overall Numeric Descriptives ===
+                Variable vars   n     mean       sd median  trimmed    mad min max range        skew
+1         AQ.sensitivity    1 572 3.777972 1.049395      4 3.884279 1.4826   1   5     4 -0.61103364
+2         TC.sensitivity    2 572 4.006993 1.019917      4 4.157205 1.4826   1   5     4 -0.92353776
+3         SQ.sensitivity    3 572 4.029720 1.042440      4 4.187773 1.4826   1   5     4 -0.93885065
+4         LQ.sensitivity    4 572 3.910839 1.047433      4 4.043668 1.4826   1   5     4 -0.74397882
+5   Performance.under.AQ    5 572 2.998252 1.268643      3 2.997817 1.4826   1   5     4 -0.06351457
+6   Performance.under.TC    6 572 2.791958 1.379258      3 2.740175 1.4826   1   5     4  0.13199528
+7   Performance.under.LQ    7 572 2.937063 1.173059      3 2.936681 1.4826   1   5     4 -0.09260209
+8   Performance.under.SQ    8 572 2.891608 1.277092      3 2.864629 1.4826   1   5     4  0.07684757
+9            Effect...LQ    9 572 3.148601 1.207369      3 3.185590 1.4826   1   5     4 -0.21450562
+10           Effect...SQ   10 572 3.361888 1.272152      3 3.451965 1.4826   1   5     4 -0.33232556
+11           Effect...AQ   11 572 3.617133 1.212278      4 3.733624 1.4826   1   5     4 -0.56821182
+12           Effect...TC   12 572 3.552448 1.253665      4 3.681223 1.4826   1   5     4 -0.59251187
+13 Other.AQ...conditions   13 572 3.634615 1.214791      4 3.792576 1.4826   1   5     4 -0.97856716
+     kurtosis         se
+1  -0.2279117 0.04387742
+2   0.2337053 0.04264488
+3   0.1712153 0.04358660
+4  -0.1318957 0.04379536
+5  -0.9951995 0.05304461
+6  -1.2277124 0.05766966
+7  -0.8360668 0.04904805
+8  -1.0204504 0.05339788
+9  -0.8685347 0.05048262
+10 -0.9243725 0.05319133
+11 -0.6057305 0.05068790
+12 -0.6481345 0.05241836
+13  0.1045651 0.05079297
+
+Grouped descriptive statistics saved ( 455 rows).
+
+Detected blocks:
+   Sensitivity: AQ.sensitivity, TC.sensitivity, SQ.sensitivity, LQ.sensitivity 
+   Performance: Performance.under.AQ, Performance.under.TC, Performance.under.LQ, Performance.under.SQ 
+   Effect:      Effect...LQ, Effect...SQ, Effect...AQ, Effect...TC 
+
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Sensitivity — density by Location.of.Leaving' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Sensitivity — density by Occupation' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Sensitivity — density by age' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Sensitivity — density by Length' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Sensitivity — density by Weight' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Sensitivity — density by Gender' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Performance — density by Location.of.Leaving' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Performance — density by Occupation' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Performance — density by age' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Performance — density by Length' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Performance — density by Weight' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Performance — density by Gender' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Effect — density by Location.of.Leaving' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Effect — density by Occupation' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Effect — density by age' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Effect — density by Length' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Effect — density by Weight' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Effect — density by Gender' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Other — density by Location.of.Leaving' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning: Groups with fewer than two data points have been dropped.
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Other — density by Occupation' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Other — density by age' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Other — density by Length' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Other — density by Weight' in 'mbcsToSbcs': - substituted for — (U+2014)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Other — density by Gender' in 'mbcsToSbcs': - substituted for — (U+2014)
+Run finished: 2026-12-20 16:18:14.30322 
+

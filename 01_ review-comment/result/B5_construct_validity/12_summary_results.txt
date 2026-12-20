@@ -1,0 +1,68 @@
+SECOND SURVEY: MEASUREMENT REPAIR AND CMV TESTS - SUMMARY
+Generated: 2026-12-19 19:26:19
+Input data: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SRC_Data/SecondDataSet-Cleaned-Final-Analyzed.csv
+Rows in file: 219 | Rows used: 214
+
+Item descriptives:
+              n mean   sd  skew kurtosis
+bel_noise   214 3.81 1.07 -0.58    -0.47
+bel_light   214 3.73 1.07 -0.68    -0.08
+bel_thermal 214 3.99 1.05 -0.81    -0.07
+bel_air     214 3.87 1.01 -0.61    -0.14
+res_air     214 3.15 1.29 -0.16    -0.99
+res_thermal 214 3.00 1.35  0.01    -1.14
+res_light   214 3.06 1.29 -0.12    -1.02
+res_noise   214 3.01 1.35 -0.01    -1.17
+sen_light   214 3.75 1.06 -0.65    -0.11
+sen_noise   214 3.84 1.13 -0.72    -0.36
+sen_thermal 214 3.86 1.13 -0.84    -0.13
+sen_air     214 3.70 1.09 -0.61    -0.29
+dec_air     214 3.69 1.03 -0.52    -0.23
+dec_thermal 214 3.77 0.98 -0.46    -0.28
+dec_noise   214 3.71 1.01 -0.28    -0.71
+dec_light   214 3.40 1.00 -0.30    -0.22
+comb_thli   214 3.91 1.07 -0.81     0.02
+comb_airno  214 3.75 1.08 -0.68    -0.09
+informed    214 3.60 1.13 -0.55    -0.33
+culture     214 3.76 1.21 -0.70    -0.42
+
+Fit indices:
+                                         chisq.scaled df.scaled pvalue.scaled cfi.scaled tli.scaled rmsea.scaled
+M0 published (6f)                             403.674       155             0      0.955      0.944        0.087
+M1 repaired (6f)                              374.973       120             0      0.953      0.941        0.100
+M2 repaired (5f)                              394.741       125             0      0.951      0.940        0.101
+M3 = M2 + domain residuals (exploratory)      292.978       101             0      0.965      0.947        0.094
+                                         rmsea.ci.lower.scaled rmsea.ci.upper.scaled  srmr
+M0 published (6f)                                        0.076                 0.097 0.069
+M1 repaired (6f)                                         0.089                 0.111 0.070
+M2 repaired (5f)                                         0.090                 0.112 0.073
+M3 = M2 + domain residuals (exploratory)                 0.082                 0.107 0.060
+
+CR / AVE, M2:
+              factor k min_loading    CR   AVE
+       Belief_Impact 4        0.84 0.925 0.754
+     Combined_Impact 2        0.86 0.874 0.776
+ Perceived_Decrement 4        0.67 0.823 0.539
+         Sensitivity 4        0.78 0.882 0.651
+     Work_Resilience 4        0.85 0.929 0.766
+
+Lindell-Whitney:
+                                    pair  r_raw  r_adj    p_raw    p_adj
+1        Belief_Impact ~ Work_Resilience  0.121  0.117 7.75e-02 8.75e-02
+2            Belief_Impact ~ Sensitivity  0.544  0.542 6.73e-18 1.09e-17
+3          Work_Resilience ~ Sensitivity  0.163  0.159 1.72e-02 2.00e-02
+4        Belief_Impact ~ Combined_Impact  0.530  0.528 7.11e-17 1.14e-16
+5      Work_Resilience ~ Combined_Impact -0.051 -0.056 4.54e-01 4.18e-01
+6          Sensitivity ~ Combined_Impact  0.429  0.427 5.37e-11 7.75e-11
+7    Belief_Impact ~ Perceived_Decrement  0.561  0.559 4.03e-19 6.66e-19
+8  Work_Resilience ~ Perceived_Decrement  0.004  0.000 9.53e-01 1.00e+00
+9      Sensitivity ~ Perceived_Decrement  0.322  0.320 1.46e-06 1.92e-06
+10 Combined_Impact ~ Perceived_Decrement  0.622  0.620 2.91e-24 5.19e-24
+
+Full-collinearity VIF:
+            construct  VIF
+1       Belief_Impact 1.93
+2     Work_Resilience 1.06
+3         Sensitivity 1.52
+4     Combined_Impact 1.89
+5 Perceived_Decrement 1.87

@@ -1,0 +1,22 @@
+"statement_no","statement_start","warning_message","count"
+126,"results_kw_BCFA_perfor_coun <- perform_kw_then_pairwise_mw(analy_BCFA, ""Performance"", ""Location.of.Leaving"", p","cannot compute exact p-value with ties",6
+127,"results_kw_BCFA_perfor_leng <- perform_kw_then_pairwise_mw(analy_BCFA, ""Performance"", ""Length"", plot = TRUE)","cannot compute exact p-value with ties",1
+142,"results_kw_BCFA_ThAQ_coun <- perform_kw_then_pairwise_mw(analy_BCFA, ""Th_AQ_Effect"", ""Location.of.Leaving"", pl","cannot compute exact p-value with ties",6
+145,"results_kw_BCFA_ThAQ_wight <- perform_kw_then_pairwise_mw(analy_BCFA, ""Th_AQ_Effect"", ""Weight"", plot = TRUE)","cannot compute exact p-value with ties",2
+153,"results_kw_BCFA_LiSo_wight <- perform_kw_then_pairwise_mw(analy_BCFA, ""Li_So_Effect"", ""Weight"", plot = TRUE)","cannot compute exact p-value with ties",2
+184,"ca_result_BCFA_gender <- analy_BCFA$perform_cluster_analysis(variables = c(""Sensitivity"", ""Performance"", ""Th_A","for 'Elbow Plot — Optimal Number of Clusters' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+188,"ca_result_BCFA_occ <- analy_BCFA$perform_cluster_analysis(variables = c(""Sensitivity"", ""Performance"", ""Th_AQ_E","for 'Elbow Plot — Optimal Number of Clusters' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+192,"ca_result_BCFA_LoL <- analy_BCFA$perform_cluster_analysis(variables = c(""Sensitivity"", ""Performance"", ""Th_AQ_E","for 'Elbow Plot — Optimal Number of Clusters' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+196,"ca_result_BCFA_age <- analy_BCFA$perform_cluster_analysis(variables = c(""Sensitivity"", ""Performance"", ""Th_AQ_E","for 'Elbow Plot — Optimal Number of Clusters' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+200,"ca_result_BCFA_len <- analy_BCFA$perform_cluster_analysis(variables = c(""Sensitivity"", ""Performance"", ""Th_AQ_E","for 'Elbow Plot — Optimal Number of Clusters' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+204,"ca_result_BCFA_wigh <- analy_BCFA$perform_cluster_analysis(variables = c(""Sensitivity"", ""Performance"", ""Th_AQ_","for 'Elbow Plot — Optimal Number of Clusters' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+212,"tryCatch(contour(rs_first_order_1$model, ~Sensitivity + Th_AQ_Effect, image = TRUE, main = ""Response Surface —","for 'Response Surface — Contour Plot' in 'mbcsToSbcs': - substituted for — (U+2014)",1
+237,"for (demo in demographics) { if (demo %in% names(data_BCFA)) { cat(""\n=== Response Surface Analysis by"", demo,","Some coefficients are aliased - cannot use 'rsm' methods.
+  Returning an 'lm' object.",1
+248,"for (demo in demographics) { if (demo %in% names(data_BCFA)) { cat(""\n=== Response Surface Analysis by"", demo,","Some coefficients are aliased - cannot use 'rsm' methods.
+  Returning an 'lm' object.",1
+262,"for (i in c(1:(length(categorical_vars) - 1))) { for (j in c((i + 1):length(categorical_vars))) { var_1 <- cat","Chi-square test warning: Chi-squared approximation may be incorrect",14
+262,"for (i in c(1:(length(categorical_vars) - 1))) { for (j in c((i + 1):length(categorical_vars))) { var_1 <- cat","Chi-squared approximation may be incorrect",14
+262,"for (i in c(1:(length(categorical_vars) - 1))) { for (j in c((i + 1):length(categorical_vars))) { var_1 <- cat","Some expected frequencies are less than 5. Chi-square test validity compromised.",14
+305,"ks_result_Ranked <- tryCatch({ analy_BOr$perform_mann_whitney_ks(""Performance.under.AQ"", ""Gender"", type = ""ks""","p-value will be approximate in the presence of ties",1
+312,"for (var in ranked_vars) { cat(""\n"", rep(""="", 60), ""\n"", sep = """") cat(""Testing:"", var, ""by"", group_var, ""\n"")","p-value will be approximate in the presence of ties",13

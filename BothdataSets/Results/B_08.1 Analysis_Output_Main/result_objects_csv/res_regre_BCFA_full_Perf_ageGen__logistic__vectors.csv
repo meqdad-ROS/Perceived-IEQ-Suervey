@@ -1,0 +1,8 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-0.191001689203955
+"coefficients",2,"Th_AQ_Effect",-2.24934084177106
+"coefficients",3,"Li_So_Effect",1.70983979824185
+"coefficients",4,"GenderMale",0.18480196294907
+"coefficients",5,"age30 - 45",0.123275027676678
+"coefficients",6,"age45 - 60",0.080149051422884
+"coefficients",7,"ageAbove 60",0.277914572096251

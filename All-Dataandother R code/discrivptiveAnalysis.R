@@ -1,181 +1,139 @@
-#descriptive analysis Using R 
-# this code explore median, mean, standard daviation, histogram, quarters of the data 
-# and plot the data according to the qualitative data. 
+cat("\014")  # clear console
+while (dev.cur() > 1) dev.off()  # clear all plot devices
+rm(list = ls())  # clear all environment variables
 
-#import Libraries 
-# setwd("/path/to/your/directory")
-#library(readxl)  #Load excel library
-#library(ggplot2) #load ggplot 2 package for plotting
-#library(ltm)
+# Descriptive analysis using R
+# Explores median, mean, standard deviation, variance, quartiles, histograms
+# and plots the qualitative data.
+
+# ==============================================================================
+# OUTPUT SETUP: all printed text, plots and tables are saved to ./result/
+# ==============================================================================
+result_dir <- file.path(getwd(), "result", "discrivptiveAnalysis")
+dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
+log_con <- file(file.path(result_dir, "console_log.txt"), open = "wt")
+sink(log_con, type = "output", split = TRUE)
+pdf(file.path(result_dir, "plots.pdf"), width = 11, height = 8.5)
+
+save_csv <- function(x, name) {
+  df <- tryCatch(as.data.frame(x), error = function(e) NULL)
+  if (!is.null(df)) {
+    utils::write.csv(df, file.path(result_dir, paste0(name, ".csv")),
+                     row.names = FALSE)
+  }
+}
+
+tryCatch({
+
+library(readxl)  # Load excel library
 library(psych)
-#library(splithalf)
-#source("plottingFunctions.R")
+# source("plottingFunctions.R")  # kept as it is (not needed here)
 
+# ---- Read the data (original path first, then known copies) ----
+find_file <- function(paths) {
+  for (p in paths) if (file.exists(p)) return(p)
+  NULL
+}
+data_path <- find_file(c(
+  "BothDataSets0.csv",
+  "../SecondDataSet/Source_DataSets_/BothDataSets0.csv",
+  "../BothdataSets/Source_DataSets_/BothDataSets0.csv",
+  "First Data Set.xlsx"
+))
+if (is.null(data_path)) {
+  stop("No data file found. Expected BothDataSets0.csv or a local xlsx file.")
+}
+cat("Data file:", data_path, "\n")
+if (grepl("\\.xlsx?$", data_path)) {
+  data <- as.data.frame(readxl::read_excel(data_path, sheet = "Real question"))
+} else {
+  data <- read.csv(data_path, header = TRUE, stringsAsFactors = FALSE)
+}
+cat("Rows:", nrow(data), " Columns:", ncol(data), "\n\n")
 
-#Read data and import it: The whall set of data. 
-data <- read.csv("BothDataSets0.csv", header = TRUE)   #Load the raw data
-#data <- read_excel("First Data Set.xlsx", sheet = "Real question")   #Load the raw data
-#data <- read_excel("Second Data Set 001.xlsx", sheet = "Form Responses 1")   #Load the raw data
-#data <- read_excel("BothDataSets.xlsx", sheet = "Sheet1")   #Load the raw data
+clean_data <- na.omit(data)
+no_entry <- ncol(clean_data)
+a <- c(9:21)
+b <- c(2:8)
+a <- a[a <= ncol(clean_data)]
+b <- b[b <= ncol(clean_data)]
+numeric_data <- as.data.frame(lapply(clean_data[, a, drop = FALSE], as.numeric))
+qualit_data <- clean_data[, b, drop = FALSE]
+numeric_data <- na.omit(numeric_data)
 
+cat("Sample used after removing rows with missing values:", nrow(clean_data), "\n\n")
 
-View(data)  #view data
-# write_xlsx(data, "data_modified.xlsx")
-clean_data = na.omit(data)
-no_entry = ncol(clean_data)
-a = c(9:21)
-b = c(2:8)
-numeric_data= sapply(clean_data[,a], as.numeric)
-qualit_data = clean_data[,b]
-numeric_data = na.omit(numeric_data)
-
-## Understanding the data...... 
-#[1]  Timestamp
-#[2]  Language  {Arabic, English}
-#[3]  Location of Leaving	  {USA, Sweden, New Zeland, Canada, Russia, Jordan, Kuwait, Saudi, Moldova
-#                           Qatar, Saudi Arabia, Sudan, Australia, Oman, Saudia Arabia
-#                           Egypt, Yemen}
-#
-
-#[4]  Occupation	  {site worker, office worker, Student, Housewife, teacher, Agricultural engineer, 
-#                   Manager, Nurse, University Prof, Engineer, Humanitarian Employee, Business w/man, 
-#                   academic, Paramedic, Pharmaceutical, Logistic Assistant, Computer tech, Chemical, 
-#                   administrative, Doctor, Chemical Analyst, Pilot, Interior designer, 
-#                   Industrial Hygienist, Lawyer, Employee, accountant, Production Supervisor, 
-#                   Architect, Database manager, Dispatch, Entrepreneur, Health Care Assistant, 
-#                   Infrastructure officer, Medical Director, Officer, Researcher, 
-#                   Senior Project Officer, Technician}
-
-#[5]  age	  {45 - 60, 30 - 45, 18 - 30, Above 60}
-#[6]  Length    {Above 190, 170 - 180, 180 - 190, 160 - 170, Under 150, 150 - 160}	
-#[7]  Weight    {}	
-#[8]  Gender    {male, Female}
-
-#[9]  AQ sensitivity	
-#[10] TC sensitivity	
-#[11] SQ sensitivity	
-#[12] LQ sensitivity
-#[13] Performance under AQ	
-#[14] Performance under TC	
-#[15] Performance under LQ
-#[16] Performance under SQ
-#[17] Effect - LQ	
-#[18] Effect - SQ	
-#[19] Effect - AQ	
-#[20] Effect - TC	
-#[21] Other AQ - conditions
-
-
-## Mean
+## Mean, median, variance, SD and quartiles of the numeric items
 mean_value <- colMeans(numeric_data, na.rm = TRUE)
+median_value <- apply(numeric_data, 2, median, na.rm = TRUE)
+variance_value <- apply(numeric_data, 2, var, na.rm = TRUE)
+std_dev <- apply(numeric_data, 2, sd, na.rm = TRUE)
+quartiles <- t(apply(numeric_data, 2, quantile, na.rm = TRUE))
 
-# describe(clean_data)
-summary(clean_data)
+# Export the numeric statistics to CSV
+save_csv(data.frame(variable = names(mean_value),
+                    mean = as.numeric(mean_value),
+                    median = as.numeric(median_value),
+                    variance = as.numeric(variance_value),
+                    sd = as.numeric(std_dev)),
+         "numeric_mean_median_sd_variance")
+save_csv(data.frame(variable = rownames(quartiles), quartiles),
+         "numeric_quartiles")
+save_csv(as.data.frame(summary(numeric_data)), "numeric_summary")
 
-for (i in c(1:ncol(numeric_data))){
-  # Calculate the density estimate
-  density_estimate <- density(numeric_data[,i])
-  
-  # Plot the density estimate
+print(summary(clean_data))
+
+print("Mean value of all numeric data ============================")
+print(mean_value)
+print("Median value of all numeric data ============================")
+print(median_value)
+print("Variance value of all numeric data ============================")
+print(variance_value)
+print("Standard deviation value of all numeric data ============================")
+print(std_dev)
+print("The quartiles of all numeric data ============================")
+print(quartiles)
+
+# ---- Density and histogram plots for each numeric variable ----
+for (i in seq_len(ncol(numeric_data))) {
+  v <- numeric_data[, i]
+  col_i <- colnames(numeric_data)[i]
+  density_estimate <- density(v, na.rm = TRUE)
   plot(density_estimate,
-       main = "Density Plot of Sample Data",
-       xlab = names(numeric_data[,i]),
-       ylab = "Density",  
+       main = paste("Density Plot of", col_i),
+       xlab = col_i,
+       ylab = "Density",
        col = "blue",
        lwd = 2)
-  
-  hist(numeric_data[,i])
+  hist(v, main = paste("Histogram of", col_i), xlab = col_i,
+       col = "lightblue", border = "white")
 }
-# apply(clean_data)
-print(summary)
 
-apply(numeric_data,2, mean)
-apply(numeric_data,2, sd)
-
-for (i in c(1:ncol(qualit_data))){
-    freq_table = table(qualit_data[,i])
-    prob_table = prop.table(freq_table)
-    print(freq_table)
-    print(prob_table)
-    # Create labels with counts
-    labels_with_counts <- paste0(names(freq_table), " (n=", freq_table, ")")
-    
-    pie(freq_table, labels = labels_with_counts, main = "Distribution of Categories (count)")
-  }
-
-
- 
- 
-# Median
-# median_value <- median(numeric_data)
-
-# Variance
-# variance_value <- var(numeric_data)
-# 
-# # Standard Deviation
-# std_dev <- sd(numeric_data)
-# 
-# # Quartiles
-# quartiles <- quantile(numeric_data)
-
-# # Frequency table
-# freq_table <- table(qualit_data)
-# 
-# # Proportions
-# prop_table <- prop.table(freq_table)
-
-cat("\014")  #clear consol from code 
-
-print("Mean value of all numaric data ============================")
-print(mean_value)
-print("Median value of all numaric data ============================")
-print(median_value)
-print("Variance value of all numaric data ============================")
-print(variance_value)
-print("Standard deviation value of all numaric data ============================")
-print(std_dev)
- print("The quartiles of all numaric data ============================")
-print(quartiles)
-print("// ============================ //")
-# print("The frequency table of all qualitative data ============================")
-# print(freq_table)
-# print("the probability table of all qualitative data ============================")
-# print(prop_table)
-
-
-library(dplyr)
-for (i in c(1:ncol(qualit_data))){
-  freq_table = table(qualit_data[,i])
-  prob_table = prop.table(freq_table)
+# ---- Frequency tables and pie charts for each qualitative variable ----
+for (i in seq_len(ncol(qualit_data))) {
+  col_i <- colnames(qualit_data)[i]
+  freq_table <- table(qualit_data[, i], useNA = "ifany")
+  prob_table <- prop.table(freq_table)
+  cat("\nQualitative variable:", col_i, "\n")
   print(freq_table)
   print(prob_table)
-  # Create labels with counts
+  save_csv(data.frame(category = names(freq_table),
+                      count = as.numeric(freq_table),
+                      proportion = as.numeric(prob_table)),
+           paste0("frequency_", make.names(col_i)))
   labels_with_counts <- paste0(names(freq_table), " (n=", freq_table, ")")
-  
-  pie(freq_table, labels = labels_with_counts, main = "Distribution of Categories (count)")
+  pie(freq_table, labels = labels_with_counts,
+      main = paste("Distribution of", col_i, "(count)"))
 }
 
+cat("\nAnalysis completed. Results saved to:", result_dir, "\n")
+"completed"
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+}, error = function(e) {
+  cat("\n*** SCRIPT STOPPED WITH AN ERROR:", conditionMessage(e), "***\n")
+  paste("failed -", conditionMessage(e))
+}, finally = {
+  while (dev.cur() > 1) dev.off()
+  while (sink.number() > 0) sink()
+  if (isOpen(log_con)) close(log_con)
+})

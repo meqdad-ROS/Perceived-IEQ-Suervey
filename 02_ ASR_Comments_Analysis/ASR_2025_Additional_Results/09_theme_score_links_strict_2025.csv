@@ -1,0 +1,10 @@
+"family","theme","score","n_theme","n_no_theme","mean_theme","mean_no_theme","rank_biserial","p","status","p_holm"
+"theme_score_link","thermal","IMP_TC",54,51,3.88888888888889,3.92156862745098,-0.00726216412490921,0.948981536932974,"provisional_single_coder",1
+"theme_score_link","air","IMP_AQ",26,79,4.15384615384615,3.75949367088608,0.223466407010711,0.0743667964443465,"provisional_single_coder",0.640926304031063
+"theme_score_link","acoustic","IMP_SQ",32,73,4.1875,3.76712328767123,0.212328767123288,0.0712140337812292,"provisional_single_coder",0.640926304031063
+"theme_score_link","lighting","IMP_LQ",34,71,3.70588235294118,3.32394366197183,0.206296603148302,0.0759635034716345,"provisional_single_coder",0.640926304031063
+"theme_score_link","multiple_explicit","CMB",44,61,4.14772727272727,3.87704918032787,0.104321907600596,0.355430029873048,"provisional_single_coder",1
+"theme_score_link","control_barrier","IMP",7,98,3.75,3.7780612244898,-0.0233236151603499,0.92272697235751,"provisional_single_coder",1
+"theme_score_link","work_impairment","IMP",23,82,3.66304347826087,3.80792682926829,-0.0657476139978791,0.631437724338052,"provisional_single_coder",1
+"theme_score_link","personal_adjustment","RES",14,91,2.92857142857143,3.02472527472527,-0.0580847723704867,0.729947958380787,"provisional_single_coder",1
+"theme_score_link","relocation_or_break","RES",11,94,3.13636363636364,2.99734042553191,0.0725338491295937,0.697707949876816,"provisional_single_coder",1

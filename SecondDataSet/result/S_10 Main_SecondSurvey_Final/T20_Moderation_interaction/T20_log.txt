@@ -1,0 +1,15 @@
+
+T20 Moderation interaction - SUMMARY
+====================================
+ Dataset    What_It_Tests                                                                                   N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric     Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                            Significant_Means                                     
+ Continuous Predictor x moderator interaction (nested F-test) for every outcome x IEQ predictor x moderator    88          4             0                    4.5               0                    Delta R2 (interaction) 0.0228            0.6533         Small                   Sensitivity ~ performance decrease … x Actively adjust envir… (dR2 = 0.653) Slope of the predictor differs across moderator levels
+
+Headline metrics
+================
+ Metric                                      Value                                                                                            
+ Interaction models                          88                                                                                               
+ Models with a moderator group of n < 5      88                                                                                               
+ Significant (raw) models with a small group 4                                                                                                
+ Note                                        Omnibus F replaces the original per-dummy p-values (one test per model instead of one per dummy).
+
+Figure pages written: 5 

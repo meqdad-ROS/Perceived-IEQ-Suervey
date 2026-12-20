@@ -1,0 +1,48 @@
+RELIABILITY AND FACTOR ANALYSIS - SUMMARY
+Generated: 2026-12-19 19:59:01
+Data file: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Source_DataSets_/BothDataSets.csv
+Rows used: 555 | Items: 13
+
+Split-half correlation:
+[1] 0.6173603 0.6064377 0.5794168 0.5794918 0.4257041 0.4003953
+
+Cronbach alpha:
+ raw_alpha std.alpha   G6(smc) average_r      S/N        ase    mean       sd
+ 0.7178385 0.7225869 0.7972578 0.1669194 2.604733 0.01799486 3.63038 0.554825
+  median_r
+ 0.1402047
+
+KMO:
+Kaiser-Meyer-Olkin factor adequacy
+Call: KMO(r = numeric_data)
+Overall MSA =  0.71
+MSA for each item = 
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+                 0.77                  0.76                  0.72 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+                 0.78                  0.71                  0.70 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+                 0.71                  0.70                  0.58 
+          Effect...SQ           Effect...AQ           Effect...TC 
+                 0.58                  0.71                  0.72 
+Other.AQ...conditions 
+                 0.83 
+
+Bartlett test:
+$chisq
+[1] 2109.156
+
+$p.value
+[1] 0
+
+$df
+[1] 78
+
+
+Factor analysis variance accounted:
+                            MR1       MR2       MR3
+SS loadings           2.1681163 2.0208577 1.4629392
+Proportion Var        0.1667782 0.1554506 0.1125338
+Cumulative Var        0.1667782 0.3222288 0.4347626
+Proportion Explained  0.3836075 0.3575529 0.2588396
+Cumulative Proportion 0.3836075 0.7411604 1.0000000

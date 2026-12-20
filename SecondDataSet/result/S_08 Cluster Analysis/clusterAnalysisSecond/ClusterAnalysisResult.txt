@@ -1,0 +1,1239 @@
+WARNING while reading SCFA data: EOF within quoted string 
+SCFA complete cases: 9                                                                                    
+SOrRank complete cases: 112 
+
+Data provided as data.frame
+DataAnalyzer initialized with 9 rows and 23 columns
+Numeric columns: 6 | Categorical columns: 17 
+Data source: Direct data.frame 
+Data provided as data.frame
+DataAnalyzer initialized with 9 rows and 23 columns
+Numeric columns: 6 | Categorical columns: 17 
+Data source: Direct data.frame 
+Data provided as data.frame
+DataAnalyzer initialized with 112 rows and 41 columns
+Numeric columns: 22 | Categorical columns: 19 
+Data source: Direct data.frame 
+Data provided as data.frame
+DataAnalyzer initialized with 112 rows and 41 columns
+Numeric columns: 22 | Categorical columns: 19 
+Data source: Direct data.frame 
+Summary statistics calculated
+
+=== Summary Statistics ===
+
+Mean values:
+                              productivity                           Work_effectively 
+                                0.03126090                                 0.02450283 
+performance_decrease_under_thermal_and_Air                                Sensitivity 
+                               -0.16097372                                -0.27967362 
+performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light 
+                               -0.35913639                                -0.11589741 
+
+Median values:
+                              productivity                           Work_effectively 
+                                0.55716352                                 0.11547483 
+performance_decrease_under_thermal_and_Air                                Sensitivity 
+                                0.07274905                                 0.12346260 
+performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light 
+                                0.08530806                                -0.03353784 
+
+Standard deviations:
+                              productivity                           Work_effectively 
+                                 1.1751385                                  0.9615526 
+performance_decrease_under_thermal_and_Air                                Sensitivity 
+                                 0.9654197                                  0.7811244 
+performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light 
+                                 1.5092309                                  0.6239803 
+
+Missing values:
+                                              Language 
+                                                     0 
+                                                Gender 
+                                                     0 
+                                                height 
+                                                     0 
+                                                   Age 
+                                                     0 
+                                                Weight 
+                                                     0 
+                     How_long_in_this_role_environment 
+                                                     0 
+                           Typical_daily_work_schedule 
+                                                     0 
+            Does_your_work_involve_high_cognitive_load 
+                                                     0 
+   Actively_adjust_environment_during_IEQ_fluctuations 
+                                                     0 
+More_sensitive_to_IEQ_changes_due_to_health_conditions 
+                                                     0 
+               How_quickly_notice_IEQ_parameter_change 
+                                                     0 
+                    Typical_response_to_IEQ_discomfort 
+                                                     0 
+                Ever_requested_workplace_modifications 
+                                                     0 
+ Headache_sleepy_at_work_enough_sleep_due_to_light_air 
+                                                     0 
+     IEQ_training_receivedWilling_to_join_IEQ_programs 
+                                                     0 
+                                               Country 
+                                                     0 
+                                            profession 
+                                                     0 
+                                          productivity 
+                                                     0 
+                                      Work_effectively 
+                                                     0 
+            performance_decrease_under_thermal_and_Air 
+                                                     0 
+                                           Sensitivity 
+                                                     0 
+            performance_decrease_under_noise_and_light 
+                                                     0 
+            Combined_Effect_of_Air_thermal_noise_light 
+                                                     0 
+
+===========================
+CLUSTERING: Gender 
+===========================
+Retrying Gender with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  4.571   4.571  26.680 0.00667
+as.factor(self$data$cluster)                                             2  5.454   2.727  15.915 0.01246
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.337   0.337   1.968 0.23336
+Residuals                                                                4  0.685   0.171                
+                                                                          
+as.factor(self$data[[demographic_column]])                              **
+as.factor(self$data$cluster)                                            * 
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.841  0.8409   0.990  0.376
+as.factor(self$data$cluster)                                             2  3.139  1.5693   1.847  0.270
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.020  0.0196   0.023  0.887
+Residuals                                                                4  3.398  0.8494               
+
+$performance_decrease_under_thermal_and_Air
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               1  2.982  2.9821  16.582 0.0152 *
+as.factor(self$data$cluster)                                             2  3.747  1.8737  10.418 0.0259 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.007  0.0075   0.042 0.8483  
+Residuals                                                                4  0.719  0.1798                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               1 0.0211  0.0211   0.043  0.846
+as.factor(self$data$cluster)                                             2 2.8021  1.4010   2.860  0.169
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.0983  0.0983   0.201  0.677
+Residuals                                                                4 1.9597  0.4899               
+
+$performance_decrease_under_noise_and_light
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  6.722   6.722  22.407 0.00908
+as.factor(self$data$cluster)                                             2 10.187   5.094  16.979 0.01110
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.113   0.113   0.375 0.57339
+Residuals                                                                4  1.200   0.300                
+                                                                          
+as.factor(self$data[[demographic_column]])                              **
+as.factor(self$data$cluster)                                            * 
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               1 1.5245  1.5245  11.648  0.027 *
+as.factor(self$data$cluster)                                             2 1.0417  0.5208   3.979  0.112  
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.0251  0.0251   0.192  0.684  
+Residuals                                                                4 0.5235  0.1309                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: profession 
+===========================
+Retrying profession with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2  4.519  2.2596   10.63 0.0251 *
+as.factor(self$data$cluster)                2  5.678  2.8390   13.35 0.0170 *
+Residuals                                   4  0.850  0.2126                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  2  3.926  1.9632   2.947  0.163
+as.factor(self$data$cluster)                2  0.805  0.4026   0.604  0.590
+Residuals                                   4  2.665  0.6662               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  4.933  2.4667   29.98 0.00391 **
+as.factor(self$data$cluster)                2  2.194  1.0969   13.33 0.01702 * 
+Residuals                                   4  0.329  0.0823                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  2 0.1528  0.0764   0.132  0.880
+as.factor(self$data$cluster)                2 2.4164  1.2082   2.090  0.239
+Residuals                                   4 2.3120  0.5780               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2 12.806   6.403   38.42 0.00245 **
+as.factor(self$data$cluster)                2  4.750   2.375   14.25 0.01515 * 
+Residuals                                   4  0.667   0.167                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2 1.8923  0.9462   20.83 0.00768 **
+as.factor(self$data$cluster)                2 1.0408  0.5204   11.46 0.02209 * 
+Residuals                                   4 0.1817  0.0454                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Country 
+===========================
+Retrying Country with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  8.704  2.9012  12.258 0.0174 *
+as.factor(self$data$cluster)                1  1.397  1.3972   5.903 0.0720 .
+Residuals                                   4  0.947  0.2367                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3  2.162  0.7208   0.972  0.489
+as.factor(self$data$cluster)                1  2.268  2.2682   3.059  0.155
+Residuals                                   4  2.966  0.7415               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  5.475  1.8251   9.846 0.0256 *
+as.factor(self$data$cluster)                1  1.240  1.2395   6.687 0.0609 .
+Residuals                                   4  0.741  0.1854                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3 2.8828  0.9609   1.933  0.266
+as.factor(self$data$cluster)                1 0.0102  0.0102   0.020  0.893
+Residuals                                   4 1.9883  0.4971               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  3 10.806   3.602   12.35 0.01722 * 
+as.factor(self$data$cluster)                1  6.250   6.250   21.43 0.00981 **
+Residuals                                   4  1.167   0.292                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3 2.3702  0.7901   6.148 0.0559 .
+as.factor(self$data$cluster)                1 0.2306  0.2306   1.794 0.2515  
+Residuals                                   4 0.5141  0.1285                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Age 
+===========================
+Retrying Age with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  3.615   1.205   4.344 0.1294  
+as.factor(self$data$cluster)                2  6.600   3.300  11.896 0.0375 *
+Residuals                                   3  0.832   0.277                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3  3.682  1.2274   1.936  0.301
+as.factor(self$data$cluster)                2  1.813  0.9063   1.430  0.366
+Residuals                                   3  1.902  0.6339               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  2.268  0.7559    5.04 0.1085  
+as.factor(self$data$cluster)                2  4.739  2.3693   15.80 0.0255 *
+Residuals                                   3  0.450  0.1500                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3 2.8558  0.9519   2.754  0.214
+as.factor(self$data$cluster)                2 0.9886  0.4943   1.430  0.366
+Residuals                                   3 1.0368  0.3456               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  6.389   2.130   6.389 0.0810 .
+as.factor(self$data$cluster)                2 10.833   5.417  16.250 0.0246 *
+Residuals                                   3  1.000   0.333                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3 1.1591  0.3864   3.148 0.1857  
+as.factor(self$data$cluster)                2 1.5876  0.7938   6.468 0.0817 .
+Residuals                                   3 0.3682  0.1227                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: height 
+===========================
+Retrying height with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  4.981  1.6602   9.954 0.0455 *
+as.factor(self$data$cluster)                2  5.567  2.7833  16.688 0.0237 *
+Residuals                                   3  0.500  0.1668                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3  4.464  1.4880   3.964  0.144
+as.factor(self$data$cluster)                2  1.807  0.9033   2.406  0.238
+Residuals                                   3  1.126  0.3753               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  4.039  1.3463   7.244 0.0690 .
+as.factor(self$data$cluster)                2  2.860  1.4299   7.694 0.0659 .
+Residuals                                   3  0.558  0.1858                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3  1.069  0.3564   0.985  0.505
+as.factor(self$data$cluster)                2  2.726  1.3631   3.766  0.152
+Residuals                                   3  1.086  0.3619               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3 12.556   4.185   12.56 0.0333 *
+as.factor(self$data$cluster)                2  4.667   2.333    7.00 0.0741 .
+Residuals                                   3  1.000   0.333                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3 1.7409  0.5803   4.845  0.114
+as.factor(self$data$cluster)                2 1.0145  0.5073   4.235  0.134
+Residuals                                   3 0.3594  0.1198               
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Weight 
+===========================
+Retrying Weight with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               4  8.922  2.2305  20.741 0.0465 *
+as.factor(self$data$cluster)                                             1  1.127  1.1266  10.476 0.0837 .
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.784  0.7838   7.288 0.1142  
+Residuals                                                                2  0.215  0.1075                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               4  5.299  1.3248   4.270  0.199
+as.factor(self$data$cluster)                                             1  1.403  1.4034   4.523  0.167
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.073  0.0734   0.237  0.675
+Residuals                                                                2  0.621  0.3103               
+
+$performance_decrease_under_thermal_and_Air
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               4  5.819   1.455  26.923 0.0361 *
+as.factor(self$data$cluster)                                             1  1.308   1.308  24.200 0.0389 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.221   0.221   4.089 0.1805  
+Residuals                                                                2  0.108   0.054                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               4  4.133  1.0333   3.414  0.239
+as.factor(self$data$cluster)                                             1  0.132  0.1323   0.437  0.576
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.010  0.0102   0.034  0.871
+Residuals                                                                2  0.605  0.3027               
+
+$performance_decrease_under_noise_and_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               4 10.889   2.722  10.889 0.0859 .
+as.factor(self$data$cluster)                                             1  6.750   6.750  27.000 0.0351 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.083   0.083   0.333 0.6220  
+Residuals                                                                2  0.500   0.250                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               4 2.4076  0.6019   5.427  0.162
+as.factor(self$data$cluster)                                             1 0.1903  0.1903   1.715  0.321
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.2951  0.2951   2.661  0.244
+Residuals                                                                2 0.2218  0.1109               
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: How_long_in_this_role_environment 
+===========================
+Retrying How_long_in_this_role_environment with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  2.592   2.592   10.87 0.02155 * 
+as.factor(self$data$cluster)                2  7.263   3.632   15.23 0.00747 **
+Residuals                                   5  1.192   0.238                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1  4.954   4.954  14.390 0.0127 *
+as.factor(self$data$cluster)                2  0.721   0.361   1.047 0.4170  
+Residuals                                   5  1.721   0.344                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1  2.477  2.4773   15.56 0.0109 *
+as.factor(self$data$cluster)                2  4.183  2.0914   13.14 0.0102 *
+Residuals                                   5  0.796  0.1592                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1  1.010  1.0100   3.898 0.1053  
+as.factor(self$data$cluster)                2  2.576  1.2878   4.970 0.0648 .
+Residuals                                   5  1.296  0.2591                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  6.422   6.422   21.41 0.00570 **
+as.factor(self$data$cluster)                2 10.300   5.150   17.17 0.00576 **
+Residuals                                   5  1.500   0.300                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1 1.0890  1.0890   8.887 0.0308 *
+as.factor(self$data$cluster)                2 1.4132  0.7066   5.767 0.0503 .
+Residuals                                   5 0.6127  0.1225                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Typical_daily_work_schedule 
+===========================
+Retrying Typical_daily_work_schedule with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  0.473   0.473   1.991 0.21736   
+as.factor(self$data$cluster)                2  9.385   4.692  19.728 0.00424 **
+Residuals                                   5  1.189   0.238                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1  0.332  0.3321   0.723 0.4340  
+as.factor(self$data$cluster)                2  4.768  2.3838   5.189 0.0603 .
+Residuals                                   5  2.297  0.4594                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  0.938  0.9377   7.167 0.04397 * 
+as.factor(self$data$cluster)                2  5.864  2.9322  22.411 0.00319 **
+Residuals                                   5  0.654  0.1308                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1 1.1789  1.1789   6.346 0.0532 .
+as.factor(self$data$cluster)                2 2.7736  1.3868   7.465 0.0315 *
+Residuals                                   5 0.9288  0.1858                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  2.347   2.347    9.78 0.02604 * 
+as.factor(self$data$cluster)                2 14.675   7.337   30.57 0.00157 **
+Residuals                                   5  1.200   0.240                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1 0.0975  0.0975   0.664 0.4521  
+as.factor(self$data$cluster)                2 2.2833  1.1416   7.776 0.0292 *
+Residuals                                   5 0.7340  0.1468                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Does_your_work_involve_high_cognitive_load 
+===========================
+Retrying Does_your_work_involve_high_cognitive_load with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  1.825   0.912   7.107 0.0482 * 
+as.factor(self$data$cluster)                2  8.709   4.355  33.918 0.0031 **
+Residuals                                   4  0.514   0.128                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2  3.627  1.8136   5.631 0.0687 .
+as.factor(self$data$cluster)                2  2.481  1.2405   3.852 0.1168  
+Residuals                                   4  1.288  0.3221                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  1.543  0.7714    5.44 0.0723 . 
+as.factor(self$data$cluster)                2  5.346  2.6732   18.85 0.0092 **
+Residuals                                   4  0.567  0.1418                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  2  1.196  0.5979   1.371  0.352
+as.factor(self$data$cluster)                2  1.940  0.9702   2.224  0.224
+Residuals                                   4  1.745  0.4362               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  4.508   2.254   7.513 0.04420 * 
+as.factor(self$data$cluster)                2 12.514   6.257  20.857 0.00766 **
+Residuals                                   4  1.200   0.300                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2 0.7094  0.3547   3.693 0.1234  
+as.factor(self$data$cluster)                2 2.0213  1.0106  10.523 0.0255 *
+Residuals                                   4 0.3842  0.0960                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Actively_adjust_environment_during_IEQ_fluctuations 
+===========================
+Retrying Actively_adjust_environment_during_IEQ_fluctuations with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               2  0.674   0.337   2.776 0.20775
+as.factor(self$data$cluster)                                             2  9.671   4.836  39.820 0.00692
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.338   0.338   2.781 0.19396
+Residuals                                                                3  0.364   0.121                
+                                                                          
+as.factor(self$data[[demographic_column]])                                
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               2  0.112  0.0562   0.089  0.917
+as.factor(self$data$cluster)                                             2  4.800  2.3999   3.813  0.150
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.596  0.5965   0.948  0.402
+Residuals                                                                3  1.888  0.6294               
+
+$performance_decrease_under_thermal_and_Air
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               2  0.783  0.3916   1.986 0.2822  
+as.factor(self$data$cluster)                                             2  6.014  3.0068  15.250 0.0268 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.068  0.0679   0.344 0.5986  
+Residuals                                                                3  0.592  0.1972                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               2  0.210  0.1051   0.292  0.766
+as.factor(self$data$cluster)                                             2  3.166  1.5829   4.394  0.128
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.425  0.4246   1.179  0.357
+Residuals                                                                3  1.081  0.3602               
+
+$performance_decrease_under_noise_and_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               2  3.056   1.528   3.929 0.1452  
+as.factor(self$data$cluster)                                             2 13.929   6.964  17.908 0.0215 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.071   0.071   0.184 0.6971  
+Residuals                                                                3  1.167   0.389                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               2 0.1135  0.0568   0.600 0.6038  
+as.factor(self$data$cluster)                                             2 2.5039  1.2520  13.230 0.0325 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.2135  0.2135   2.256 0.2301  
+Residuals                                                                3 0.2839  0.0946                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: More_sensitive_to_IEQ_changes_due_to_health_conditions 
+===========================
+Retrying More_sensitive_to_IEQ_changes_due_to_health_conditions with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  1.984   1.984  12.258 0.02487
+as.factor(self$data$cluster)                                             2  8.147   4.074  25.165 0.00542
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.268   0.268   1.657 0.26743
+Residuals                                                                4  0.648   0.162                
+                                                                          
+as.factor(self$data[[demographic_column]])                              * 
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.045  0.0451   0.061  0.817
+as.factor(self$data$cluster)                                             2  4.372  2.1860   2.947  0.163
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.012  0.0119   0.016  0.905
+Residuals                                                                4  2.968  0.7419               
+
+$performance_decrease_under_thermal_and_Air
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.244   0.244   1.575 0.27787
+as.factor(self$data$cluster)                                             2  6.433   3.217  20.770 0.00771
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.160   0.160   1.030 0.36754
+Residuals                                                                4  0.619   0.155                
+                                                                          
+as.factor(self$data[[demographic_column]])                                
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               1 0.2134  0.2134   0.361  0.580
+as.factor(self$data$cluster)                                             2 2.2921  1.1460   1.938  0.258
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.0110  0.0110   0.019  0.898
+Residuals                                                                4 2.3648  0.5912               
+
+$performance_decrease_under_noise_and_light
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.272   0.272   0.817 0.41726
+as.factor(self$data$cluster)                                             2 16.575   8.287  24.863 0.00554
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.042   0.042   0.125 0.74152
+Residuals                                                                4  1.333   0.333                
+                                                                          
+as.factor(self$data[[demographic_column]])                                
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               1 0.2354  0.2354   1.714 0.2606  
+as.factor(self$data$cluster)                                             2 2.1467  1.0733   7.816 0.0415 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.1835  0.1835   1.336 0.3121  
+Residuals                                                                4 0.5493  0.1373                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: How_quickly_notice_IEQ_parameter_change 
+===========================
+Retrying How_quickly_notice_IEQ_parameter_change with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  3  8.812  2.9373   19.93 0.00722 **
+as.factor(self$data$cluster)                1  1.646  1.6461   11.17 0.02878 * 
+Residuals                                   4  0.589  0.1474                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3  3.996  1.3318   1.642  0.314
+as.factor(self$data$cluster)                1  0.156  0.1564   0.193  0.683
+Residuals                                   4  3.245  0.8112               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  5.490  1.8302  10.770 0.0219 *
+as.factor(self$data$cluster)                1  1.286  1.2861   7.569 0.0513 .
+Residuals                                   4  0.680  0.1699                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  3  2.324  0.7747   1.445  0.355
+as.factor(self$data$cluster)                1  0.413  0.4130   0.771  0.430
+Residuals                                   4  2.144  0.5361               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3  12.52   4.174   13.91 0.0139 *
+as.factor(self$data$cluster)                1   4.50   4.500   15.00 0.0179 *
+Residuals                                   4   1.20   0.300                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  3 2.0546  0.6849   7.127 0.0440 *
+as.factor(self$data$cluster)                1 0.6758  0.6758   7.033 0.0569 .
+Residuals                                   4 0.3844  0.0961                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Typical_response_to_IEQ_discomfort 
+===========================
+Retrying Typical_response_to_IEQ_discomfort with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  1.261   0.630   2.935 0.16426   
+as.factor(self$data$cluster)                2  8.927   4.464  20.778 0.00771 **
+Residuals                                   4  0.859   0.215                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  2  1.473  0.7366   0.932  0.465
+as.factor(self$data$cluster)                2  2.760  1.3802   1.746  0.285
+Residuals                                   4  3.163  0.7907               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  1.147  0.5735   3.689 0.12360   
+as.factor(self$data$cluster)                2  5.688  2.8438  18.293 0.00971 **
+Residuals                                   4  0.622  0.1555                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  2 0.7709  0.3854   0.907  0.473
+as.factor(self$data$cluster)                2 2.4114  1.2057   2.839  0.171
+Residuals                                   4 1.6990  0.4247               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  2  3.389   1.694   10.17 0.02702 * 
+as.factor(self$data$cluster)                2 14.167   7.083   42.50 0.00202 **
+Residuals                                   4  0.667   0.167                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2 0.6200  0.3100   2.561 0.1923  
+as.factor(self$data$cluster)                2 2.0106  1.0053   8.304 0.0377 *
+Residuals                                   4 0.4842  0.1211                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Ever_requested_workplace_modifications 
+===========================
+Retrying Ever_requested_workplace_modifications with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2  3.857   1.928   9.655 0.0294 *
+as.factor(self$data$cluster)                2  6.392   3.196  16.003 0.0123 *
+Residuals                                   4  0.799   0.200                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  2  3.526  1.7628    3.47  0.134
+as.factor(self$data$cluster)                2  1.839  0.9194    1.81  0.276
+Residuals                                   4  2.032  0.5081               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value   Pr(>F)    
+as.factor(self$data[[demographic_column]])  2  2.184  1.0922   31.36 0.003594 ** 
+as.factor(self$data$cluster)                2  5.133  2.5663   73.69 0.000698 ***
+Residuals                                   4  0.139  0.0348                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2  3.871  1.9355   8.507 0.0362 *
+as.factor(self$data$cluster)                2  0.100  0.0501   0.220 0.8114  
+Residuals                                   4  0.910  0.2275                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq   F value Pr(>F)    
+as.factor(self$data[[demographic_column]])  2  5.422   2.711 4.326e+28 <2e-16 ***
+as.factor(self$data$cluster)                2 12.800   6.400 1.021e+29 <2e-16 ***
+Residuals                                   4  0.000   0.000                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  2 1.5407  0.7703   17.19 0.0109 *
+as.factor(self$data$cluster)                2 1.3949  0.6974   15.56 0.0130 *
+Residuals                                   4 0.1793  0.0448                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Headache_sleepy_at_work_enough_sleep_due_to_light_air 
+===========================
+Retrying Headache_sleepy_at_work_enough_sleep_due_to_light_air with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value   Pr(>F)    
+as.factor(self$data[[demographic_column]])  1  0.479   0.479   2.409 0.171626    
+as.factor(self$data$cluster)                1  9.376   9.376  47.169 0.000469 ***
+Residuals                                   6  1.193   0.199                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1  1.131  1.1313   1.954 0.2117  
+as.factor(self$data$cluster)                1  2.791  2.7908   4.819 0.0706 .
+Residuals                                   6  3.475  0.5791                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value   Pr(>F)    
+as.factor(self$data[[demographic_column]])  1  1.033   1.033    7.60 0.032992 *  
+as.factor(self$data$cluster)                1  5.608   5.608   41.27 0.000672 ***
+Residuals                                   6  0.815   0.136                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1 0.6028  0.6028   1.522 0.2634  
+as.factor(self$data$cluster)                1 1.9025  1.9025   4.804 0.0709 .
+Residuals                                   6 2.3760  0.3960                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value   Pr(>F)    
+as.factor(self$data[[demographic_column]])  1  6.222   6.222   24.89 0.002480 ** 
+as.factor(self$data$cluster)                1 10.500  10.500   42.00 0.000641 ***
+Residuals                                   6  1.500   0.250                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1 0.0955  0.0955    0.78 0.41106   
+as.factor(self$data$cluster)                1 2.2853  2.2853   18.68 0.00497 **
+Residuals                                   6 0.7341  0.1223                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: IEQ_training_receivedWilling_to_join_IEQ_programs 
+===========================
+Retrying IEQ_training_receivedWilling_to_join_IEQ_programs with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  0.983   0.983   7.162 0.04402 * 
+as.factor(self$data$cluster)                2  9.378   4.689  34.167 0.00121 **
+Residuals                                   5  0.686   0.137                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  1  0.261  0.2608   0.383  0.563
+as.factor(self$data$cluster)                2  3.727  1.8637   2.734  0.158
+Residuals                                   5  3.408  0.6817               
+
+$performance_decrease_under_thermal_and_Air
+                                           Df Sum Sq Mean Sq F value Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  0.740  0.7398   4.915 0.0774 . 
+as.factor(self$data$cluster)                2  5.964  2.9820  19.812 0.0042 **
+Residuals                                   5  0.753  0.1505                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                           Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])  1 0.3441  0.3441   0.727  0.433
+as.factor(self$data$cluster)                2 2.1707  1.0853   2.293  0.196
+Residuals                                   5 2.3665  0.4733               
+
+$performance_decrease_under_noise_and_light
+                                           Df Sum Sq Mean Sq F value  Pr(>F)   
+as.factor(self$data[[demographic_column]])  1  2.722   2.722   9.074 0.02968 * 
+as.factor(self$data$cluster)                2 14.000   7.000  23.333 0.00291 **
+Residuals                                   5  1.500   0.300                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                           Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])  1 0.2461  0.2461   2.111 0.2059  
+as.factor(self$data$cluster)                2 2.2859  1.1430   9.806 0.0186 *
+Residuals                                   5 0.5828  0.1166                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+
+===========================
+CLUSTERING: Language 
+===========================
+Retrying Language with k_max = 8 (usable rows = 9 )
+Elbow method detected optimal k = 3 | Final k used: 3 
+Cluster analysis completed with 3 clusters on variables productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+  productivity Work_effectively performance_decrease_under_thermal_and_Air Sensitivity
+1   -2.3074769        1.4113884                                 -2.0834595 -1.81190579
+2   -0.3672177        0.6898226                                 -0.6564504  0.61983027
+3    0.5069854       -0.4651723                                  0.5660600  0.09537421
+  performance_decrease_under_noise_and_light Combined_Effect_of_Air_thermal_noise_light
+1                                 -1.6932834                                 -2.1547575
+2                                 -1.0306942                                 -0.3087775
+3                                  0.6257786                                  0.4620521
+$productivity
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.582   0.582   3.949 0.11784
+as.factor(self$data$cluster)                                             2  9.738   4.869  33.039 0.00326
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.138   0.138   0.940 0.38727
+Residuals                                                                4  0.589   0.147                
+                                                                          
+as.factor(self$data[[demographic_column]])                                
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Work_effectively
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.378  0.3784   0.466  0.532
+as.factor(self$data$cluster)                                             2  3.772  1.8858   2.325  0.214
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.002  0.0020   0.002  0.963
+Residuals                                                                4  3.245  0.8112               
+
+$performance_decrease_under_thermal_and_Air
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.073   0.073   0.428 0.54873
+as.factor(self$data$cluster)                                             2  6.703   3.351  19.723 0.00848
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.001   0.001   0.006 0.94036
+Residuals                                                                4  0.680   0.170                
+                                                                          
+as.factor(self$data[[demographic_column]])                                
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Sensitivity
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)
+as.factor(self$data[[demographic_column]])                               1 0.0023  0.0023   0.004  0.951
+as.factor(self$data$cluster)                                             2 2.6899  1.3450   2.509  0.197
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.0448  0.0448   0.084  0.787
+Residuals                                                                4 2.1442  0.5361               
+
+$performance_decrease_under_noise_and_light
+                                                                        Df Sum Sq Mean Sq F value  Pr(>F)
+as.factor(self$data[[demographic_column]])                               1  0.008   0.008   0.026 0.87868
+as.factor(self$data$cluster)                                             2 16.902   8.451  28.170 0.00439
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1  0.112   0.112   0.375 0.57339
+Residuals                                                                4  1.200   0.300                
+                                                                          
+as.factor(self$data[[demographic_column]])                                
+as.factor(self$data$cluster)                                            **
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)   
+Residuals                                                                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+$Combined_Effect_of_Air_thermal_noise_light
+                                                                        Df Sum Sq Mean Sq F value Pr(>F)  
+as.factor(self$data[[demographic_column]])                               1 0.3884  0.3884   4.042 0.1147  
+as.factor(self$data$cluster)                                             2 2.3408  1.1704  12.179 0.0199 *
+as.factor(self$data[[demographic_column]]):as.factor(self$data$cluster)  1 0.0012  0.0012   0.013 0.9162  
+Residuals                                                                4 0.3844  0.0961                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Detected elbow k: 3 | Final k used: 3 
+All cluster plots saved: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/clusterAnalysisSecond/All_ClusterAnalysis_Plots.pdf 
+
+=== Generating cluster summary visualizations ===
+PDF plot saved: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/clusterAnalysisSecond/Occupant_Segmentation_k3.pdf 
+
+Saved PDF (all cluster plots): /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/clusterAnalysisSecond/All_ClusterAnalysis_Plots.pdf 
+Saved PNGs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/clusterAnalysisSecond/plots 
+Saved TXT: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/clusterAnalysisSecond/ClusterAnalysisResult.txt 
+Saved CSVs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/clusterAnalysisSecond 
+Files written:
+ [1] "All_ClusterAnalysis_Plots.pdf"                                                   
+ [2] "Cluster_assignments.csv"                                                         
+ [3] "Cluster_centers_scaled.csv"                                                      
+ [4] "Cluster_k_summary.csv"                                                           
+ [5] "ClusterAnalysisResult.txt"                                                       
+ [6] "Occupant_Segmentation_k3.pdf"                                                    
+ [7] "plots/cluster_k_summary.png"                                                     
+ [8] "plots/cluster_profile_Actively_adjust_environment_during_IEQ_fluctuations.png"   
+ [9] "plots/cluster_profile_Age.png"                                                   
+[10] "plots/cluster_profile_Country.png"                                               
+[11] "plots/cluster_profile_Does_your_work_involve_high_cognitive_load.png"            
+[12] "plots/cluster_profile_Ever_requested_workplace_modifications.png"                
+[13] "plots/cluster_profile_Gender.png"                                                
+[14] "plots/cluster_profile_Headache_sleepy_at_work_enough_sleep_due_to_light_air.png" 
+[15] "plots/cluster_profile_height.png"                                                
+[16] "plots/cluster_profile_How_long_in_this_role_environment.png"                     
+[17] "plots/cluster_profile_How_quickly_notice_IEQ_parameter_change.png"               
+[18] "plots/cluster_profile_IEQ_training_receivedWilling_to_join_IEQ_programs.png"     
+[19] "plots/cluster_profile_Language.png"                                              
+[20] "plots/cluster_profile_More_sensitive_to_IEQ_changes_due_to_health_conditions.png"
+[21] "plots/cluster_profile_profession.png"                                            
+[22] "plots/cluster_profile_Typical_daily_work_schedule.png"                           
+[23] "plots/cluster_profile_Typical_response_to_IEQ_discomfort.png"                    
+[24] "plots/cluster_profile_Weight.png"                                                
+[25] "plots/cluster_sizes_stacked.png"                                                 
+[26] "plots/Occupant_Segmentation_k3.png"                                              
+There were 18 warnings (use warnings() to see them)

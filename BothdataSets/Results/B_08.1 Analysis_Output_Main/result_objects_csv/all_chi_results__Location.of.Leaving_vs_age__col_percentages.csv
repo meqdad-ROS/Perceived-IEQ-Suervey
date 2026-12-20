@@ -1,0 +1,37 @@
+"Var1","Var2","Freq"
+"Australia","18 - 30",0
+"East Europ","18 - 30",5.88
+"GCC","18 - 30",52.94
+"Mediterranean","18 - 30",32.77
+"North America","18 - 30",0.84
+"Oceania","18 - 30",0
+"Sudan","18 - 30",0
+"Sweden","18 - 30",7.56
+"Yemen","18 - 30",0
+"Australia","30 - 45",0.35
+"East Europ","30 - 45",2.81
+"GCC","30 - 45",67.72
+"Mediterranean","30 - 45",21.75
+"North America","30 - 45",2.81
+"Oceania","30 - 45",2.11
+"Sudan","30 - 45",0
+"Sweden","30 - 45",2.46
+"Yemen","30 - 45",0
+"Australia","45 - 60",0
+"East Europ","45 - 60",0
+"GCC","45 - 60",67.33
+"Mediterranean","45 - 60",24
+"North America","45 - 60",4
+"Oceania","45 - 60",2.67
+"Sudan","45 - 60",0.67
+"Sweden","45 - 60",1.33
+"Yemen","45 - 60",0
+"Australia","Above 60",0
+"East Europ","Above 60",0
+"GCC","Above 60",50
+"Mediterranean","Above 60",27.78
+"North America","Above 60",0
+"Oceania","Above 60",11.11
+"Sudan","Above 60",0
+"Sweden","Above 60",5.56
+"Yemen","Above 60",5.56

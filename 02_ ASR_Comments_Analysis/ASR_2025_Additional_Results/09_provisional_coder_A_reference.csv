@@ -1,0 +1,118 @@
+"row_id","language","text","substantive","thermal","air","acoustic","lighting","multiple_explicit","all_general","personal_adjustment","relocation_or_break","request_or_escalation","control_barrier","work_impairment","no_or_little_impact","other_context"
+1,"Arabic","Noise and High sounds conseders the most important",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+2,"English","All combined but mostly the air quality and thermal condition",1,1,1,0,0,1,1,0,0,0,0,0,0,0
+3,"English","Inform the control room to adjust the situation",1,0,0,0,0,0,0,0,0,1,0,0,0,0
+4,"English","N/a",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+5,"Arabic","No",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+6,"English","Noise.I use vacuum earphones and some background music during work in office.merci",1,0,0,1,0,0,0,1,0,0,0,0,0,0
+7,"English","None",1,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,"English","Oder is also an important factor",1,0,1,0,0,0,0,0,0,0,0,0,0,0
+9,"English","The most important for me is to have access to sunlight through large windows and to be able to open the window to have fresh air",1,0,1,0,1,1,0,0,0,0,0,0,0,0
+10,"English","Thermal comfort",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+11,"English","Thermal conditions, if the place is too cold or too hot, my productivity level is zero.",1,1,0,0,0,0,0,0,0,0,0,1,0,0
+12,"Arabic","Yes, I already requested modification",1,0,0,0,0,0,0,0,0,1,0,0,0,0
+13,"Arabic","Yes, it's usually affected by changing the location, whether it's lighting, lightning, or the air temperature or light.",1,1,0,0,1,1,0,0,1,0,0,0,0,0
+14,"Arabic","yes its affect productiviy heavely",1,0,0,0,0,0,0,0,0,0,0,1,0,0
+15,"Arabic","Yes, I requested from the supervisor to cooperate with me in improving the quality of the indoor environment.",1,0,0,0,0,0,0,0,0,1,0,0,0,0
+16,"Arabic","Yes, it's caused by loud noises.",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+17,"Arabic","Lighting and heat) kitchen environment 😉",1,1,0,0,1,1,0,0,0,0,0,0,0,1
+18,"Arabic","What bothers me the most is the air. I cannot sit in the office if someone is smoking inside the place, but to no avail I repeatedly tell them not to smoke. The presence of air conditioners with control available to everyone affects my productivity, as some colleagues think that it is competition and lower the air conditioning instead of setting it at a temperature suitable for everyone.",1,1,1,0,0,1,0,0,0,1,1,1,0,0
+19,"Arabic","lighting",1,0,0,0,1,0,0,0,0,0,0,0,0,0
+20,"Arabic","Lighting and Noise",1,0,0,1,1,1,0,0,0,0,0,0,0,0
+21,"Arabic","Lighting and temperature",1,1,0,0,1,1,0,0,0,0,0,0,0,0
+22,"Arabic","Lighting and Sound",1,0,0,1,1,1,0,0,0,0,0,0,0,0
+23,"Arabic","Lighting",1,0,0,0,1,0,0,0,0,0,0,0,0,0
+24,"Arabic","Priority goes to sound, then air, then lighting, then heat. For sound, I would change the place, or waste time, or change my work schedule. As for air and heat, having windows and a spare coat for the conditions is sufficient. As for lighting, I take precautions by coming early to inspect the place and find a solution for it, or change it.",1,1,1,1,1,1,0,1,1,0,0,1,0,0
+25,"Arabic","Lighting",1,0,0,0,1,0,0,0,0,0,0,0,0,0
+26,"Arabic","Lighting",1,0,0,0,1,0,0,0,0,0,0,0,0,0
+27,"Arabic","Lighting by increasing Luminiares",1,0,0,0,1,0,0,0,0,0,0,0,0,0
+28,"Arabic","You can't control the air conditioning in the office.. and the office gets very cold sometimes, which makes me go out of the office and sometimes sit in the car to get some heat",1,1,0,0,0,0,0,0,1,0,1,1,0,0
+29,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+30,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+31,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+32,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+33,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+34,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+35,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+36,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+37,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+38,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+39,"Arabic","Temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+40,"Arabic","Temperature and Lighting",1,1,0,0,1,1,0,0,0,0,0,0,0,0
+41,"Arabic","Temperature and Lighting",1,1,0,0,1,1,0,0,0,0,0,0,0,0
+42,"Arabic","Temperature and sound",1,1,0,1,0,1,0,0,0,0,0,0,0,0
+43,"Arabic","Heat and acoustics, yes it affected, demand to change the location and install a noise deterrent",1,1,0,1,0,1,0,0,1,1,0,1,0,0
+44,"Arabic","Temperature and Air",1,1,1,0,0,1,0,0,0,0,0,0,0,0
+45,"Arabic","Temperature, lighting, acoustics, and air quality are highly influential because we are in a chemical laboratory. The lack of any of these at its optimal level can sometimes lead to work shutdowns. Therefore, we sometimes request the maintenance department to add air conditioning, fix lighting, or increase airflow to the lab.",1,1,1,1,1,1,0,0,0,1,0,1,0,1
+46,"Arabic","Heat and lighting: The air conditioning temperature is high in the summer and low in the winter, and you can't easily adjust it. As for the lighting, I think its design is uncomfortable, and the best solution is to turn it off and rely on the projector's lighting in addition to natural lighting from the windows.",1,1,0,0,1,1,0,1,0,0,1,0,0,0
+47,"Arabic","Temperature and sound",1,1,0,1,0,1,0,0,0,0,0,0,0,0
+48,"Arabic","Heat and Noise
+Working late during the day to avoid extreme heat and noise. Instructions have been put in place to mitigate this phenomenon.",1,1,0,1,0,1,0,0,1,0,0,1,0,0
+49,"Arabic","Temperature and sound",1,1,0,1,0,1,0,0,0,0,0,0,0,0
+50,"Arabic","Temperature and Lighting",1,1,0,0,1,1,0,0,0,0,0,0,0,0
+51,"Arabic","Temperature and Air",1,1,1,0,0,1,0,0,0,0,0,0,0,0
+52,"Arabic","Heat and sound. I changed the air conditioning settings, but to control the sound and noise I focus on closing the office door.",1,1,0,1,0,1,0,1,0,0,0,0,0,0
+53,"Arabic","Heat... The high temperature of the general atmosphere affects my productivity. I immediately change the conditions and prepare them for work and production.",1,1,0,0,0,0,0,1,0,0,0,1,0,0
+54,"Arabic","Temperature and Air",1,1,1,0,0,1,0,0,0,0,0,0,0,0
+55,"Arabic","The heat and the acoustics. Yes, they affected me, but only slightly. Moving to another location.",1,1,0,1,0,1,0,0,1,0,0,0,1,0
+56,"Arabic","Heat... If I feel hot, I stop working.",1,1,0,0,0,0,0,0,1,0,0,1,0,0
+57,"Arabic","Honestly, I didn't understand anything because I am a housewive, I tried to answer according to the nature of the house and my work in it.",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+58,"Arabic","Sound",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+59,"Arabic","Sound",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+60,"Arabic","Sound",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+61,"Arabic","Sound",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+62,"Arabic","Sound and Lighting",1,0,0,1,1,1,0,0,0,0,0,0,0,0
+63,"Arabic","Temperature and sound",1,1,0,1,0,1,0,0,0,0,0,0,0,0
+64,"Arabic","Temperature and Air",1,1,1,0,0,1,0,0,0,0,0,0,0,0
+65,"Arabic","Acoustics and lighting affect the work.",1,0,0,1,1,1,0,0,0,0,0,1,0,0
+66,"Arabic","Acoustics, lighting, heat, and air",1,1,1,1,1,1,0,0,0,0,0,0,0,0
+67,"Arabic","Acoustics and noise-cancelling headphones were requested.",1,0,0,1,0,0,0,0,0,1,0,0,0,0
+68,"Arabic","Lighting, I requested modification directly",1,0,0,0,1,0,0,0,0,1,0,0,0,0
+69,"Arabic","Thermal comfort and Airquality",1,1,1,0,0,1,0,0,0,0,0,0,0,0
+70,"Arabic","Air",1,0,1,0,0,0,0,0,0,0,0,0,0,0
+71,"Arabic","Air",1,0,1,0,0,0,0,0,0,0,0,0,0,0
+72,"Arabic","Air",1,0,1,0,0,0,0,0,0,0,0,0,0,0
+73,"Arabic","Air",1,0,1,0,0,0,0,0,0,0,0,0,0,0
+74,"Arabic","The most important factors are temperature and acoustics, primarily because they are easily sensed, followed by lighting and air quality.",1,1,1,1,1,1,0,0,0,0,0,0,0,0
+75,"Arabic","The office lighting, which I turn off daily and use natural lighting.",1,0,0,0,1,0,0,1,0,0,0,0,0,0
+76,"Arabic","I adjest all of them as much as I can",1,0,0,0,0,0,1,1,0,0,0,0,0,0
+77,"Arabic","Since I work from home, it's my daily routine. I can't determine this.",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+78,"Arabic","The distribution of air conditioning vents doesn't match the room layout, which leads to some rooms being cooler than others.",1,1,0,0,0,0,0,0,0,0,1,0,0,1
+79,"Arabic","I have the flexibility to control all the factors, lighting and temperature, or change my location, and this somewhat improves my concentration and comfort. Noise and air quality are unsolvable. The place is full of sunlight, but unfortunately, all the windows don't open, so the indoor air is clearly stifled.",1,1,1,1,1,1,0,1,1,0,1,1,1,0
+80,"Arabic","All of these factors, yes, negatively impact productivity, and I haven't taken any action.",1,0,0,0,0,0,1,0,0,0,0,1,0,0
+81,"Arabic","All of them",1,0,0,0,0,0,1,0,0,0,0,0,0,0
+82,"Arabic","All of them",1,0,0,0,0,0,1,0,0,0,0,0,0,0
+83,"Arabic","All of them have an impact, but air (bad odors) are the biggest factor for me. Bad odors can prevent me from working if they are severe. Other factors also have an impact, depending on how much they deviate from the normal range.",1,0,1,0,0,0,1,0,0,0,0,1,0,0
+84,"Arabic","All of them affect my productivity at work.",1,0,0,0,0,0,1,0,0,0,0,1,0,0
+85,"Arabic","The quality of lighting greatly affects me, especially if the lighting is too bright to the point of being annoying or too dim to the point of boredom.",1,0,0,0,1,0,0,0,0,0,0,1,0,0
+86,"Arabic","The quality of the sound environment requires isolation from external noise. Soundproofing headphones were installed. The lighting is uncomfortable for the eyes. I requested a change in the lighting, but it was not approved.",1,0,0,1,1,1,0,1,0,1,1,1,0,0
+87,"Arabic","The quality was adjusted to suit the work environment.",1,0,0,0,0,0,0,0,0,0,0,0,0,1
+88,"Arabic","Lighting Quality",1,0,0,0,1,0,0,0,0,0,0,0,0,0
+89,"Arabic","I changed my lifestyle and got my own room.",1,0,0,0,0,0,0,1,1,0,0,0,0,1
+90,"Arabic","All of them Yes, the quality has affected my productivity - I am trying to adapt to it",1,0,0,0,0,0,1,1,0,0,0,1,0,0
+91,"Arabic","All do not effect",1,0,0,0,0,0,1,0,0,0,0,0,1,0
+92,"Arabic","No",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+93,"Arabic","Nothing",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+94,"Arabic","I don't have time to think about the answer, but we will cooperate with a specialized company.",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+95,"Arabic","My field of work in the pharmaceutical industry are highly affected by internal environmental influences, which can sometimes lead to a complete halt in production in the event of excessive heat, humidity, lighting, or air pollution.",1,1,1,0,1,1,0,0,0,0,0,1,0,1
+96,"Arabic","Average importance",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+97,"Arabic","The lighting must be good so that it does not harm us in our work, and the air must be good so that we feel comfortable and can complete our work as quickly as possible.",1,0,1,0,1,1,0,0,0,0,0,1,0,0
+192,"English","Bright light, I Switch them off every time I enter my office",1,0,0,0,1,0,0,1,0,0,0,0,0,0
+193,"Arabic","High Temperature or noisy AC unit caused an uncomfortable space which need to be adjusted to resolved immediately to avoid disturbance in the workplace",1,1,0,1,0,1,0,0,0,0,0,1,0,0
+194,"Arabic","temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+195,"Arabic","I immediately change my place to a closed meeting room or a closed booth in a rented workspace. Or a café shop.",1,0,0,0,0,0,0,0,1,0,0,0,0,1
+196,"Arabic","The school work environment often contains noise pollution due to student play or the school bell, as well as ventilation and indoor temperature in the school building.",1,1,1,1,0,1,0,0,0,0,0,0,0,1
+197,"Arabic","Temperature / Light / Air",1,1,1,0,1,1,0,0,0,0,0,0,0,0
+199,"Arabic","Light / Air",1,0,1,0,1,1,0,0,0,0,0,0,0,0
+201,"Arabic","Temperature, a little but not much, adjusting the temperature of the air conditioner",1,1,0,0,0,0,0,1,0,0,0,0,1,0
+204,"Arabic","Air",1,0,1,0,0,0,0,0,0,0,0,0,0,0
+205,"Arabic","Lighting, yes it did, I often ask anyone close to the bulb to dim the lights so that the white colour is less intense.",1,0,0,0,1,0,0,0,0,1,0,0,0,0
+206,"Arabic","temperature",1,1,0,0,0,0,0,0,0,0,0,0,0,0
+207,"Arabic","Temperature, we asked to adjust the temperature of the air conditioners",1,1,0,0,0,0,0,0,0,1,0,0,0,0
+209,"Arabic","temperature and ventilation",1,1,1,0,0,1,0,0,0,0,0,0,0,0
+210,"Arabic","The air is often muffled inside halls and offices, even if the temperature is favourable.",1,1,1,0,0,1,0,0,0,0,1,1,0,0
+212,"Arabic","Lighting and sound have the biggest impact, and I can often control the sound more than the lighting",1,0,0,1,1,1,0,1,0,0,0,0,0,0
+213,"Arabic","The noisy, white, high-powered lighting and the uncomfortable chairs and desks that are not designed for studying and listening to a two-hour lecture without moving",1,0,0,1,1,1,0,0,0,0,0,1,0,1
+215,"Arabic","Acoustics, Yes / If it gives me a headache, I take a break in a quiet place",1,0,0,1,0,0,0,0,1,0,0,1,0,0
+216,"Arabic","Heat and light, yes / I tried to change it and asked for help from the administrators",1,1,0,0,1,1,0,0,0,1,0,0,0,0
+218,"Arabic","Air Quality and Sound",1,0,1,1,0,1,0,0,0,0,0,0,0,0

@@ -1,0 +1,53 @@
+Factor Analysis using method =  pa
+Call: psych::fa(r = items, nfactors = 4, rotate = "oblimin", fm = "pa")
+Standardized loadings (pattern matrix) based upon correlation matrix
+          item    PA1    PA2    PA4    PA3    h2    u2  com
+SEN_SQ       3  0.737                      0.549 0.451 1.07
+SEN_TC       2  0.722                      0.559 0.441 1.10
+SEN_LQ       4  0.636                      0.426 0.574 1.10
+SEN_AQ       1  0.622                      0.407 0.593 1.09
+PER_LQ       7         0.680               0.488 0.512 1.15
+PER_SQ       8         0.612               0.416 0.584 1.42
+PER_TC       6         0.568         0.379 0.536 0.464 2.05
+PER_AQ       5         0.477               0.325 0.675 1.75
+EFF_AQ      11                0.663        0.446 0.554 1.01
+EFF_OTHER   13                0.642        0.453 0.547 1.14
+EFF_TC      12                0.430        0.239 0.761 1.24
+EFF_SQ      10                       0.662 0.540 0.460 1.27
+EFF_LQ       9                       0.396 0.250 0.750 1.90
+
+                        PA1   PA2   PA4   PA3
+SS loadings           1.928 1.437 1.295 0.973
+Proportion Var        0.148 0.111 0.100 0.075
+Cumulative Var        0.148 0.259 0.358 0.433
+Proportion Explained  0.342 0.255 0.230 0.173
+Cumulative Proportion 0.342 0.597 0.827 1.000
+
+ With factor correlations of 
+       PA1    PA2    PA4    PA3
+PA1  1.000 -0.082  0.281  0.019
+PA2 -0.082  1.000 -0.191 -0.043
+PA4  0.281 -0.191  1.000  0.068
+PA3  0.019 -0.043  0.068  1.000
+
+Mean item complexity =  1.3
+Test of the hypothesis that 4 factors are sufficient.
+
+df null model =  78  with the objective function =  2.991 with Chi Square =  1070.373
+df of  the model are 32  and the objective function was  0.404 
+
+The root mean square of the residuals (RMSR) is  0.042 
+The df corrected root mean square of the residuals is  0.065 
+
+The harmonic n.obs is  364 with the empirical chi square  98.377  with prob <  1.13e-08 
+The total n.obs was  364  with Likelihood Chi Square =  143.467  with prob <  4.63e-16 
+
+Tucker Lewis Index of factoring reliability =  0.724
+RMSEA index =  0.0978  and the 90 % confidence intervals are  0.082 0.1146
+BIC =  -45.242
+Fit based upon off diagonal values = 0.962
+Measures of factor score adequacy             
+                                                    PA1   PA2   PA4   PA3
+Correlation of (regression) scores with factors   0.893 0.854 0.833 0.806
+Multiple R square of scores with factors          0.797 0.729 0.693 0.650
+Minimum correlation of possible factor scores     0.593 0.458 0.386 0.299

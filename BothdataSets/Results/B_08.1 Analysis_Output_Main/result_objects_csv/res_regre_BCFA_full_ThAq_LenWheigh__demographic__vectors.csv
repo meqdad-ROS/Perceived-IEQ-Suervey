@@ -1,0 +1,16 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.121139134175037
+"coefficients",2,"Sensitivity",0.190739691041186
+"coefficients",3,"Li_So_Effect",0.890687599321365
+"coefficients",4,"Performance",-0.229962786290059
+"coefficients",5,"Length160 - 170",-0.0607123092760744
+"coefficients",6,"Length170 - 180",-0.0893866965059064
+"coefficients",7,"Length180 - 190",-0.0858926037367049
+"coefficients",8,"Lengthmore than 190",-0.110660688124471
+"coefficients",9,"LengthUnder 150",0.0793895215894278
+"coefficients",10,"Weight>=131 kg",0.0419100053588052
+"coefficients",11,"Weight101-115 kg",0.0123770734632198
+"coefficients",12,"Weight116-130 kg",0.0946573539183971
+"coefficients",13,"Weight56-70 kg",-0.107563387630235
+"coefficients",14,"Weight71-85 kg",-0.0482180599422706
+"coefficients",15,"Weight86-100 kg",-0.110576666472793

@@ -1,0 +1,30 @@
+Run started: 2026-12-19 19:46:17 
+Performance.csv not found. Using performance items from: First Data Set.xlsx 
+Rows used: 364 
+
+ Performance_under_AQ Performance_under_TC Performance_under_LQ
+ Min.   :1.000        Min.   :1.000        Min.   :1.000       
+ 1st Qu.:2.000        1st Qu.:1.000        1st Qu.:2.000       
+ Median :3.000        Median :2.000        Median :3.000       
+ Mean   :2.613        Mean   :2.239        Mean   :2.679       
+ 3rd Qu.:3.000        3rd Qu.:3.000        3rd Qu.:4.000       
+ Max.   :5.000        Max.   :5.000        Max.   :5.000       
+ Performance_under_SQ
+ Min.   :1.00        
+ 1st Qu.:1.00        
+ Median :2.00        
+ Mean   :2.44        
+ 3rd Qu.:3.00        
+ Max.   :5.00        
+
+Performance factor score summary:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.9778  1.9686  2.5087  2.4963  2.9958  5.0139 
+
+Factor loadings:
+Performance_under_AQ Performance_under_TC Performance_under_LQ 
+               0.529                0.564                0.631 
+Performance_under_SQ 
+               0.555 
+
+Analysis completed. Results saved to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/All-Dataandother R code/result/R-code_Performance 

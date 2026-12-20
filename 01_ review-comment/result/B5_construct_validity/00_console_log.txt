@@ -1,0 +1,244 @@
+Run started: 2026-12-19 19:25:52 
+Output dir : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/review-comment/result/B5_construct_validity 
+File : ../SRC_Data/SecondDataSet-Cleaned-Final-Analyzed.csv 
+Rows : 219  Columns: 41 
+
+Item range check (expected 1 to 5):
+            [,1] [,2]
+bel_noise      1    5
+bel_light      1    5
+bel_thermal    1    5
+bel_air        1    5
+res_air        1    5
+res_thermal    1    5
+res_light      1    5
+res_noise      1    5
+sen_light      1    5
+sen_noise      1    5
+sen_thermal    1    5
+sen_air        1    5
+dec_air        1    5
+dec_thermal    1    5
+dec_noise      1    5
+dec_light      1    5
+comb_thli      1    5
+comb_airno     1    5
+informed       1    5
+culture        1    5
+
+Missing values per item:
+ bel_air informed  culture 
+       2        2        3 
+Fully duplicated response rows (flag only, none removed): 4 
+
+Participant flow: 219 received -> 214 with complete data on all CFA items (used for every model below,
+so that fit indices and chi-square differences are comparable).
+              n mean   sd  skew kurtosis
+bel_noise   214 3.81 1.07 -0.58    -0.47
+bel_light   214 3.73 1.07 -0.68    -0.08
+bel_thermal 214 3.99 1.05 -0.81    -0.07
+bel_air     214 3.87 1.01 -0.61    -0.14
+res_air     214 3.15 1.29 -0.16    -0.99
+res_thermal 214 3.00 1.35  0.01    -1.14
+res_light   214 3.06 1.29 -0.12    -1.02
+res_noise   214 3.01 1.35 -0.01    -1.17
+sen_light   214 3.75 1.06 -0.65    -0.11
+sen_noise   214 3.84 1.13 -0.72    -0.36
+sen_thermal 214 3.86 1.13 -0.84    -0.13
+sen_air     214 3.70 1.09 -0.61    -0.29
+dec_air     214 3.69 1.03 -0.52    -0.23
+dec_thermal 214 3.77 0.98 -0.46    -0.28
+dec_noise   214 3.71 1.01 -0.28    -0.71
+dec_light   214 3.40 1.00 -0.30    -0.22
+comb_thli   214 3.91 1.07 -0.81     0.02
+comb_airno  214 3.75 1.08 -0.68    -0.09
+informed    214 3.60 1.13 -0.55    -0.33
+culture     214 3.76 1.21 -0.70    -0.42
+
+== 2a. Fit indices (WLSMV, scaled; N = 214 ) ==
+                  chisq.scaled df.scaled pvalue.scaled cfi.scaled tli.scaled rmsea.scaled rmsea.ci.lower.scaled
+M0 published (6f)      403.674       155             0      0.955      0.944        0.087                 0.076
+M1 repaired (6f)       374.973       120             0      0.953      0.941        0.100                 0.089
+M2 repaired (5f)       394.741       125             0      0.951      0.940        0.101                 0.090
+                  rmsea.ci.upper.scaled  srmr
+M0 published (6f)                 0.097 0.069
+M1 repaired (6f)                  0.111 0.070
+M2 repaired (5f)                  0.112 0.073
+
+== 2b. Standardized loadings, M0 (published structure) ==
+             lhs         rhs est.std    se pvalue
+   Belief_Impact   bel_noise   0.858 0.022      0
+   Belief_Impact   bel_light   0.838 0.023      0
+   Belief_Impact bel_thermal   0.902 0.021      0
+   Belief_Impact     bel_air   0.874 0.018      0
+ Work_Resilience     res_air   0.869 0.018      0
+ Work_Resilience res_thermal   0.924 0.014      0
+ Work_Resilience   res_light   0.853 0.020      0
+ Work_Resilience   res_noise   0.852 0.021      0
+     Sensitivity   sen_light   0.824 0.029      0
+     Sensitivity   sen_noise   0.791 0.037      0
+     Sensitivity sen_thermal   0.829 0.040      0
+     Sensitivity     sen_air   0.782 0.036      0
+ Decr_ThermalAir    informed   0.429 0.061      0
+ Decr_ThermalAir     dec_air   0.748 0.038      0
+ Decr_ThermalAir dec_thermal   0.849 0.033      0
+ Decr_NoiseLight   dec_noise   0.815 0.037      0
+ Decr_NoiseLight   dec_light   0.739 0.043      0
+ Combined_Impact   comb_thli   0.897 0.025      0
+ Combined_Impact  comb_airno   0.851 0.026      0
+ Combined_Impact     culture   0.528 0.059      0
+
+== 2c. CR / AVE, M1 ==
+          factor k min_loading    CR   AVE
+   Belief_Impact 4        0.84 0.925 0.754
+ Combined_Impact 2        0.86 0.874 0.776
+ Decr_NoiseLight 2        0.73 0.753 0.605
+ Decr_ThermalAir 2        0.74 0.769 0.626
+     Sensitivity 4        0.78 0.882 0.651
+ Work_Resilience 4        0.85 0.929 0.766
+
+== 2c. CR / AVE, M2 ==
+              factor k min_loading    CR   AVE
+       Belief_Impact 4        0.84 0.925 0.754
+     Combined_Impact 2        0.86 0.874 0.776
+ Perceived_Decrement 4        0.67 0.823 0.539
+         Sensitivity 4        0.78 0.882 0.651
+     Work_Resilience 4        0.85 0.929 0.766
+
+== 2d. Fornell-Larcker, M1 (violates = TRUE: weak discriminant validity) ==
+                f1              f2      r sqrtAVE_min violates
+1    Belief_Impact Work_Resilience  0.133       0.868    FALSE
+2    Belief_Impact     Sensitivity  0.643       0.807    FALSE
+3  Work_Resilience     Sensitivity  0.191       0.807    FALSE
+4    Belief_Impact Decr_ThermalAir  0.652       0.791    FALSE
+5  Work_Resilience Decr_ThermalAir  0.063       0.791    FALSE
+6      Sensitivity Decr_ThermalAir  0.497       0.791    FALSE
+7    Belief_Impact Decr_NoiseLight  0.650       0.778    FALSE
+8  Work_Resilience Decr_NoiseLight -0.055       0.778    FALSE
+9      Sensitivity Decr_NoiseLight  0.297       0.778    FALSE
+10 Decr_ThermalAir Decr_NoiseLight  0.796       0.778     TRUE
+11   Belief_Impact Combined_Impact  0.642       0.868    FALSE
+12 Work_Resilience Combined_Impact -0.051       0.875    FALSE
+13     Sensitivity Combined_Impact  0.532       0.807    FALSE
+14 Decr_ThermalAir Combined_Impact  0.766       0.791    FALSE
+15 Decr_NoiseLight Combined_Impact  0.725       0.778    FALSE
+
+== 2e. Test rho(ThermalAir, NoiseLight) = 1 versus free (nested, scaled difference) ==
+
+Scaled Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the robust test that should be reported per 
+   model. A robust difference test is a function of two standard (not robust) statistics.
+
+      Df AIC BIC  Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)    
+fit1 120         277.70                                          
+fx   121         287.39     14.413 0.20149       1  0.0001468 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Interpretation: p = 0.0001468; latent r = 0.80. Statistically distinguishable, but if r is close to the sqrt(AVE) limit (see 2d) the factors overlap heavily; M2 (merged) is the parsimonious alternative. Choose on theory and report both.
+
+== 2f. Reliability of short scales (last row: Cronbach alpha, 4 items) ==
+                           r_polychoric Spearman_Brown
+Decr_ThermalAir                   0.622          0.767
+Decr_NoiseLight                   0.602          0.751
+Combined_Impact                   0.775          0.873
+Perceived_Decrement_4items           NA          0.785
+
+== 2g. Fit including the domain-residual model ==
+                                         chisq.scaled df.scaled pvalue.scaled cfi.scaled tli.scaled rmsea.scaled
+M0 published (6f)                             403.674       155             0      0.955      0.944        0.087
+M1 repaired (6f)                              374.973       120             0      0.953      0.941        0.100
+M2 repaired (5f)                              394.741       125             0      0.951      0.940        0.101
+M3 = M2 + domain residuals (exploratory)      292.978       101             0      0.965      0.947        0.094
+                                         rmsea.ci.lower.scaled rmsea.ci.upper.scaled  srmr
+M0 published (6f)                                        0.076                 0.097 0.069
+M1 repaired (6f)                                         0.089                 0.111 0.070
+M2 repaired (5f)                                         0.090                 0.112 0.073
+M3 = M2 + domain residuals (exploratory)                 0.082                 0.107 0.060
+
+Largest modification indices for M2 (exploratory; do not add paths without theory):
+         lhs op         rhs     mi   epc
+   bel_noise ~~   dec_noise 26.847 0.254
+ Sensitivity =~ dec_thermal 19.489 0.264
+     res_air ~~ res_thermal 19.109 0.203
+   res_light ~~   res_noise 18.272 0.180
+   bel_noise ~~   bel_light 18.196 0.168
+
+== 3. Correlations (Spearman) among repaired scores ==
+                    Belief_Impact Work_Resilience Sensitivity Combined_Impact Perceived_Decrement
+Belief_Impact                1.00            0.10        0.51            0.52                0.52
+Work_Resilience              0.10            1.00        0.12           -0.05                0.03
+Sensitivity                  0.51            0.12        1.00            0.40                0.33
+Combined_Impact              0.52           -0.05        0.40            1.00                0.58
+Perceived_Decrement          0.52            0.03        0.33            0.58                1.00
+
+== 4a. Harman screen ==
+First eigenvalue share = 38.5% (above 50% = concern); eigenvalues > 1: 5
+              cfi.scaled tli.scaled rmsea.scaled  srmr
+single factor      0.634      0.586        0.264 0.259
+M2 (5f)            0.951      0.940        0.101 0.073
+
+== 4b. Common latent factor ==
+(i) Equal-loading CLF: average method variance = 0.0% (standardized loading = 0.000)
+
+Scaled Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the robust test that should be reported per 
+   model. A robust difference test is a function of two standard (not robust) statistics.
+
+         Df AIC BIC  Chisq Chisq diff RMSEA Df diff Pr(>Chisq)
+fit_clf 124         307.08                                    
+fit2    125         307.08      3e-10     0       1          1
+
+(ii) Free-loading CLF: 11 positive, 7 negative loadings; mean squared loading = 7.3%
+Mixed signs: do NOT read this factor as method bias (see comment above).
+         rhs est.std
+   bel_noise  -0.294
+   bel_light  -0.097
+ bel_thermal   0.326
+     bel_air   0.257
+     res_air  -0.004
+ res_thermal   0.011
+   res_light   0.305
+   res_noise   0.322
+   sen_light   0.040
+   sen_noise  -0.099
+ sen_thermal   0.395
+     sen_air   0.468
+   comb_thli   0.282
+  comb_airno  -0.083
+     dec_air   0.201
+ dec_thermal   0.342
+   dec_noise  -0.446
+   dec_light  -0.151
+
+== 4c. Marker correlations with the construct scores ==
+      Belief_Impact     Work_Resilience         Sensitivity     Combined_Impact Perceived_Decrement 
+              0.380               0.030               0.219               0.437               0.490 
+Lindell-Whitney adjustment: rM = 0.004 from the smallest positive correlation among constructs (marker rejected: it is substantively related); n = 214
+                                    pair  r_raw  r_adj    p_raw    p_adj
+1        Belief_Impact ~ Work_Resilience  0.121  0.117 7.75e-02 8.75e-02
+2            Belief_Impact ~ Sensitivity  0.544  0.542 6.73e-18 1.09e-17
+3          Work_Resilience ~ Sensitivity  0.163  0.159 1.72e-02 2.00e-02
+4        Belief_Impact ~ Combined_Impact  0.530  0.528 7.11e-17 1.14e-16
+5      Work_Resilience ~ Combined_Impact -0.051 -0.056 4.54e-01 4.18e-01
+6          Sensitivity ~ Combined_Impact  0.429  0.427 5.37e-11 7.75e-11
+7    Belief_Impact ~ Perceived_Decrement  0.561  0.559 4.03e-19 6.66e-19
+8  Work_Resilience ~ Perceived_Decrement  0.004  0.000 9.53e-01 1.00e+00
+9      Sensitivity ~ Perceived_Decrement  0.322  0.320 1.46e-06 1.92e-06
+10 Combined_Impact ~ Perceived_Decrement  0.622  0.620 2.91e-24 5.19e-24
+
+== 4d. Full-collinearity VIF ==
+            construct  VIF
+1       Belief_Impact 1.93
+2     Work_Resilience 1.06
+3         Sensitivity 1.52
+4     Combined_Impact 1.89
+5 Perceived_Decrement 1.87
+
+Plots saved to: result/B5_construct_validity/12_plots.pdf 
+
+Done. Outputs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/review-comment/result/B5_construct_validity 

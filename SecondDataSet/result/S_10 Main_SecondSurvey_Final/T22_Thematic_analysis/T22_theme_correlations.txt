@@ -1,0 +1,9 @@
+T22 - Correlations between themes (oblimin)
+===========================================
+ Dataset Theme MR1      MR5      MR2      MR4     MR3     
+ Ranked  MR1       1    0.5416   -0.01068 0.3316  -0.02298
+ Ranked  MR5   0.5416       1    0.1026   0.4718  -0.04091
+ Ranked  MR2   -0.01068 0.1026       1    0.1288  0.07466 
+ Ranked  MR4   0.3316   0.4718   0.1288       1   0.09683 
+ Ranked  MR3   -0.02298 -0.04091 0.07466  0.09683     1   
+

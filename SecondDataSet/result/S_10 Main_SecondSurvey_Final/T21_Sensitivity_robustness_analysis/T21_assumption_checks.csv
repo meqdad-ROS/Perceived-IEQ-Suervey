@@ -1,0 +1,7 @@
+"Outcome","Assumption","Test","Statistic","P_Value","Assumption_Violated"
+"productivity","Normality of residuals","Shapiro-Wilk",0.928019973091373,0.462723469284691,FALSE
+"productivity","Homoscedasticity","Breusch-Pagan",2.33121942736167,0.675091009082729,FALSE
+"Work_effectively","Normality of residuals","Shapiro-Wilk",0.978196602577632,0.954360193227415,FALSE
+"Work_effectively","Homoscedasticity","Breusch-Pagan",5.39631428498243,0.248994986684858,FALSE
+"Sensitivity","Normality of residuals","Shapiro-Wilk",0.810495529433464,0.0268917963092113,TRUE
+"Sensitivity","Homoscedasticity","Breusch-Pagan",4.69671638616831,0.195400591312018,FALSE

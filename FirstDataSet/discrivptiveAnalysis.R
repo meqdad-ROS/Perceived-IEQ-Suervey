@@ -6,6 +6,25 @@ rm(list = ls()) # clear all environment variables
 # this code explore median, mean, standard daviation, histogram, quarters of the data 
 # and plot the data according to the qualitative data. 
 
+# ==============================================================================
+# OUTPUT SETUP: all printed text, plots and tables are saved to ./result/
+# ==============================================================================
+result_dir <- file.path(getwd(), "result", "discrivptiveAnalysis")
+dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
+log_con <- file(file.path(result_dir, "console_log.txt"), open = "wt")
+sink(log_con, type = "output", split = TRUE)
+pdf(file.path(result_dir, "plots.pdf"), width = 11, height = 8.5)
+
+# save a data frame / table as CSV in the result folder
+save_csv <- function(x, name) {
+  df <- tryCatch(as.data.frame(x), error = function(e) NULL)
+  if (!is.null(df)) {
+    utils::write.csv(df, file.path(result_dir, paste0(name, ".csv")), row.names = TRUE)
+  }
+}
+
+tryCatch({
+
 #import Libraries 
 # setwd("/path/to/your/directory")
 library(readxl)  #Load excel library
@@ -30,32 +49,19 @@ clean_data = na.omit(data)
 no_entry = ncol(clean_data)
 a = c(9:21)
 b = c(2:8)
-numeric_data= sapply(clean_data[,a], as.numeric)
-qualit_data = clean_data[,b]
+numeric_data = as.data.frame(sapply(clean_data[, a, drop = FALSE], as.numeric))
+qualit_data = clean_data[, b, drop = FALSE]
 numeric_data = na.omit(numeric_data)
 
 ## Understanding the data...... 
 #[1]  Timestamp
 #[2]  Language  {Arabic, English}
-#[3]  Location of Leaving	  {USA, Sweden, New Zeland, Canada, Russia, Jordan, Kuwait, Saudi, Moldova
-#                           Qatar, Saudi Arabia, Sudan, Australia, Oman, Saudia Arabia
-#                           Egypt, Yemen}
-#
-
-#[4]  Occupation	  {site worker, office worker, Student, Housewife, teacher, Agricultural engineer, 
-#                   Manager, Nurse, University Prof, Engineer, Humanitarian Employee, Business w/man, 
-#                   academic, Paramedic, Pharmaceutical, Logistic Assistant, Computer tech, Chemical, 
-#                   administrative, Doctor, Chemical Analyst, Pilot, Interior designer, 
-#                   Industrial Hygienist, Lawyer, Employee, accountant, Production Supervisor, 
-#                   Architect, Database manager, Dispatch, Entrepreneur, Health Care Assistant, 
-#                   Infrastructure officer, Medical Director, Officer, Researcher, 
-#                   Senior Project Officer, Technician}
-
-#[5]  age	  {45 - 60, 30 - 45, 18 - 30, Above 60}
-#[6]  Length    {Above 190, 170 - 180, 180 - 190, 160 - 170, Under 150, 150 - 160}	
-#[7]  Weight    {}	
-#[8]  Gender    {male, Female}
-
+#[3]  Location of Leaving	 
+#[4]  Occupation	 
+#[5]  age	  
+#[6]  Length    
+#[7]  Weight    	
+#[8]  Gender    
 #[9]  AQ sensitivity	
 #[10] TC sensitivity	
 #[11] SQ sensitivity	
@@ -76,58 +82,64 @@ cat("\014")  #clear consol from code
 mean_value <- colMeans(numeric_data, na.rm = TRUE)
 
 # describe(clean_data)
-summary(clean_data)
+print(summary(clean_data))
+
+# Save the overall summary, mean, SD, variance, and quartiles to CSV
+save_csv(data.frame(variable = names(mean_value), mean = as.numeric(mean_value)),
+         "numeric_mean")
+save_csv(data.frame(variable = names(numeric_data),
+                    sd = apply(numeric_data, 2, sd),
+                    variance = apply(numeric_data, 2, var)),
+         "numeric_sd_variance")
+save_csv(data.frame(variable = names(numeric_data),
+                    t(apply(numeric_data, 2, quantile, na.rm = TRUE))),
+         "numeric_quartiles")
+save_csv(as.data.frame(summary(numeric_data)), "numeric_summary")
 
 for (i in c(1:ncol(numeric_data))){
   # Calculate the density estimate
-  density_estimate <- density(numeric_data[,i])
+  density_estimate <- density(numeric_data[,i], na.rm = TRUE)
   
   # Plot the density estimate
   plot(density_estimate,
-       main = "Density Plot of Sample Data",
-       xlab = names(numeric_data[,i]),
+       main = paste("Density Plot of", colnames(numeric_data)[i]),
+       xlab = colnames(numeric_data)[i],
        ylab = "Density",  
        col = "blue",
        lwd = 2)
   
-  hist(numeric_data[,i])
+  hist(numeric_data[,i], main = paste("Histogram of", colnames(numeric_data)[i]),
+       xlab = colnames(numeric_data)[i])
 }
 # apply(clean_data)
-print(summary)
 
-apply(numeric_data,2, mean)
-apply(numeric_data,2, sd)
+print(apply(numeric_data, 2, mean, na.rm = TRUE))
+print(apply(numeric_data, 2, sd, na.rm = TRUE))
 
 for (i in c(1:ncol(qualit_data))){
     freq_table = table(qualit_data[,i])
     prob_table = prop.table(freq_table)
+    print(colnames(qualit_data)[i])
     print(freq_table)
     print(prob_table)
+    # Save the frequency and proportion table to CSV
+    save_csv(data.frame(category = names(freq_table),
+                        count = as.numeric(freq_table),
+                        proportion = as.numeric(prob_table)),
+             paste0("frequency_", make.names(colnames(qualit_data)[i])))
     # Create labels with counts
     labels_with_counts <- paste0(names(freq_table), " (n=", freq_table, ")")
     
-    pie(freq_table, labels = labels_with_counts, main = "Distribution of Categories (count)")
+    pie(freq_table, labels = labels_with_counts,
+        main = paste("Distribution of", colnames(qualit_data)[i], "(count)"))
   }
 
 
- 
- 
 # Variance
-variance_value <- apply(numeric_data, 2, var)
+variance_value <- apply(numeric_data, 2, var, na.rm = TRUE)
 
-# # Standard Deviation
-std_dev <- apply(numeric_data, 2, sd) 
-# 
-# # Quartiles
-# quartiles <- quantile(numeric_data)
-
-# # Frequency table
-# freq_table <- table(qualit_data)
-# 
-# # Proportions
-# prop_table <- prop.table(freq_table)
-
-
+# Standard Deviation
+std_dev <- apply(numeric_data, 2, sd, na.rm = TRUE) 
 
 print("Mean value of all numaric data ============================")
 print(mean_value)
@@ -137,45 +149,14 @@ print(std_dev)
 print(" ============================ ============================")
 print("Variationa of all numaric data ============================")
 print(variance_value)
-# print("The frequency table of all qualitative data ============================")
-# print(freq_table)
-# print("the probability table of all qualitative data ============================")
-# print(prop_table)
 
-
-library(dplyr)
-for (i in c(1:ncol(qualit_data))){
-  freq_table = table(qualit_data[,i])
-  prob_table = prop.table(freq_table)
-  print(freq_table)
-  print(prob_table)
-  # Create labels with counts
-  labels_with_counts <- paste0(names(freq_table), " (n=", freq_table, ")")
-  
-  pie(freq_table, labels = labels_with_counts, main = "Distribution of Categories (count)")
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+cat("\nAnalysis completed. Results saved to:", result_dir, "\n")
+"completed"
+}, error = function(e) {
+  cat("\n*** SCRIPT STOPPED WITH AN ERROR:", conditionMessage(e), "***\n")
+  paste("failed -", conditionMessage(e))
+}, finally = {
+  while (dev.cur() > 1) dev.off()
+  while (sink.number() > 0) sink()
+  close(log_con)
+})

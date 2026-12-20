@@ -1,0 +1,64 @@
+"Var1","Var2","Freq"
+"Australia","Active-work",0
+"East Europ","Active-work",6.67
+"GCC","Active-work",11.48
+"Mediterranean","Active-work",6.34
+"North America","Active-work",13.33
+"Oceania","Active-work",0
+"Sudan","Active-work",0
+"Sweden","Active-work",0
+"Yemen","Active-work",0
+"Australia","House Wife",0
+"East Europ","House Wife",0
+"GCC","House Wife",0.55
+"Mediterranean","House Wife",9.86
+"North America","House Wife",0
+"Oceania","House Wife",0
+"Sudan","House Wife",0
+"Sweden","House Wife",0
+"Yemen","House Wife",0
+"Australia","Lab-Work",0
+"East Europ","Lab-Work",0
+"GCC","Lab-Work",1.37
+"Mediterranean","Lab-Work",0.7
+"North America","Lab-Work",6.67
+"Oceania","Lab-Work",0
+"Sudan","Lab-Work",0
+"Sweden","Lab-Work",0
+"Yemen","Lab-Work",0
+"Australia","More-Movement",0
+"East Europ","More-Movement",0
+"GCC","More-Movement",27.32
+"Mediterranean","More-Movement",16.2
+"North America","More-Movement",13.33
+"Oceania","More-Movement",0
+"Sudan","More-Movement",100
+"Sweden","More-Movement",0
+"Yemen","More-Movement",100
+"Australia","office-work",100
+"East Europ","office-work",26.67
+"GCC","office-work",5.74
+"Mediterranean","office-work",4.93
+"North America","office-work",6.67
+"Oceania","office-work",0
+"Sudan","office-work",0
+"Sweden","office-work",0
+"Yemen","office-work",0
+"Australia","Office-work",0
+"East Europ","Office-work",46.67
+"GCC","Office-work",53.55
+"Mediterranean","Office-work",58.45
+"North America","Office-work",53.33
+"Oceania","Office-work",100
+"Sudan","Office-work",0
+"Sweden","Office-work",100
+"Yemen","Office-work",0
+"Australia","outdoor-work",0
+"East Europ","outdoor-work",20
+"GCC","outdoor-work",0
+"Mediterranean","outdoor-work",3.52
+"North America","outdoor-work",6.67
+"Oceania","outdoor-work",0
+"Sudan","outdoor-work",0
+"Sweden","outdoor-work",0
+"Yemen","outdoor-work",0

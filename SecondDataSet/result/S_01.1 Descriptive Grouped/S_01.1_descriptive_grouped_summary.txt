@@ -1,0 +1,70 @@
+Attaching package: ‘patchwork’
+
+The following object is masked from ‘package:MASS’:
+
+    area
+
+
+Attaching package: ‘scales’
+
+The following objects are masked from ‘package:psych’:
+
+    alpha, rescaleSourced plotting helper: SecondDataSet/SRC_R_CodeSecondDataSets/plotpdf.R 
+=== S_01.1 Grouped Descriptive Analysis ===
+Run timestamp: 2026-12-19 22:45:39 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Plots directory : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_grouped 
+
+Grouped summary rows exported: 1540                                                                       
+   group_var group_level                                                                      numeric_var
+1     Gender      Female                               Do_cultur_personal_preferences_affect_your_comfort
+2     Gender        Male                               Do_cultur_personal_preferences_affect_your_comfort
+3     Gender      Female                                                 Sensitive_to_air_quality_changes
+4     Gender        Male                                                 Sensitive_to_air_quality_changes
+5     Gender      Female                                           Sensitive_to_thermal_condition_changes
+6     Gender        Male                                           Sensitive_to_thermal_condition_changes
+7     Gender      Female                                                 Sensitive_to_noise_sound_changes
+8     Gender        Male                                                 Sensitive_to_noise_sound_changes
+9     Gender      Female                                                 Sensitive_to_light_level_changes
+10    Gender        Male                                                 Sensitive_to_light_level_changes
+11    Gender      Female                              Work_effectively_if_only_air_quality_is_not_optimal
+12    Gender        Male                              Work_effectively_if_only_air_quality_is_not_optimal
+13    Gender      Female                          Work_effectively_if_only_thermal_comfort_is_not_optimal
+14    Gender        Male                          Work_effectively_if_only_thermal_comfort_is_not_optimal
+15    Gender      Female Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences
+16    Gender        Male Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences
+17    Gender      Female                                    Work_Effective_even_if_noise_sound_isnt_ideal
+18    Gender        Male                                    Work_Effective_even_if_noise_sound_isnt_ideal
+19    Gender      Female          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor
+20    Gender        Male          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor
+     n     mean       sd median min max
+1   67 3.791045 1.409248      4   1   5
+2  149 3.744966 1.109872      4   1   5
+3   67 3.850746 1.131555      4   1   5
+4  152 3.631579 1.065312      4   1   5
+5   67 3.940299 1.153133      4   1   5
+6  152 3.809211 1.114228      4   1   5
+7   67 3.985075 1.199653      4   1   5
+8  152 3.743421 1.112819      4   1   5
+9   67 3.880597 1.148416      4   1   5
+10 152 3.671053 1.014963      4   1   5
+11  67 3.089552 1.345378      3   1   5
+12 152 3.151316 1.259454      3   1   5
+13  67 2.925373 1.449278      3   1   5
+14 152 3.013158 1.296898      3   1   5
+15  67 2.910448 1.389695      3   1   5
+16 152 3.111842 1.231751      3   1   5
+17  67 2.985075 1.376123      3   1   5
+18 152 3.000000 1.347060      3   1   5
+19  67 3.880597 1.007884      4   1   5
+20 152 3.664474 1.115479      4   1   5
+
+Saved PDF : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_01.1_descriptive_grouped_plots.pdf 
+Saved PNGs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_grouped 
+Saved TXT : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_01.1_descriptive_grouped_summary.txt 
+Saved CSV : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_01.1_grouped_summary_stats.csv 
+Saved missingness CSV: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_01.1_missingness.csv 
+Files written (S_01.1 + plots):
+[1] "S_01.1_descriptive_grouped_plots.pdf"   "S_01.1_descriptive_grouped_summary.txt"
+[3] "S_01.1_grouped_summary_stats.csv"       "S_01.1_missingness.csv"                
+There were 50 or more warnings (use warnings() to see the first 50)

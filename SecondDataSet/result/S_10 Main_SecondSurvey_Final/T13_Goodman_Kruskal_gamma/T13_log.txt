@@ -1,0 +1,15 @@
+
+T13 Goodman-Kruskal gamma - SUMMARY
+===================================
+ Dataset What_It_Tests                                                  N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric    Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                       Significant_Means                                                  
+ Ranked  Ordinal association (gamma) between every pair of ranked items   231        164               134                 71                  58                Goodman-Kruskal gamma 0.3235            0.8328         Moderate                Do air quality changes di… ~ Do thermal changes direct… (gamma = 0.83) Association different from zero (asymptotic z from the CI-based SE)
+
+Headline metrics
+================
+ Metric                                                    Value                                                                                                                                                            
+ Item pairs                                                231                                                                                                                                                              
+ Pairs with |gamma| > 0.7                                  11                                                                                                                                                               
+ Pairs where the CI collapsed (|gamma| = 1, p not defined) 0                                                                                                                                                                
+ Note                                                      The original script reported Kendall's p-value under the name 'Gamma_P_Value'. Here the gamma p-value comes from gamma / SE (SE recovered from the DescTools CI).
+
+Figure pages written: 2 

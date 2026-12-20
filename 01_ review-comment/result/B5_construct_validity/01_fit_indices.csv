@@ -1,0 +1,4 @@
+"","chisq.scaled","df.scaled","pvalue.scaled","cfi.scaled","tli.scaled","rmsea.scaled","rmsea.ci.lower.scaled","rmsea.ci.upper.scaled","srmr"
+"M0 published (6f)",403.674,155,0,0.955,0.944,0.087,0.076,0.097,0.069
+"M1 repaired (6f)",374.973,120,0,0.953,0.941,0.1,0.089,0.111,0.07
+"M2 repaired (5f)",394.741,125,0,0.951,0.94,0.101,0.09,0.112,0.073

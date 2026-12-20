@@ -1,0 +1,50 @@
+"Var1","Var2","Freq"
+"Active-work","<=55 kg",-0.376906318082789
+"House Wife","<=55 kg",0.401960784313725
+"Lab-Work","<=55 kg",0.602240896358543
+"More-Movement","<=55 kg",0.501312335958005
+"office-work","<=55 kg",-0.340253748558247
+"Office-work","<=55 kg",-0.102745098039216
+"outdoor-work","<=55 kg",-1
+"Active-work",">=131 kg",0.176954732510288
+"House Wife",">=131 kg",-1
+"Lab-Work",">=131 kg",-1
+"More-Movement",">=131 kg",0.501312335958005
+"office-work",">=131 kg",0.869281045751634
+"Office-work",">=131 kg",-0.217777777777778
+"outdoor-work",">=131 kg",-1
+"Active-work","101-115 kg",0.883127572016461
+"House Wife","101-115 kg",-0.205555555555556
+"Lab-Work","101-115 kg",0.815873015873016
+"More-Movement","101-115 kg",0.100962379702537
+"office-work","101-115 kg",0.869281045751634
+"Office-work","101-115 kg",-0.296
+"outdoor-work","101-115 kg",0.412345679012346
+"Active-work","116-130 kg",-1
+"House Wife","116-130 kg",-1
+"Lab-Work","116-130 kg",-1
+"More-Movement","116-130 kg",-1
+"office-work","116-130 kg",-1
+"Office-work","116-130 kg",0.642666666666667
+"outdoor-work","116-130 kg",3.23703703703704
+"Active-work","56-70 kg",0.103395061728395
+"House Wife","56-70 kg",-0.751736111111111
+"Lab-Work","56-70 kg",-1
+"More-Movement","56-70 kg",0.188538932633421
+"office-work","56-70 kg",0.0514705882352941
+"Office-work","56-70 kg",-0.0222222222222222
+"outdoor-work","56-70 kg",-0.558641975308642
+"Active-work","71-85 kg",-0.461393596986817
+"House Wife","71-85 kg",0.00988700564971756
+"Lab-Work","71-85 kg",0.38498789346247
+"More-Movement","71-85 kg",-0.160282930735353
+"office-work","71-85 kg",-0.239614489863742
+"Office-work","71-85 kg",0.143502824858757
+"outdoor-work","71-85 kg",0.436283741368487
+"Active-work","86-100 kg",0.455470737913486
+"House Wife","86-100 kg",0.91030534351145
+"Lab-Work","86-100 kg",0.247546346782988
+"More-Movement","86-100 kg",-0.140470036665264
+"office-work","86-100 kg",0.155814997754827
+"Office-work","86-100 kg",-0.0864122137404581
+"outdoor-work","86-100 kg",-0.0296861747243427

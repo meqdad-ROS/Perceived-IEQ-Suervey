@@ -1,0 +1,14 @@
+"","MR1","MR2","MR3"
+"AQ.sensitivity",0.706,0.094,0.081
+"TC.sensitivity",0.798,-0.002,0.057
+"SQ.sensitivity",0.673,-0.057,0.14
+"LQ.sensitivity",0.651,0.009,0.196
+"Performance.under.AQ",-0.024,0.686,0.018
+"Performance.under.TC",-0.089,0.763,0.013
+"Performance.under.LQ",0.11,0.703,-0.186
+"Performance.under.SQ",0.042,0.651,-0.119
+"Effect...LQ",-0.001,0.006,0.598
+"Effect...SQ",0.018,0.007,0.672
+"Effect...AQ",0.192,-0.077,0.51
+"Effect...TC",0.28,-0.075,0.408
+"Other.AQ...conditions",0.133,-0.162,0.333

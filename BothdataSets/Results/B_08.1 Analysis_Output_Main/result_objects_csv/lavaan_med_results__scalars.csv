@@ -1,0 +1,7 @@
+"item","value"
+"syntax","Th_AQ_Effect ~ a1*age_30...45 + a2*age_45...60 + a3*age_Above.60
+Performance ~ c_prime1*age_30...45 + c_prime2*age_45...60 + c_prime3*age_Above.60 + b*Th_AQ_Effect
+ind_age_30...45 := a1*b
+ind_age_45...60 := a2*b
+ind_age_Above.60 := a3*b"
+"is_categorical","TRUE"

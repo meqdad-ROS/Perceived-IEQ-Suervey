@@ -1,0 +1,11 @@
+"predictor_level","outcome_level","n"
+"No","1",1
+"Yes","1",0
+"No","2",1
+"Yes","2",5
+"No","3",6
+"Yes","3",25
+"No","4",11
+"Yes","4",40
+"No","5",3
+"Yes","5",23

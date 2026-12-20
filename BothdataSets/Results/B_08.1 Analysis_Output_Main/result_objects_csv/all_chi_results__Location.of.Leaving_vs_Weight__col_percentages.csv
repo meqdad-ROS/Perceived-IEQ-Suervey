@@ -1,0 +1,64 @@
+"Var1","Var2","Freq"
+"Australia","<=55 kg",0
+"East Europ","<=55 kg",5.88
+"GCC","<=55 kg",70.59
+"Mediterranean","<=55 kg",23.53
+"North America","<=55 kg",0
+"Oceania","<=55 kg",0
+"Sudan","<=55 kg",0
+"Sweden","<=55 kg",0
+"Yemen","<=55 kg",0
+"Australia",">=131 kg",0
+"East Europ",">=131 kg",0
+"GCC",">=131 kg",77.78
+"Mediterranean",">=131 kg",0
+"North America",">=131 kg",22.22
+"Oceania",">=131 kg",0
+"Sudan",">=131 kg",0
+"Sweden",">=131 kg",0
+"Yemen",">=131 kg",0
+"Australia","101-115 kg",0
+"East Europ","101-115 kg",2.22
+"GCC","101-115 kg",80
+"Mediterranean","101-115 kg",13.33
+"North America","101-115 kg",0
+"Oceania","101-115 kg",2.22
+"Sudan","101-115 kg",0
+"Sweden","101-115 kg",2.22
+"Yemen","101-115 kg",0
+"Australia","116-130 kg",0
+"East Europ","116-130 kg",0
+"GCC","116-130 kg",60
+"Mediterranean","116-130 kg",20
+"North America","116-130 kg",13.33
+"Oceania","116-130 kg",0
+"Sudan","116-130 kg",0
+"Sweden","116-130 kg",6.67
+"Yemen","116-130 kg",0
+"Australia","56-70 kg",0.69
+"East Europ","56-70 kg",3.47
+"GCC","56-70 kg",61.81
+"Mediterranean","56-70 kg",25.69
+"North America","56-70 kg",0.69
+"Oceania","56-70 kg",1.39
+"Sudan","56-70 kg",0.69
+"Sweden","56-70 kg",4.86
+"Yemen","56-70 kg",0.69
+"Australia","71-85 kg",0
+"East Europ","71-85 kg",1.69
+"GCC","71-85 kg",62.71
+"Mediterranean","71-85 kg",27.12
+"North America","71-85 kg",2.82
+"Oceania","71-85 kg",2.82
+"Sudan","71-85 kg",0
+"Sweden","71-85 kg",2.82
+"Yemen","71-85 kg",0
+"Australia","86-100 kg",0
+"East Europ","86-100 kg",2.29
+"GCC","86-100 kg",59.54
+"Mediterranean","86-100 kg",27.48
+"North America","86-100 kg",3.82
+"Oceania","86-100 kg",3.05
+"Sudan","86-100 kg",0
+"Sweden","86-100 kg",3.82
+"Yemen","86-100 kg",0

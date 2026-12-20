@@ -1,0 +1,4 @@
+"wave","scenario","delivered_csv_records","excluded_missing_battery","excluded_straightline","final_n","note","pooled_n"
+2019,"verified_2019",364,0,0,364,"Already-cleaned 2019 file; pre-cleaning recruitment count unknown",
+2025,"strict_2025",219,8,5,206,"",570
+2025,"complete_2025",219,8,0,211,"",575

@@ -1,0 +1,9 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-6.11458192753406e-05
+"coefficients",2,"Sensitivity",0.193218762590564
+"coefficients",3,"Li_So_Effect",0.886976858646681
+"coefficients",4,"Performance",-0.233485073651551
+"coefficients",5,"GenderMale",-0.0550955789740223
+"coefficients",6,"age30 - 45",0.0409412147927516
+"coefficients",7,"age45 - 60",0.0418822142165257
+"coefficients",8,"ageAbove 60",0.0698699190651272

@@ -1,0 +1,97 @@
+# Performance under adverse Indoor Environmental Quality
+library(ggplot2)
+
+# Ensure result directory exists inside current folder
+result_dir <- "result"
+if (!dir.exists(result_dir)) {
+  dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
+}
+
+txt_file <- file.path(result_dir, "R_code_Performance_summary.txt")
+sink(txt_file, split = TRUE)
+on.exit(while (sink.number() > 0) sink(), add = TRUE)
+
+cat("=== R-code_Performance Analysis ===\n")
+cat("Run timestamp:", format(Sys.time(), "%Y-%m-%d %H:%M:%S"), "\n\n")
+
+# Fixed read.csv call (removed erroneous positional "," argument)
+data.df1 <- read.csv("D:/DATA/Papers working/Raw Data_Meqdad/Performance.csv", sep = ",", header = TRUE)
+print(summary(data.df1))
+cat("Number of rows:", nrow(data.df1), "\n")
+
+subset.2 <- as.data.frame(lapply(data.df1[, 1:4, drop = FALSE], function(x) {
+  suppressWarnings(as.numeric(as.character(x)))
+}))
+subset.2 <- na.omit(subset.2)
+print(summary(subset.2))
+
+# "weighted.sd" takes vector values (x) and weights (w), returning the weighted SD
+weighted.sd <- function(x, w) {
+  valid <- !is.na(x) & !is.na(w)
+  x <- x[valid]
+  w <- w[valid]
+  sum.w <- sum(w)
+  sum.w2 <- sum(w^2)
+  denom <- sum.w^2 - sum.w2
+  if (length(x) < 2 || denom <= 0 || sum.w == 0) {
+    return(NA_real_)
+  }
+  mean.w <- sum(x * w) / sum.w
+  sqrt((sum.w / denom) * sum(w * (x - mean.w)^2))
+}
+
+# "re.scale" puts factor scores back into the metric of the original questions
+re.scale <- function(f.scores, raw.data, loadings) {
+  f_sd <- stats::sd(f.scores, na.rm = TRUE)
+  if (is.na(f_sd) || f_sd == 0) {
+    stop("Factor scores have zero or NA standard deviation.")
+  }
+  # Fixed z-score standardization bug: subtract mean (was '+ mean')
+  fz.scores <- (f.scores - mean(f.scores, na.rm = TRUE)) / f_sd
+  means <- apply(raw.data, 1, stats::weighted.mean, w = loadings, na.rm = TRUE)
+  sds <- apply(raw.data, 1, weighted.sd, w = loadings)
+  grand.mean <- mean(means, na.rm = TRUE)
+  grand.sd <- mean(sds, na.rm = TRUE)
+  (fz.scores * grand.sd) + grand.mean
+}
+
+get.scores.fun <- function(data) {
+  fact <- factanal(data, factors = 1, scores = "regression")
+  f.scores <- fact$scores[, 1]
+  f.loads <- abs(fact$loadings[, 1])
+  rescaled.scores <- re.scale(f.scores, data, f.loads)
+  list(rescaled.scores = rescaled.scores, factor.loadings = f.loads)
+}
+
+score_res <- get.scores.fun(subset.2)
+performance <- score_res$rescaled.scores
+loadings <- score_res$factor.loadings
+
+cat("\nFactor loadings:\n")
+print(loadings)
+cat("\nRescaled performance score summary:\n")
+print(summary(performance))
+
+# Export CSVs
+write.csv(data.frame(item = names(loadings), loading = as.numeric(loadings)),
+          file.path(result_dir, "R_code_Performance_loadings.csv"), row.names = FALSE)
+write.csv(data.frame(row_id = seq_along(performance), performance = performance),
+          file.path(result_dir, "R_code_Performance_scores.csv"), row.names = FALSE)
+
+# Export PDF plots
+pdf_file <- file.path(result_dir, "R_code_Performance_plots.pdf")
+pdf(pdf_file, width = 8, height = 6)
+hist(performance, col = "steelblue", border = "white",
+     main = "Distribution of Rescaled Performance Scores",
+     xlab = "Performance Score")
+plot(density(performance, na.rm = TRUE), col = "darkblue", lwd = 2,
+     main = "Density of Rescaled Performance Scores",
+     xlab = "Performance Score")
+barplot(loadings, col = "darkgreen", ylim = c(0, 1),
+        main = "Factor Loadings", ylab = "Absolute Loading")
+dev.off()
+
+cat("\nSaved PDF:", pdf_file, "\n")
+cat("Saved TXT:", txt_file, "\n")
+cat("Saved CSVs in:", result_dir, "\n")
+while (sink.number() > 0) sink()

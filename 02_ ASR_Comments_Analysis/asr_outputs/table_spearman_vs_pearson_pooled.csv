@@ -1,0 +1,7 @@
+Var1,Var2,Spearman_rho,p_Holm_Spearman,Ferguson_Spearman,Pearson_r,p_Holm_Pearson
+SEN,RES,0.535,0,Moderate (|r|>=0.50),0.535,0
+SEN,TAI,-0.924,0,Strong (|r|>=0.80),-0.931,0
+SEN,LSI,0.346,0,RMPE / Practical (|r|>=0.20),0.423,0
+RES,TAI,-0.56,0,Moderate (|r|>=0.50),-0.557,0
+RES,LSI,-0.06,0.2938,Below RMPE (<0.20),0.081,0.1015
+TAI,LSI,0.007,0.8722,Below RMPE (<0.20),-0.062,0.1353

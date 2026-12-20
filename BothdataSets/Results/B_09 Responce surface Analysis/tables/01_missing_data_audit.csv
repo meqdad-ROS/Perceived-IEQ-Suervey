@@ -1,0 +1,13 @@
+"variable","total_rows","valid_n","orig_missing","coerced_to_na","total_missing","pct_missing"
+"AQ_sensitivity",572,572,0,0,0,0
+"TC_sensitivity",572,572,0,0,0,0
+"SQ_sensitivity",572,572,0,0,0,0
+"LQ_sensitivity",572,572,0,0,0,0
+"Performance_under_AQ",572,572,0,0,0,0
+"Performance_under_TC",572,572,0,0,0,0
+"Performance_under_LQ",572,572,0,0,0,0
+"Performance_under_SQ",572,572,0,0,0,0
+"Effect___LQ",572,572,0,0,0,0
+"Effect___SQ",572,572,0,0,0,0
+"Effect___AQ",572,572,0,0,0,0
+"Effect___TC",572,572,0,0,0,0

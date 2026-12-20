@@ -1,0 +1,46 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.546457672171779
+"coefficients",2,"Th_AQ_Effect",1.01187595089996
+"coefficients",3,"Li_So_Effect",-0.379012859282341
+"coefficients",4,"Location.of.LeavingEast Europ",-0.56653106595521
+"coefficients",5,"Location.of.LeavingGCC",-0.490851234911982
+"coefficients",6,"Location.of.LeavingMediterranean",-0.563792365454254
+"coefficients",7,"Location.of.LeavingNorth America",-0.635487739225378
+"coefficients",8,"Location.of.LeavingOceania",-0.299337275282451
+"coefficients",9,"Location.of.LeavingSudan",0.0682828429923513
+"coefficients",10,"Location.of.LeavingSweden",-0.668440253160322
+"coefficients",11,"Location.of.LeavingYemen",-1.43754743641094
+"coefficients",12,"OccupationHouse Wife",-0.139936127544218
+"coefficients",13,"OccupationLab-Work",0.0134646768253417
+"coefficients",14,"OccupationMore-Movement",-0.0552928253545486
+"coefficients",15,"Occupationoffice-work",-0.0371718545981743
+"coefficients",16,"OccupationOffice-work",-0.0314149870783465
+"coefficients",17,"Occupationoutdoor-work",-0.432327548706143
+"coefficients",18,"Th_AQ_Effect:Location.of.LeavingEast Europ",-0.524271340600415
+"coefficients",19,"Th_AQ_Effect:Location.of.LeavingGCC",-0.862418389201263
+"coefficients",20,"Th_AQ_Effect:Location.of.LeavingMediterranean",-0.616941436521731
+"coefficients",21,"Th_AQ_Effect:Location.of.LeavingNorth America",-1.39042665413306
+"coefficients",22,"Th_AQ_Effect:Location.of.LeavingOceania",-1.14448129727306
+"coefficients",23,"Th_AQ_Effect:Location.of.LeavingSudan",NA
+"coefficients",24,"Th_AQ_Effect:Location.of.LeavingSweden",NA
+"coefficients",25,"Th_AQ_Effect:Location.of.LeavingYemen",NA
+"coefficients",26,"Th_AQ_Effect:OccupationHouse Wife",0.607217567629222
+"coefficients",27,"Th_AQ_Effect:OccupationLab-Work",-1.25514791470583
+"coefficients",28,"Th_AQ_Effect:OccupationMore-Movement",0.368376795313927
+"coefficients",29,"Th_AQ_Effect:Occupationoffice-work",-0.445865333247994
+"coefficients",30,"Th_AQ_Effect:OccupationOffice-work",0.173789815056214
+"coefficients",31,"Th_AQ_Effect:Occupationoutdoor-work",0.856965277982276
+"coefficients",32,"Li_So_Effect:Location.of.LeavingEast Europ",-0.289968206893851
+"coefficients",33,"Li_So_Effect:Location.of.LeavingGCC",0.458577281874983
+"coefficients",34,"Li_So_Effect:Location.of.LeavingMediterranean",0.329267073903343
+"coefficients",35,"Li_So_Effect:Location.of.LeavingNorth America",0.689609693243328
+"coefficients",36,"Li_So_Effect:Location.of.LeavingOceania",0.528845249094177
+"coefficients",37,"Li_So_Effect:Location.of.LeavingSudan",NA
+"coefficients",38,"Li_So_Effect:Location.of.LeavingSweden",NA
+"coefficients",39,"Li_So_Effect:Location.of.LeavingYemen",NA
+"coefficients",40,"Li_So_Effect:OccupationHouse Wife",-0.787203566615604
+"coefficients",41,"Li_So_Effect:OccupationLab-Work",1.73938922419346
+"coefficients",42,"Li_So_Effect:OccupationMore-Movement",-0.341085479127997
+"coefficients",43,"Li_So_Effect:Occupationoffice-work",0.525646170743099
+"coefficients",44,"Li_So_Effect:OccupationOffice-work",-0.158203651943018
+"coefficients",45,"Li_So_Effect:Occupationoutdoor-work",-0.636244145681075

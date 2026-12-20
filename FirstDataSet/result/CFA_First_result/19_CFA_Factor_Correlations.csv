@@ -1,0 +1,4 @@
+"Factor1","Factor2","Correlation","SE","z","p_value","CI_lower","CI_upper"
+"Sensitivity","Performance",-0.109,0.084,-1.287,0.198,-0.274,0.057
+"Sensitivity","Effect",0.333,0.073,4.558,5.171e-06,0.19,0.476
+"Performance","Effect",-0.239,0.088,-2.73,0.006334,-0.411,-0.068

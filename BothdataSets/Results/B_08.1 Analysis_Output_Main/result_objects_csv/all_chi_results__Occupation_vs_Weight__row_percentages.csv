@@ -1,0 +1,50 @@
+"Var1","Var2","Freq"
+"Active-work","<=55 kg",5.56
+"House Wife","<=55 kg",12.5
+"Lab-Work","<=55 kg",14.29
+"More-Movement","<=55 kg",13.39
+"office-work","<=55 kg",5.88
+"Office-work","<=55 kg",8
+"outdoor-work","<=55 kg",0
+"Active-work",">=131 kg",1.85
+"House Wife",">=131 kg",0
+"Lab-Work",">=131 kg",0
+"More-Movement",">=131 kg",2.36
+"office-work",">=131 kg",2.94
+"Office-work",">=131 kg",1.23
+"outdoor-work",">=131 kg",0
+"Active-work","101-115 kg",14.81
+"House Wife","101-115 kg",6.25
+"Lab-Work","101-115 kg",14.29
+"More-Movement","101-115 kg",8.66
+"office-work","101-115 kg",14.71
+"Office-work","101-115 kg",5.54
+"outdoor-work","101-115 kg",11.11
+"Active-work","116-130 kg",0
+"House Wife","116-130 kg",0
+"Lab-Work","116-130 kg",0
+"More-Movement","116-130 kg",0
+"office-work","116-130 kg",0
+"Office-work","116-130 kg",4.31
+"outdoor-work","116-130 kg",11.11
+"Active-work","56-70 kg",27.78
+"House Wife","56-70 kg",6.25
+"Lab-Work","56-70 kg",0
+"More-Movement","56-70 kg",29.92
+"office-work","56-70 kg",26.47
+"Office-work","56-70 kg",24.62
+"outdoor-work","56-70 kg",11.11
+"Active-work","71-85 kg",16.67
+"House Wife","71-85 kg",31.25
+"Lab-Work","71-85 kg",42.86
+"More-Movement","71-85 kg",25.98
+"office-work","71-85 kg",23.53
+"Office-work","71-85 kg",35.38
+"outdoor-work","71-85 kg",44.44
+"Active-work","86-100 kg",33.33
+"House Wife","86-100 kg",43.75
+"Lab-Work","86-100 kg",28.57
+"More-Movement","86-100 kg",19.69
+"office-work","86-100 kg",26.47
+"Office-work","86-100 kg",20.92
+"outdoor-work","86-100 kg",22.22

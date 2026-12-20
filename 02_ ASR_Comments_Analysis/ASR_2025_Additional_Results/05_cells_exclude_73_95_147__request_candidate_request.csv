@@ -1,0 +1,65 @@
+"predictor_level","outcome_level","n"
+"No, I have never needed to","4",0
+"No, but I have considered it","4",1
+"Yes, occasionally","4",0
+"Yes, frequently","4",0
+"No, I have never needed to","5",0
+"No, but I have considered it","5",0
+"Yes, occasionally","5",0
+"Yes, frequently","5",1
+"No, I have never needed to","7",0
+"No, but I have considered it","7",1
+"Yes, occasionally","7",1
+"Yes, frequently","7",0
+"No, I have never needed to","8",1
+"No, but I have considered it","8",2
+"Yes, occasionally","8",1
+"Yes, frequently","8",0
+"No, I have never needed to","9",0
+"No, but I have considered it","9",0
+"Yes, occasionally","9",3
+"Yes, frequently","9",1
+"No, I have never needed to","10",0
+"No, but I have considered it","10",2
+"Yes, occasionally","10",1
+"Yes, frequently","10",3
+"No, I have never needed to","11",1
+"No, but I have considered it","11",1
+"Yes, occasionally","11",5
+"Yes, frequently","11",2
+"No, I have never needed to","12",2
+"No, but I have considered it","12",3
+"Yes, occasionally","12",13
+"Yes, frequently","12",4
+"No, I have never needed to","13",0
+"No, but I have considered it","13",3
+"Yes, occasionally","13",8
+"Yes, frequently","13",4
+"No, I have never needed to","14",2
+"No, but I have considered it","14",2
+"Yes, occasionally","14",10
+"Yes, frequently","14",6
+"No, I have never needed to","15",2
+"No, but I have considered it","15",2
+"Yes, occasionally","15",12
+"Yes, frequently","15",10
+"No, I have never needed to","16",3
+"No, but I have considered it","16",1
+"Yes, occasionally","16",16
+"Yes, frequently","16",12
+"No, I have never needed to","17",3
+"No, but I have considered it","17",1
+"Yes, occasionally","17",8
+"Yes, frequently","17",5
+"No, I have never needed to","18",1
+"No, but I have considered it","18",0
+"Yes, occasionally","18",4
+"Yes, frequently","18",10
+"No, I have never needed to","19",1
+"No, but I have considered it","19",1
+"Yes, occasionally","19",1
+"Yes, frequently","19",1
+"No, I have never needed to","20",1
+"No, but I have considered it","20",0
+"Yes, occasionally","20",2
+"Yes, frequently","20",10

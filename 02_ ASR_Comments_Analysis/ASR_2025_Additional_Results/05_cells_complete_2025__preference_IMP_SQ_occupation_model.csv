@@ -1,0 +1,16 @@
+"predictor_level","outcome_level","n"
+"Office","1",0
+"Mobile/active","1",2
+"Other","1",1
+"Office","2",3
+"Mobile/active","2",15
+"Other","2",3
+"Office","3",16
+"Mobile/active","3",43
+"Other","3",6
+"Office","4",14
+"Mobile/active","4",43
+"Other","4",4
+"Office","5",12
+"Mobile/active","5",40
+"Other","5",3

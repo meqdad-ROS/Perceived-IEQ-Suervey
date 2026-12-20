@@ -1,0 +1,12 @@
+ONE-FACTOR MODEL
+
+    IEQ =~ SEN_AQ + SEN_TC + SEN_SQ + SEN_LQ +
+           PER_AQ + PER_TC + PER_LQ + PER_SQ +
+           EFF_LQ + EFF_SQ + EFF_AQ + EFF_TC + EFF_OTHER
+  
+THREE-FACTOR MODEL
+
+    Sensitivity =~ SEN_AQ + SEN_TC + SEN_SQ + SEN_LQ
+    Performance =~ PER_AQ + PER_TC + PER_LQ + PER_SQ
+    Effect      =~ EFF_LQ + EFF_SQ + EFF_AQ + EFF_TC + EFF_OTHER
+  

@@ -1,0 +1,14 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-0.0987976525238138
+"coefficients",2,"FO(Sensitivity, Th_AQ_Effect, Li_So_Effect)Sensitivity",0.17977992566164
+"coefficients",3,"FO(Sensitivity, Th_AQ_Effect, Li_So_Effect)Th_AQ_Effect",-0.862895180465256
+"coefficients",4,"FO(Sensitivity, Th_AQ_Effect, Li_So_Effect)Li_So_Effect",0.599502530061194
+"coefficients",5,"TWI(Sensitivity, Th_AQ_Effect, Li_So_Effect)Sensitivity:Th_AQ_Effect",-0.144311365591098
+"coefficients",6,"TWI(Sensitivity, Th_AQ_Effect, Li_So_Effect)Sensitivity:Li_So_Effect",0.108088405269217
+"coefficients",7,"TWI(Sensitivity, Th_AQ_Effect, Li_So_Effect)Th_AQ_Effect:Li_So_Effect",-0.253247494653872
+"coefficients",8,"PQ(Sensitivity, Th_AQ_Effect, Li_So_Effect)Sensitivity^2",0.0233074628994483
+"coefficients",9,"PQ(Sensitivity, Th_AQ_Effect, Li_So_Effect)Th_AQ_Effect^2",-0.0717102760525857
+"coefficients",10,"PQ(Sensitivity, Th_AQ_Effect, Li_So_Effect)Li_So_Effect^2",0.57226280076026
+"stationary_point",1,"Sensitivity",-5.170091351892
+"stationary_point",2,"Th_AQ_Effect",-0.540429320610462
+"stationary_point",3,"Li_So_Effect",-0.155119266869391

@@ -1,0 +1,6 @@
+"","Belief_Impact","Work_Resilience","Sensitivity","Combined_Impact","Perceived_Decrement"
+"Belief_Impact",1,0.103,0.506,0.522,0.524
+"Work_Resilience",0.103,1,0.123,-0.045,0.03
+"Sensitivity",0.506,0.123,1,0.402,0.328
+"Combined_Impact",0.522,-0.045,0.402,1,0.58
+"Perceived_Decrement",0.524,0.03,0.328,0.58,1

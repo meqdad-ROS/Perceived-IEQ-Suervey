@@ -1,0 +1,859 @@
+"Outcome","Covariate","Term","Term_Type","B","SE","t","P_Value"
+"productivity","Language","(Intercept)","Intercept",0.698139879472089,0.768904512611526,0.907966942606318,0.459735252703916
+"productivity","Language","Work_effectively","Predictor",0.569543731602269,0.551738097213061,1.03227189581279,0.410427248333857
+"productivity","Language","performance_decrease_under_thermal_and_Air","Predictor",0.303871104341336,1.95822177760594,0.155177063096928,0.890927893736347
+"productivity","Language","Sensitivity","Predictor",0.786748106984909,0.462770000060242,1.70008450608832,0.231217797044058
+"productivity","Language","performance_decrease_under_noise_and_light","Predictor",0.628497712096696,0.747545202049916,0.84074877395137,0.488985214879804
+"productivity","Language","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.115450156956734,2.44710171493851,0.0471783237500757,0.966658435058052
+"productivity","Language","LanguageEnglish","Covariate contrast",-0.222158164737069,1.08418391182192,-0.204908191603528,0.856605400592371
+"productivity","Gender","(Intercept)","Intercept",0.384781123354075,0.378950047138849,1.0153874534632,0.416772507540972
+"productivity","Gender","Work_effectively","Predictor",0.648422906346977,0.379685773037545,1.70778826174995,0.229798779039167
+"productivity","Gender","performance_decrease_under_thermal_and_Air","Predictor",0.130836430326019,1.22646669257146,0.106677524239734,0.924781294644537
+"productivity","Gender","Sensitivity","Predictor",0.845851029992479,0.443894777159561,1.90552147381638,0.19699062147977
+"productivity","Gender","performance_decrease_under_noise_and_light","Predictor",0.653961325649784,0.662819921631061,0.986634988339702,0.427828403831999
+"productivity","Gender","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.288511875962284,0.97266545909712,0.296619843198807,0.794724703864733
+"productivity","Gender","GenderMale","Covariate contrast",0.234771177599172,0.420220886221483,0.55868517081617,0.632581430212499
+"productivity","height","(Intercept)","Intercept",0.715067564390546,NA,NA,NA
+"productivity","height","Work_effectively","Predictor",0.788104684132694,NA,NA,NA
+"productivity","height","performance_decrease_under_thermal_and_Air","Predictor",-0.956433685340773,NA,NA,NA
+"productivity","height","Sensitivity","Predictor",1.04628735449006,NA,NA,NA
+"productivity","height","performance_decrease_under_noise_and_light","Predictor",1.75921456214454,NA,NA,NA
+"productivity","height","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.232125181286039,NA,NA,NA
+"productivity","height","height160 - 170","Covariate contrast",1.33054193257361,NA,NA,NA
+"productivity","height","height170 - 180","Covariate contrast",-0.267550032674187,NA,NA,NA
+"productivity","height","height180 - 190","Covariate contrast",0.103582972012212,NA,NA,NA
+"productivity","Age","(Intercept)","Intercept",2.30082599279505,NA,NA,NA
+"productivity","Age","Work_effectively","Predictor",2.55084142023883,NA,NA,NA
+"productivity","Age","performance_decrease_under_thermal_and_Air","Predictor",-6.0155651611591,NA,NA,NA
+"productivity","Age","Sensitivity","Predictor",2.41951570661924,NA,NA,NA
+"productivity","Age","performance_decrease_under_noise_and_light","Predictor",3.62523948622864,NA,NA,NA
+"productivity","Age","Combined_Effect_of_Air_thermal_noise_light","Predictor",4.6245572455502,NA,NA,NA
+"productivity","Age","Age30 - 45","Covariate contrast",-0.152271649194334,NA,NA,NA
+"productivity","Age","Age45 - 60","Covariate contrast",-1.36284708223535,NA,NA,NA
+"productivity","Age","AgeAbove 60","Covariate contrast",-2.52694704828637,NA,NA,NA
+"productivity","Weight","(Intercept)","Intercept",0.655037520762789,NA,NA,NA
+"productivity","Weight","Work_effectively","Predictor",1.11321706434091,NA,NA,NA
+"productivity","Weight","performance_decrease_under_thermal_and_Air","Predictor",3.33959534962133,NA,NA,NA
+"productivity","Weight","Sensitivity","Predictor",0.384567042966266,NA,NA,NA
+"productivity","Weight","performance_decrease_under_noise_and_light","Predictor",-0.227461512904122,NA,NA,NA
+"productivity","Weight","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.62303558176997,NA,NA,NA
+"productivity","Weight","Weight101-115 kg","Covariate contrast",-2.08066597252977,NA,NA,NA
+"productivity","Weight","Weight56-70 kg","Covariate contrast",-0.363807531720184,NA,NA,NA
+"productivity","Weight","Weight71-85 kg","Covariate contrast",0.690711404453184,NA,NA,NA
+"productivity","How_long_in_this_role_environment","(Intercept)","Intercept",0.439176332444575,0.368994735216155,1.19019674410072,0.356092171766566
+"productivity","How_long_in_this_role_environment","Work_effectively","Predictor",0.544236714137781,0.468169134816122,1.16247884293255,0.364998564541248
+"productivity","How_long_in_this_role_environment","performance_decrease_under_thermal_and_Air","Predictor",-0.0845573780400838,1.26327006288755,-0.0669353137735289,0.952722510868023
+"productivity","How_long_in_this_role_environment","Sensitivity","Predictor",0.762980600713435,0.455077579062297,1.67659457599643,0.235615695678374
+"productivity","How_long_in_this_role_environment","performance_decrease_under_noise_and_light","Predictor",0.692857923796673,0.684568449438639,1.01210905113262,0.418017097331991
+"productivity","How_long_in_this_role_environment","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.689632988593608,0.883921504025725,0.780197093806123,0.516950502758435
+"productivity","How_long_in_this_role_environment","How_long_in_this_role_environmentMore than 5 years","Covariate contrast",0.193104778345556,0.481088998239402,0.401390967268519,0.726958484690911
+"productivity","Typical_daily_work_schedule","(Intercept)","Intercept",0.493680412219004,0.27142077901382,1.81887478922116,0.210549600450417
+"productivity","Typical_daily_work_schedule","Work_effectively","Predictor",0.600235377935577,0.400487387997285,1.49876224801278,0.27267585030795
+"productivity","Typical_daily_work_schedule","performance_decrease_under_thermal_and_Air","Predictor",1.26989531425582,2.99873001371342,0.423477708379378,0.713140841623358
+"productivity","Typical_daily_work_schedule","Sensitivity","Predictor",0.481803308364117,0.804316187130833,0.599022270188062,0.609972830764729
+"productivity","Typical_daily_work_schedule","performance_decrease_under_noise_and_light","Predictor",0.198574773097387,1.23820007211711,0.160373737305521,0.887320847879298
+"productivity","Typical_daily_work_schedule","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.0795808068830402,1.65533150425964,-0.0480754499496059,0.966025148748066
+"productivity","Typical_daily_work_schedule","Typical_daily_work_scheduleMore than 8 hours","Covariate contrast",-0.682805794827091,1.47097760209966,-0.464185038475407,0.68814089943561
+"productivity","Does_your_work_involve_high_cognitive_load","(Intercept)","Intercept",1.30175947857718,0.071585375115007,18.1847126802899,0.0349732890913125
+"productivity","Does_your_work_involve_high_cognitive_load","Work_effectively","Predictor",1.15213888262195,0.0523986159814155,21.9879640147478,0.0289331650876702
+"productivity","Does_your_work_involve_high_cognitive_load","performance_decrease_under_thermal_and_Air","Predictor",-0.182097446290186,0.110794037556435,-1.64356720186708,0.347974419920335
+"productivity","Does_your_work_involve_high_cognitive_load","Sensitivity","Predictor",1.30983846513145,0.0518434433791688,25.2652675006876,0.0251842829752278
+"productivity","Does_your_work_involve_high_cognitive_load","performance_decrease_under_noise_and_light","Predictor",1.00779853900052,0.0656677282757495,15.3469377647511,0.0414233177890102
+"productivity","Does_your_work_involve_high_cognitive_load","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.16788134790679,0.0798000429466118,2.10377515735307,0.28248246609176
+"productivity","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load  Yes moderately","Covariate contrast",-0.561037368811479,0.0625051240325797,-8.97586201923299,0.0706344717156613
+"productivity","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load No my work is mostly routine","Covariate contrast",-1.29562502355497,0.0863108902286091,-15.0111419326494,0.0423472467343514
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","(Intercept)","Intercept",0.350038655458008,0.0651565010552323,5.37227521105353,0.117160103275443
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","Work_effectively","Predictor",1.03610260382282,0.100841992861868,10.2745153523697,0.0617665080438859
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_thermal_and_Air","Predictor",-1.05530974791779,0.302102738630367,-3.49321476760592,0.177497659435757
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","Sensitivity","Predictor",1.16128866420676,0.107968441257955,10.7558157798374,0.0590187609074115
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_noise_and_light","Predictor",1.32008781509415,0.171264313967693,7.70789771968003,0.0821344081401003
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","Combined_Effect_of_Air_thermal_noise_light","Predictor",1.05782606555849,0.206306255710741,5.1274551123726,0.122619815615289
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsRarely","Covariate contrast",0.608954462760196,0.0874339775472531,6.96473476150723,0.0907857093142875
+"productivity","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsSometimes","Covariate contrast",0.41035175157936,0.0913652821413067,4.49133130180351,0.139469154016396
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","(Intercept)","Intercept",0.15961933982509,0.324665627283479,0.49164225101575,0.671633170159195
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","Work_effectively","Predictor",0.239754334156576,0.401866984751238,0.596601221931649,0.611310625015998
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_thermal_and_Air","Predictor",0.87765599638354,1.09232551065023,0.803474777276875,0.5060164596729
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","Sensitivity","Predictor",0.386205590145386,0.432018522457947,0.89395609231773,0.465678658223188
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_noise_and_light","Predictor",0.146343772875214,0.620745155867983,0.235754997830926,0.835565223556994
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.122947354218629,0.693012805920601,0.177409931199331,0.87552782941585
+"productivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","More_sensitive_to_IEQ_changes_due_to_health_conditionsYes","Covariate contrast",0.409195400252788,0.284021489124432,1.44071986071982,0.286358925081806
+"productivity","How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",1.43873337243368,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",1.74904530695332,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",-1.65812867206917,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",1.59731849968889,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",0.827295979957516,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",3.80351881013502,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeAfter an extended period","Covariate contrast",-2.38584184414221,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeI don’t notice at all","Covariate contrast",0.535810768370725,NA,NA,NA
+"productivity","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeInstantly","Covariate contrast",-1.47162256981645,NA,NA,NA
+"productivity","Typical_response_to_IEQ_discomfort","(Intercept)","Intercept",0.821831997453186,0.365429060955569,2.24895085055403,0.266360091011736
+"productivity","Typical_response_to_IEQ_discomfort","Work_effectively","Predictor",1.01798567245548,0.564270360706985,1.80407432915673,0.322218245980812
+"productivity","Typical_response_to_IEQ_discomfort","performance_decrease_under_thermal_and_Air","Predictor",-2.09362914586065,2.51454705329338,-0.832606867753202,0.557988914690975
+"productivity","Typical_response_to_IEQ_discomfort","Sensitivity","Predictor",0.921213328685295,0.474631798629917,1.9409009917677,0.3028737665128
+"productivity","Typical_response_to_IEQ_discomfort","performance_decrease_under_noise_and_light","Predictor",1.56641197819191,1.13791559903786,1.37656253198071,0.39996027850211
+"productivity","Typical_response_to_IEQ_discomfort","Combined_Effect_of_Air_thermal_noise_light","Predictor",2.33312736019589,2.0456586651463,1.14052622754101,0.458265598664388
+"productivity","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI continue working but feel less productive","Covariate contrast",0.220805652134384,0.500640781865146,0.441046075614872,0.735559007058216
+"productivity","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI take a break","Covariate contrast",-0.999034098253948,0.973400241464014,-1.02633434398103,0.491726922872574
+"productivity","Ever_requested_workplace_modifications","(Intercept)","Intercept",2.77563923835389,4.4581262983681,0.622602199352206,0.645483512890106
+"productivity","Ever_requested_workplace_modifications","Work_effectively","Predictor",1.12064520436474,1.2471178882171,0.89858802840751,0.53397238930501
+"productivity","Ever_requested_workplace_modifications","performance_decrease_under_thermal_and_Air","Predictor",-4.18269958927531,8.01359389909611,-0.521950530803301,0.693751872739135
+"productivity","Ever_requested_workplace_modifications","Sensitivity","Predictor",2.18805018332578,3.06448105270352,0.714003495435372,0.605255897396744
+"productivity","Ever_requested_workplace_modifications","performance_decrease_under_noise_and_light","Predictor",2.50451149161809,3.64580505478551,0.686957051730083,0.616806739326804
+"productivity","Ever_requested_workplace_modifications","Combined_Effect_of_Air_thermal_noise_light","Predictor",3.53781387091107,5.45973662089824,0.647982515744327,0.633971867353869
+"productivity","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes frequently","Covariate contrast",-2.49021289491921,4.6679498159146,-0.533470365604456,0.688015563922605
+"productivity","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes occasionally","Covariate contrast",-1.74660620676504,3.60369151547392,-0.484671398554864,0.712687320923038
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","(Intercept)","Intercept",-0.115580012396564,0.597004999993014,-0.193599739362177,0.864369301136029
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Work_effectively","Predictor",0.918600725718494,0.389156464245985,2.36049201315039,0.142173508726413
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_thermal_and_Air","Predictor",0.316139006763166,1.02949480058484,0.307081693451559,0.787805283050262
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Sensitivity","Predictor",1.0746487053273,0.430290043230751,2.49749842515179,0.129823096662056
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_noise_and_light","Predictor",0.319210052977826,0.625811691889965,0.510073648534442,0.660717201274427
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.887424981284348,0.721067974202346,1.23070918836193,0.343530272465701
+"productivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Headache_sleepy_at_work_enough_sleep_due_to_light_air Yes I do experienced such case","Covariate contrast",0.891339129788587,0.755524760173527,1.17976163955747,0.359415021461097
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","(Intercept)","Intercept",0.69700667174674,0.154462431909271,4.5124672914392,0.0457652251570201
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","Work_effectively","Predictor",0.816909051481287,0.234707471205024,3.48054131931612,0.0735560394234729
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_thermal_and_Air","Predictor",-0.0692308156390766,0.702976838714558,-0.0984823564965098,0.930530695957242
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","Sensitivity","Predictor",1.06604523145039,0.282006933371384,3.78020929735966,0.0633970113072579
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_noise_and_light","Predictor",0.786334363260266,0.388637556773198,2.023310278577,0.180367930693287
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.392441052878205,0.483923428756996,0.810956919127118,0.502550728982231
+"productivity","IEQ_training_receivedWilling_to_join_IEQ_programs","IEQ_training_receivedWilling_to_join_IEQ_programs Yes I have received training on this topic  and it has greatly benefited my work","Covariate contrast",-0.637900010585672,0.291256434634407,-2.19016624091544,0.159913636147405
+"productivity","Country","(Intercept)","Intercept",1.38895869033884,NA,NA,NA
+"productivity","Country","Work_effectively","Predictor",1.82138316012926,NA,NA,NA
+"productivity","Country","performance_decrease_under_thermal_and_Air","Predictor",-2.83837098725552,NA,NA,NA
+"productivity","Country","Sensitivity","Predictor",2.06080842505552,NA,NA,NA
+"productivity","Country","performance_decrease_under_noise_and_light","Predictor",2.34674240142809,NA,NA,NA
+"productivity","Country","Combined_Effect_of_Air_thermal_noise_light","Predictor",2.9701144812462,NA,NA,NA
+"productivity","Country","CountryGCC","Covariate contrast",-0.309348455146656,NA,NA,NA
+"productivity","Country","CountryMediterranean","Covariate contrast",-1.54413768353938,NA,NA,NA
+"productivity","Country","CountryNorth America","Covariate contrast",1.91890815394665,NA,NA,NA
+"productivity","profession","(Intercept)","Intercept",0.100359389975925,0.87098231055397,0.115225520380653,0.926967235718402
+"productivity","profession","Work_effectively","Predictor",0.328281355702553,0.703065079215688,0.466928831209724,0.721897478472909
+"productivity","profession","performance_decrease_under_thermal_and_Air","Predictor",0.270025236306109,2.54503674923475,0.106098757272287,0.932707183627855
+"productivity","profession","Sensitivity","Predictor",0.47320806241595,0.75605724814191,0.625889195003299,0.643977725560035
+"productivity","profession","performance_decrease_under_noise_and_light","Predictor",0.491992125005296,1.09636405451836,0.448748864920995,0.731465507668539
+"productivity","profession","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.792395021455144,2.06837025600515,0.383101148914012,0.767090069841208
+"productivity","profession","professionMore-Movement","Covariate contrast",0.662250160897682,1.16504991562153,0.568430718733955,0.670941886371165
+"productivity","profession","professionOffice-work","Covariate contrast",0.21859161036195,0.941770343375975,0.232107128770229,0.854806939188919
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",2.30082599279505,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",2.55084142023883,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",-6.0155651611591,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",2.41951570661924,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",3.62523948622864,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",4.6245572455502,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","Age30 - 45","Covariate contrast",-0.152271649194334,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","Age45 - 60","Covariate contrast",-1.36284708223535,NA,NA,NA
+"productivity","Age + How_quickly_notice_IEQ_parameter_change","AgeAbove 60","Covariate contrast",-2.52694704828637,NA,NA,NA
+"Work_effectively","Language","(Intercept)","Intercept",-0.007651087904635,0.945853861813055,-0.00808908036804866,0.994280249982842
+"Work_effectively","Language","productivity","Predictor",0.610306127905777,0.591226139529094,1.03227189581279,0.410427248333856
+"Work_effectively","Language","performance_decrease_under_thermal_and_Air","Predictor",1.61041551868335,1.69169508708913,0.951953771677829,0.441591635007076
+"Work_effectively","Language","Sensitivity","Predictor",-0.849356948864953,0.447678427968034,-1.89724788107414,0.198234191863404
+"Work_effectively","Language","performance_decrease_under_noise_and_light","Predictor",-1.04316253977444,0.516105712976122,-2.02121874171678,0.180646297474871
+"Work_effectively","Language","Combined_Effect_of_Air_thermal_noise_light","Predictor",-2.01688035805716,2.09526362638709,-0.962590259601323,0.437320280863545
+"Work_effectively","Language","LanguageEnglish","Covariate contrast",-0.737513742752542,1.00700664202747,-0.732382202830021,0.54013505374226
+"Work_effectively","Gender","(Intercept)","Intercept",-0.542400653181148,0.3999421224439,-1.35619786649812,0.307852620290233
+"Work_effectively","Gender","productivity","Predictor",0.914850346838498,0.535693075850667,1.70778826174996,0.229798779039166
+"Work_effectively","Gender","performance_decrease_under_thermal_and_Air","Predictor",0.579590336657438,1.40228244958595,0.413319254497247,0.719474432687839
+"Work_effectively","Gender","Sensitivity","Predictor",-1.17381617659894,0.306269582636209,-3.83262407743971,0.0618312319353369
+"Work_effectively","Gender","performance_decrease_under_noise_and_light","Predictor",-1.12811749130625,0.534053814189374,-2.11236669663822,0.1690350459274
+"Work_effectively","Gender","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.379829129523382,1.14951859783198,-0.330424518785296,0.772482185879794
+"Work_effectively","Gender","GenderMale","Covariate contrast",-0.218777141702179,0.513899346369573,-0.425719828693545,0.711747943991486
+"Work_effectively","height","(Intercept)","Intercept",-0.907325611416044,NA,NA,NA
+"Work_effectively","height","productivity","Predictor",1.26886696670315,NA,NA,NA
+"Work_effectively","height","performance_decrease_under_thermal_and_Air","Predictor",1.21358710917107,NA,NA,NA
+"Work_effectively","height","Sensitivity","Predictor",-1.32759946179167,NA,NA,NA
+"Work_effectively","height","performance_decrease_under_noise_and_light","Predictor",-2.23220924524836,NA,NA,NA
+"Work_effectively","height","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.294535974673839,NA,NA,NA
+"Work_effectively","height","height160 - 170","Covariate contrast",-1.68828070605604,NA,NA,NA
+"Work_effectively","height","height170 - 180","Covariate contrast",0.339485398400625,NA,NA,NA
+"Work_effectively","height","height180 - 190","Covariate contrast",-0.131433011499234,NA,NA,NA
+"Work_effectively","Age","(Intercept)","Intercept",-0.90198707553511,NA,NA,NA
+"Work_effectively","Age","productivity","Predictor",0.392027505930326,NA,NA,NA
+"Work_effectively","Age","performance_decrease_under_thermal_and_Air","Predictor",2.35826700689057,NA,NA,NA
+"Work_effectively","Age","Sensitivity","Predictor",-0.94851670802519,NA,NA,NA
+"Work_effectively","Age","performance_decrease_under_noise_and_light","Predictor",-1.42119359418635,NA,NA,NA
+"Work_effectively","Age","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.81295364300506,NA,NA,NA
+"Work_effectively","Age","Age30 - 45","Covariate contrast",0.0596946748575519,NA,NA,NA
+"Work_effectively","Age","Age45 - 60","Covariate contrast",0.534273542613145,NA,NA,NA
+"Work_effectively","Age","AgeAbove 60","Covariate contrast",0.990632748957703,NA,NA,NA
+"Work_effectively","Weight","(Intercept)","Intercept",-0.588418505020499,NA,NA,NA
+"Work_effectively","Weight","productivity","Predictor",0.898297404910924,NA,NA,NA
+"Work_effectively","Weight","performance_decrease_under_thermal_and_Air","Predictor",-2.99994983601744,NA,NA,NA
+"Work_effectively","Weight","Sensitivity","Predictor",-0.345455576710864,NA,NA,NA
+"Work_effectively","Weight","performance_decrease_under_noise_and_light","Predictor",0.204328086758887,NA,NA,NA
+"Work_effectively","Weight","Combined_Effect_of_Air_thermal_noise_light","Predictor",1.45796865118205,NA,NA,NA
+"Work_effectively","Weight","Weight101-115 kg","Covariate contrast",1.86905684360995,NA,NA,NA
+"Work_effectively","Weight","Weight56-70 kg","Covariate contrast",0.32680736163129,NA,NA,NA
+"Work_effectively","Weight","Weight71-85 kg","Covariate contrast",-0.620464262162676,NA,NA,NA
+"Work_effectively","How_long_in_this_role_environment","(Intercept)","Intercept",-0.715375875123461,0.246505200740891,-2.90207213873517,0.101056914125015
+"Work_effectively","How_long_in_this_role_environment","productivity","Predictor",0.740903383693061,0.637347843530643,1.16247884293255,0.364998564541248
+"Work_effectively","How_long_in_this_role_environment","performance_decrease_under_thermal_and_Air","Predictor",0.639919397262615,1.40451068468873,0.455617322273653,0.693351179076882
+"Work_effectively","How_long_in_this_role_environment","Sensitivity","Predictor",-1.0298127619548,0.384611926220379,-2.67753725703432,0.115761005288805
+"Work_effectively","How_long_in_this_role_environment","performance_decrease_under_noise_and_light","Predictor",-1.03904372239256,0.651872033105048,-1.59393818054029,0.251980379000007
+"Work_effectively","How_long_in_this_role_environment","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.453593512346652,1.13336224966329,-0.400219358357322,0.72769628287433
+"Work_effectively","How_long_in_this_role_environment","How_long_in_this_role_environmentMore than 5 years","Covariate contrast",0.190777344326705,0.567685615771483,0.336061614080955,0.768806514301717
+"Work_effectively","Typical_daily_work_schedule","(Intercept)","Intercept",-0.680072084348112,0.236316571554182,-2.8778010779163,0.10251441390059
+"Work_effectively","Typical_daily_work_schedule","productivity","Predictor",0.881321625100947,0.588032976057076,1.49876224801278,0.27267585030795
+"Work_effectively","Typical_daily_work_schedule","performance_decrease_under_thermal_and_Air","Predictor",0.443855488083632,3.78006091872564,0.117420194443127,0.917256102324913
+"Work_effectively","Typical_daily_work_schedule","Sensitivity","Predictor",-1.05469613200311,0.751068406339459,-1.40426108074958,0.295394518045987
+"Work_effectively","Typical_daily_work_schedule","performance_decrease_under_noise_and_light","Predictor",-1.05495280461035,1.31285359429923,-0.803557082976539,0.505978206777404
+"Work_effectively","Typical_daily_work_schedule","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.480124475452839,1.97805288231071,-0.242725803615507,0.830840398735963
+"Work_effectively","Typical_daily_work_schedule","Typical_daily_work_scheduleMore than 8 hours","Covariate contrast",0.170867365510734,1.87209386352762,0.0912707257043006,0.935595838781581
+"Work_effectively","Does_your_work_involve_high_cognitive_load","(Intercept)","Intercept",-1.12994886383344,0.0320028894037387,-35.3077139247755,0.0180257954973841
+"Work_effectively","Does_your_work_involve_high_cognitive_load","productivity","Predictor",0.866159372058035,0.0393924317629904,21.9879640147476,0.0289331650876704
+"Work_effectively","Does_your_work_involve_high_cognitive_load","performance_decrease_under_thermal_and_Air","Predictor",0.159683008915403,0.093050971308082,1.71608105397105,0.335892683040361
+"Work_effectively","Does_your_work_involve_high_cognitive_load","Sensitivity","Predictor",-1.1363569059372,0.0230575030206639,-49.283606508424,0.0129157030245101
+"Work_effectively","Does_your_work_involve_high_cognitive_load","performance_decrease_under_noise_and_light","Predictor",-0.874854791034843,0.037764382345458,-23.1661353026223,0.0274635709350319
+"Work_effectively","Does_your_work_involve_high_cognitive_load","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.144852685297583,0.0706645588659446,-2.04986329246572,0.288942794474392
+"Work_effectively","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load  Yes moderately","Covariate contrast",0.487702766852964,0.0414345999701655,11.7704229606206,0.0539568263927632
+"Work_effectively","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load No my work is mostly routine","Covariate contrast",1.12469283979105,0.0514201807850822,21.8725959850639,0.0290855626975712
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","(Intercept)","Intercept",-0.336639167856041,0.0604779914235208,-5.56630866753813,0.113163049731858
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","productivity","Predictor",0.956098470263203,0.0930553352127402,10.2745153523696,0.0617665080438861
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_thermal_and_Air","Predictor",1.026776796542,0.24006795053246,4.2770257098653,0.146219731584517
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","Sensitivity","Predictor",-1.11929066530469,0.0490247876070342,-22.8311170723784,0.0278660538194613
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_noise_and_light","Predictor",-1.27535114038228,0.0928337826529644,-13.7380068325973,0.0462584540493099
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.01520324994191,0.203049864714155,-4.99977309204844,0.125671472546932
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsRarely","Covariate contrast",-0.586831415951027,0.0698212763213917,-8.40476494943755,0.0753906840681835
+"Work_effectively","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsSometimes","Covariate contrast",-0.394106896981875,0.0881418963818296,-4.47127771422807,0.140074718613251
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","(Intercept)","Intercept",-0.706281017489431,0.247199000138167,-2.85713541355212,0.103779029580743
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","productivity","Predictor",0.630142644790683,1.05622084170467,0.596601221931648,0.611310625015998
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_thermal_and_Air","Predictor",1.09200721769684,1.88468071056249,0.579412317204076,0.620879332302589
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","Sensitivity","Predictor",-1.08456760613624,0.313704001223691,-3.45729605585385,0.0744403954289905
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_noise_and_light","Predictor",-1.20268318831405,0.563616459575018,-2.13386810814734,0.166444612486956
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.680485065675741,1.02499386508146,-0.663891842534745,0.575052311004116
+"Work_effectively","More_sensitive_to_IEQ_changes_due_to_health_conditions","More_sensitive_to_IEQ_changes_due_to_health_conditionsYes","Covariate contrast",0.163689251252755,0.647041784001919,0.252980959344457,0.823910664167803
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.822582106200452,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.571740478090822,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",0.94801927970493,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",-0.91325164267544,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",-0.472998599103525,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",-2.17462566293403,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeAfter an extended period","Covariate contrast",1.36408235661896,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeI don’t notice at all","Covariate contrast",-0.306344704874486,NA,NA,NA
+"Work_effectively","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeInstantly","Covariate contrast",0.841386191636104,NA,NA,NA
+"Work_effectively","Typical_response_to_IEQ_discomfort","(Intercept)","Intercept",-0.739565821806555,0.224019446735309,-3.30134652408276,0.187243472594669
+"Work_effectively","Typical_response_to_IEQ_discomfort","productivity","Predictor",0.751449602473305,0.416529180826241,1.80407432915673,0.322218245980812
+"Work_effectively","Typical_response_to_IEQ_discomfort","performance_decrease_under_thermal_and_Air","Predictor",2.41201152743571,1.44403978603217,1.67032207198616,0.34342673331094
+"Work_effectively","Typical_response_to_IEQ_discomfort","Sensitivity","Predictor",-0.840189621460628,0.29463935303672,-2.85158656778586,0.214720541134272
+"Work_effectively","Typical_response_to_IEQ_discomfort","performance_decrease_under_noise_and_light","Predictor",-1.59280296487644,0.479603231523787,-3.3210847220854,0.186193183257879
+"Work_effectively","Typical_response_to_IEQ_discomfort","Combined_Effect_of_Air_thermal_noise_light","Predictor",-2.33212862085872,1.29168724721865,-1.80549016480609,0.322006524475313
+"Work_effectively","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI continue working but feel less productive","Covariate contrast",-0.279298088088217,0.378151931102914,-0.738586967607487,0.595010088957318
+"Work_effectively","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI take a break","Covariate contrast",1.0225288724606,0.624985885602114,1.6360831436625,0.349265956008119
+"Work_effectively","Ever_requested_workplace_modifications","(Intercept)","Intercept",-2.89132081063215,1.20451930407715,-2.40039391717956,0.251294740981109
+"Work_effectively","Ever_requested_workplace_modifications","productivity","Predictor",0.398643161030802,0.443632842223907,0.898588028407513,0.533972389305009
+"Work_effectively","Ever_requested_workplace_modifications","performance_decrease_under_thermal_and_Air","Predictor",4.74609662001221,2.5577185007741,1.85559772061538,0.314674083427195
+"Work_effectively","Ever_requested_workplace_modifications","Sensitivity","Predictor",-2.17113525543075,0.574349856933289,-3.78016156741713,0.164639353052741
+"Work_effectively","Ever_requested_workplace_modifications","performance_decrease_under_noise_and_light","Predictor",-2.4765526144956,0.909003735384944,-2.72446912822293,0.223948418650948
+"Work_effectively","Ever_requested_workplace_modifications","Combined_Effect_of_Air_thermal_noise_light","Predictor",-3.30017707055653,2.0408089240408,-1.61709263012345,0.352582091102482
+"Work_effectively","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes frequently","Covariate contrast",2.72704077385578,1.58756361356662,1.71775212693948,0.335623206997376
+"Work_effectively","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes occasionally","Covariate contrast",2.12802850619668,1.08460147922046,1.96203725236127,0.300075235153994
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","(Intercept)","Intercept",0.237896237673721,0.536974851424326,0.443030501414919,0.701055775908678
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","productivity","Predictor",0.801073054405859,0.339366983638602,2.36049201315039,0.142173508726413
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_thermal_and_Air","Predictor",-0.065314493524561,0.982702579761835,-0.0664641518905856,0.953054564067778
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Sensitivity","Predictor",-1.12492320800861,0.179698923643303,-6.26004421841475,0.0245809368664622
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_noise_and_light","Predictor",-0.356041867446385,0.567960650698144,-0.62687770184208,0.594758716515096
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.865197071051301,0.650012961940122,-1.33104587402213,0.314629472951741
+"Work_effectively","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Headache_sleepy_at_work_enough_sleep_due_to_light_air Yes I do experienced such case","Covariate contrast",-1.01790338114406,0.571087643481067,-1.78239433607673,0.216628684324309
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","(Intercept)","Intercept",-0.805713983219829,0.136070972515419,-5.92127746517378,0.0273563435107365
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","productivity","Predictor",1.05066581222522,0.301868507175678,3.48054131931612,0.0735560394234729
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_thermal_and_Air","Predictor",0.296640393667584,0.771147448106876,0.384674026213559,0.737530803215025
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","Sensitivity","Predictor",-1.26873031019857,0.168134687077701,-7.54591650450006,0.0171125803452871
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_noise_and_light","Predictor",-1.00030667280829,0.302619458665506,-3.3054935634987,0.0806107806140781
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.432297438168402,0.553887885339731,-0.780478233249767,0.516817071089333
+"Work_effectively","IEQ_training_receivedWilling_to_join_IEQ_programs","IEQ_training_receivedWilling_to_join_IEQ_programs Yes I have received training on this topic  and it has greatly benefited my work","Covariate contrast",0.728498509762152,0.324694658367759,2.24364180619514,0.154030808246737
+"Work_effectively","Country","(Intercept)","Intercept",-0.762584568005051,NA,NA,NA
+"Work_effectively","Country","productivity","Predictor",0.54903329617313,NA,NA,NA
+"Work_effectively","Country","performance_decrease_under_thermal_and_Air","Predictor",1.55836017889509,NA,NA,NA
+"Work_effectively","Country","Sensitivity","Predictor",-1.13145244238959,NA,NA,NA
+"Work_effectively","Country","performance_decrease_under_noise_and_light","Predictor",-1.28843971592531,NA,NA,NA
+"Work_effectively","Country","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.63069174365015,NA,NA,NA
+"Work_effectively","Country","CountryGCC","Covariate contrast",0.169842601995235,NA,NA,NA
+"Work_effectively","Country","CountryMediterranean","Covariate contrast",0.847783002138772,NA,NA,NA
+"Work_effectively","Country","CountryNorth America","Covariate contrast",-1.05354446881483,NA,NA,NA
+"Work_effectively","profession","(Intercept)","Intercept",-0.834567532313608,0.761729012768875,-1.09562261424173,0.470971371285149
+"Work_effectively","profession","productivity","Predictor",0.545255230996503,1.16774804756402,0.466928831209724,0.721897478472909
+"Work_effectively","profession","performance_decrease_under_thermal_and_Air","Predictor",0.931918286620673,3.16399841964317,0.29453816437929,0.817647629166851
+"Work_effectively","profession","Sensitivity","Predictor",-1.07456884934705,0.408238928920143,-2.63220573351359,0.231136228515879
+"Work_effectively","profession","performance_decrease_under_noise_and_light","Predictor",-1.04752834153992,1.14070016751749,-0.918320494174783,0.527090050441384
+"Work_effectively","profession","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.304275750730765,2.83831944186445,-0.107202785649416,0.932012241936903
+"Work_effectively","profession","professionMore-Movement","Covariate contrast",0.512840693856553,1.64921250897431,0.310960953222155,0.808070512632452
+"Work_effectively","profession","professionOffice-work","Covariate contrast",0.156334402909518,1.23614794030918,0.126469007318345,0.919912507348023
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.90198707553511,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.392027505930326,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",2.35826700689057,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",-0.94851670802519,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",-1.42119359418635,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.81295364300506,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","Age30 - 45","Covariate contrast",0.0596946748575519,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","Age45 - 60","Covariate contrast",0.534273542613145,NA,NA,NA
+"Work_effectively","Age + How_quickly_notice_IEQ_parameter_change","AgeAbove 60","Covariate contrast",0.990632748957703,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Language","(Intercept)","Intercept",-0.249418521632671,0.27652299645075,-0.901981118511036,0.462264648131883
+"performance_decrease_under_thermal_and_Air","Language","productivity","Predictor",0.0391505615204079,0.252296059347076,0.15517706309693,0.890927893736346
+"performance_decrease_under_thermal_and_Air","Language","Work_effectively","Predictor",0.193626985381394,0.203399567439209,0.95195377167783,0.441591635007075
+"performance_decrease_under_thermal_and_Air","Language","Sensitivity","Predictor",0.0721327755879336,0.254684478375223,0.283224074148961,0.803629628161893
+"performance_decrease_under_thermal_and_Air","Language","performance_decrease_under_noise_and_light","Predictor",0.282460972795834,0.239901622858527,1.17740334321292,0.360171001305879
+"performance_decrease_under_thermal_and_Air","Language","Combined_Effect_of_Air_thermal_noise_light","Predictor",1.07387303225774,0.442477865994483,2.42695310836435,0.135987365383692
+"performance_decrease_under_thermal_and_Air","Language","LanguageEnglish","Covariate contrast",0.422423053728236,0.255741308065251,1.65175918166672,0.240384475047685
+"performance_decrease_under_thermal_and_Air","Gender","(Intercept)","Intercept",0.153244297444297,0.245334580980483,0.624633905386899,0.595972073789889
+"performance_decrease_under_thermal_and_Air","Gender","productivity","Predictor",0.0432437175277077,0.405368589455889,0.106677524239735,0.924781294644537
+"performance_decrease_under_thermal_and_Air","Gender","Work_effectively","Predictor",0.135776235279647,0.328502081145002,0.413319254497248,0.719474432687839
+"performance_decrease_under_thermal_and_Air","Gender","Sensitivity","Predictor",0.15423623165686,0.414087236375962,0.372472798260374,0.745307607366661
+"performance_decrease_under_thermal_and_Air","Gender","performance_decrease_under_noise_and_light","Predictor",0.456162103910061,0.334424570416695,1.3640209011607,0.305781369419523
+"performance_decrease_under_thermal_and_Air","Gender","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.534428886520712,0.428537217098399,1.24710028720329,0.338597626204685
+"performance_decrease_under_thermal_and_Air","Gender","GenderMale","Covariate contrast",-0.0749964235733174,0.254285327744032,-0.294930203951091,0.79584514629576
+"performance_decrease_under_thermal_and_Air","height","(Intercept)","Intercept",0.747639460372801,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","productivity","Predictor",-1.04555079492386,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","Work_effectively","Predictor",0.824003478978153,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","Sensitivity","Predictor",1.09394657520586,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","performance_decrease_under_noise_and_light","Predictor",1.83934818389185,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.242698667815463,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","height160 - 170","Covariate contrast",1.39114917528186,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","height170 - 180","Covariate contrast",-0.2797371493444,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","height","height180 - 190","Covariate contrast",0.108301258727944,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","(Intercept)","Intercept",0.382478774837461,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","productivity","Predictor",-0.1662354198167,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","Work_effectively","Predictor",0.42404019437923,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","Sensitivity","Predictor",0.402209209242949,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","performance_decrease_under_noise_and_light","Predictor",0.602643207929296,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.768765215180399,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","Age30 - 45","Covariate contrast",-0.0253129415300011,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","Age45 - 60","Covariate contrast",-0.226553456861357,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age","AgeAbove 60","Covariate contrast",-0.420068103426455,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","(Intercept)","Intercept",-0.196142781441189,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","productivity","Predictor",0.299437475295738,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","Work_effectively","Predictor",-0.333338907202376,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","Sensitivity","Predictor",-0.115153784427766,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","performance_decrease_under_noise_and_light","Predictor",0.0681105011509596,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.485997676920348,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","Weight101-115 kg","Covariate contrast",0.623029365748064,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","Weight56-70 kg","Covariate contrast",0.108937608791866,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Weight","Weight71-85 kg","Covariate contrast",-0.206824879107435,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","(Intercept)","Intercept",0.101160992104055,0.259990869070866,0.389094403451843,0.734725831623028
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","productivity","Predictor",-0.0264336599647716,0.394913513877115,-0.0669353137735289,0.952722510868023
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","Work_effectively","Predictor",0.146945849392573,0.322520330568807,0.455617322273654,0.693351179076882
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","Sensitivity","Predictor",0.217909473169205,0.363304602809506,0.599798272535134,0.609544558156253
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","performance_decrease_under_noise_and_light","Predictor",0.505316125914299,0.30637151483891,1.64935740249871,0.240852265234783
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.523745465520009,0.425949215090409,1.22959603390475,0.343868350649435
+"performance_decrease_under_thermal_and_Air","How_long_in_this_role_environment","How_long_in_this_role_environmentMore than 5 years","Covariate contrast",0.0687829019258251,0.275347126803285,0.249804320547587,0.826054473526145
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","(Intercept)","Intercept",0.0215581369757342,0.098716455916971,0.218384430189293,0.847387755147634
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","productivity","Predictor",0.064799181334705,0.153016746932648,0.423477708379378,0.713140841623358
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","Work_effectively","Predictor",0.0154251840661598,0.131367386498675,0.117420194443127,0.917256102324913
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","Sensitivity","Predictor",0.189191421453915,0.145040072948619,1.30440793090981,0.322006197259367
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","performance_decrease_under_noise_and_light","Predictor",0.353658927377288,0.129230486152931,2.73665245643948,0.111610694919485
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.479261712024469,0.158544675516069,3.02288115614387,0.0942232653737232
+"performance_decrease_under_thermal_and_Air","Typical_daily_work_schedule","Typical_daily_work_scheduleMore than 8 hours","Covariate contrast",0.454800006313027,0.137422229728233,3.30950827397025,0.0804382742727323
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","(Intercept)","Intercept",5.2716589395757,3.10150163591916,1.69971180363843,0.338553225512171
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","productivity","Predictor",-4.00788495792987,2.43852819244446,-1.64356720186706,0.347974419920339
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","Work_effectively","Predictor",4.67495165203199,2.72420212391137,1.71608105397104,0.335892683040361
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","Sensitivity","Predictor",5.31635572765739,3.09140940370454,1.71971907741712,0.335306519268908
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","performance_decrease_under_noise_and_light","Predictor",4.17932152069316,2.23212171725859,1.87235377371178,0.312290000898721
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.793625047538836,0.361438683285547,2.19573909556285,0.272064726426727
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load  Yes moderately","Covariate contrast",-2.26587204834782,1.37098755721977,-1.6527298416499,0.34640485020211
+"performance_decrease_under_thermal_and_Air","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load No my work is mostly routine","Covariate contrast",-5.21799471853896,3.1436787068018,-1.65983715423878,0.345196105047398
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","(Intercept)","Intercept",0.309430613227154,0.097277219631732,3.18091547433801,0.193909324045172
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","productivity","Predictor",-0.87581589657048,0.250719166966858,-3.49321476760591,0.177497659435758
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","Work_effectively","Predictor",0.92344080543896,0.215907237431136,4.2770257098653,0.146219731584517
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","Sensitivity","Predictor",1.03527810331655,0.238930945117091,4.33295947835138,0.144396665890586
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_noise_and_light","Predictor",1.19468066020755,0.208121453857932,5.74030518267985,0.109801567918745
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.964462257996746,0.183862801710655,5.2455540164917,0.119924707910656
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsRarely","Covariate contrast",0.544049712103698,0.134564122465544,4.04305175952829,0.154362219904068
+"performance_decrease_under_thermal_and_Air","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsSometimes","Covariate contrast",0.368758892031595,0.103405183838402,3.56615479363083,0.174047156422107
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","(Intercept)","Intercept",0.127642410409989,0.171119528294409,0.745925445694202,0.533468886341501
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","productivity","Predictor",0.278035744209121,0.34604165814817,0.803474777276875,0.5060164596729
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","Work_effectively","Predictor",0.131622280829314,0.227165141163118,0.579412317204077,0.620879332302589
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","Sensitivity","Predictor",0.113282586487883,0.276288808033216,0.410015111702475,0.721542469202932
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_noise_and_light","Predictor",0.361745069458061,0.245012003647057,1.47643815026777,0.277839231930579
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.342302093006638,0.309765028297664,1.10503788916323,0.384292453880887
+"performance_decrease_under_thermal_and_Air","More_sensitive_to_IEQ_changes_due_to_health_conditions","More_sensitive_to_IEQ_changes_due_to_health_conditionsYes","Covariate contrast",-0.223341751068245,0.164731571121911,-1.35579202910023,0.307960540311065
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",0.867684997352037,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","productivity","Predictor",-0.603089504961097,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",1.05483086832501,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",0.963326023242574,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",0.498933523008885,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",2.29386227631455,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeAfter an extended period","Covariate contrast",-1.4388761766992,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeI don’t notice at all","Covariate contrast",0.323141851049521,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeInstantly","Covariate contrast",-0.887520127120182,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","(Intercept)","Intercept",0.227652415580548,0.154054654521346,1.47773799037668,0.378740033520086
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","productivity","Predictor",-0.195552418416037,0.234867650015591,-0.832606867753204,0.557988914690974
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","Work_effectively","Predictor",0.305200064675619,0.182719290964471,1.67032207198617,0.34342673331094
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","Sensitivity","Predictor",0.235119580665091,0.212192695087566,1.10804747810976,0.467398731595342
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","performance_decrease_under_noise_and_light","Predictor",0.563241665537656,0.18133374253773,3.10610511675984,0.198286518322005
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.904889408327052,0.283696274417067,3.18964149312993,0.193410924176298
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI continue working but feel less productive","Covariate contrast",0.116706066881068,0.119768014490696,0.974434346076046,0.50824271078876
+"performance_decrease_under_thermal_and_Air","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI take a break","Covariate contrast",-0.387128470932635,0.178480762605775,-2.16902071282448,0.275016400721537
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","(Intercept)","Intercept",0.569022324209477,0.117159361364127,4.85682336933346,0.129270871232623
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","productivity","Predictor",-0.0511878995737477,0.0980704042871027,-0.521950530803303,0.693751872739134
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","Work_effectively","Predictor",0.163279262401416,0.0879928125516699,1.85559772061539,0.314674083427194
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","Sensitivity","Predictor",0.397194704120102,0.125515907200343,3.16449693891083,0.194853871233343
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","performance_decrease_under_noise_and_light","Predictor",0.482638795726797,0.0805599645238909,5.99105025156342,0.105291126062696
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.706204749986288,0.138732114890855,5.09042012760984,0.123489793670527
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes frequently","Covariate contrast",-0.576090297890733,0.103309935638178,-5.57633004349528,0.11296392705245
+"performance_decrease_under_thermal_and_Air","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes occasionally","Covariate contrast",-0.428600274547534,0.112095754195696,-3.82351925479074,0.16285320415747
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","(Intercept)","Intercept",0.267979493768981,0.357315461589761,0.74998012282114,0.531488405872564
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","productivity","Predictor",0.142426581149826,0.463806811630383,0.307081693451559,0.787805283050262
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Work_effectively","Predictor",-0.0337424947502298,0.507679610593348,-0.0664641518905859,0.953054564067777
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Sensitivity","Predictor",-0.0197806996199424,0.585971864482521,-0.0337570808752242,0.976136936463878
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_noise_and_light","Predictor",0.471708939450432,0.296882948716824,1.5888717809131,0.253030436877047
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.243912280676195,0.617974699224281,0.394696224590373,0.731180828478299
+"performance_decrease_under_thermal_and_Air","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Headache_sleepy_at_work_enough_sleep_due_to_light_air Yes I do experienced such case","Covariate contrast",-0.309129817793171,0.623176401621595,-0.496055076843043,0.669007469352982
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","(Intercept)","Intercept",0.18183974307909,0.502071760018614,0.36217879108028,0.751907512555661
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","productivity","Predictor",-0.0697086139984918,0.707828452510297,-0.0984823564965096,0.930530695957242
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","Work_effectively","Predictor",0.23223431714478,0.603717176932164,0.38467402621356,0.737530803215025
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","Sensitivity","Predictor",0.295057137785831,0.780189248640894,0.378186623693965,0.741659477957563
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_noise_and_light","Predictor",0.552420778154263,0.557486987140095,0.99091241750445,0.426163468245048
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.503870765618514,0.431731010422888,1.16709421712599,0.363497625328844
+"performance_decrease_under_thermal_and_Air","IEQ_training_receivedWilling_to_join_IEQ_programs","IEQ_training_receivedWilling_to_join_IEQ_programs Yes I have received training on this topic  and it has greatly benefited my work","Covariate contrast",-0.0631195844693151,0.536922818089527,-0.117558022014982,0.917159643847649
+"performance_decrease_under_thermal_and_Air","Country","(Intercept)","Intercept",0.489350650980917,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","productivity","Predictor",-0.352314762407755,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","Work_effectively","Predictor",0.641700175314426,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","Sensitivity","Predictor",0.726053230641336,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","performance_decrease_under_noise_and_light","Predictor",0.826791991591344,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","Combined_Effect_of_Air_thermal_noise_light","Predictor",1.04641517778409,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","CountryGCC","Covariate contrast",-0.108988027476201,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","CountryMediterranean","Covariate contrast",-0.544022501101041,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Country","CountryNorth America","Covariate contrast",0.676059670340017,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","profession","(Intercept)","Intercept",-0.0289020217925337,0.341348035347957,-0.0846702450274018,0.946225507151838
+"performance_decrease_under_thermal_and_Air","profession","productivity","Predictor",0.0412244358911736,0.388547773329495,0.106098757272287,0.932707183627855
+"performance_decrease_under_thermal_and_Air","profession","Work_effectively","Predictor",0.0856593112356299,0.290825847360556,0.29453816437929,0.817647629166851
+"performance_decrease_under_thermal_and_Air","profession","Sensitivity","Predictor",0.10364470159079,0.332735963358714,0.311492333274037,0.807762099144029
+"performance_decrease_under_thermal_and_Air","profession","performance_decrease_under_noise_and_light","Predictor",0.369584366654921,0.28960650474642,1.2761604473578,0.423136312532895
+"performance_decrease_under_thermal_and_Air","profession","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.651134896032923,0.570108356269231,1.14212480640334,0.457823630258461
+"performance_decrease_under_thermal_and_Air","profession","professionMore-Movement","Covariate contrast",0.0548668606755327,0.520739958311994,0.105363262026956,0.933170237918166
+"performance_decrease_under_thermal_and_Air","profession","professionOffice-work","Covariate contrast",0.232014465450555,0.298112272466177,0.778278812647269,0.578968154533268
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",0.382478774837461,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","productivity","Predictor",-0.1662354198167,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",0.42404019437923,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",0.402209209242949,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",0.602643207929296,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.768765215180399,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","Age30 - 45","Covariate contrast",-0.0253129415300011,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","Age45 - 60","Covariate contrast",-0.226553456861357,NA,NA,NA
+"performance_decrease_under_thermal_and_Air","Age + How_quickly_notice_IEQ_parameter_change","AgeAbove 60","Covariate contrast",-0.420068103426455,NA,NA,NA
+"Sensitivity","Language","(Intercept)","Intercept",-0.660519025399211,0.760969701108359,-0.86799648453435,0.476903395757734
+"Sensitivity","Language","productivity","Predictor",0.751226562014629,0.441876012236066,1.70008450608832,0.231217797044058
+"Sensitivity","Language","Work_effectively","Predictor",-0.756841292646136,0.398915344798091,-1.89724788107414,0.198234191863404
+"Sensitivity","Language","performance_decrease_under_thermal_and_Air","Predictor",0.534588092881968,1.88750936687961,0.28322407414896,0.803629628161893
+"Sensitivity","Language","performance_decrease_under_noise_and_light","Predictor",-0.983221258531618,0.488690483842495,-2.01195089947467,0.181886780583242
+"Sensitivity","Language","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.267563559753295,2.38505851106786,-0.112183226747548,0.920922887340848
+"Sensitivity","Language","LanguageEnglish","Covariate contrast",0.100080404831396,1.06814703252711,0.0936953451011488,0.933892314081183
+"Sensitivity","Gender","(Intercept)","Intercept",-0.394138747188341,0.344196627492689,-1.14509764392364,0.370716091736679
+"Sensitivity","Gender","productivity","Predictor",0.762337621078714,0.400067714562096,1.90552147381638,0.19699062147977
+"Sensitivity","Gender","Work_effectively","Predictor",-0.749828341880733,0.19564359215257,-3.83262407743971,0.0618312319353369
+"Sensitivity","Gender","performance_decrease_under_thermal_and_Air","Predictor",0.420577021160706,1.12914828445192,0.372472798260374,0.745307607366662
+"Sensitivity","Gender","performance_decrease_under_noise_and_light","Predictor",-0.903609375847542,0.424757891813076,-2.12735158843192,0.167223957805235
+"Sensitivity","Gender","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.163512476003039,0.936381936460387,-0.174621561604586,0.877454560824487
+"Sensitivity","Gender","GenderMale","Covariate contrast",-0.250141729868669,0.390772465886886,-0.640121174609767,0.587640753085056
+"Sensitivity","height","(Intercept)","Intercept",-0.683433247397945,NA,NA,NA
+"Sensitivity","height","productivity","Predictor",0.955760380462001,NA,NA,NA
+"Sensitivity","height","Work_effectively","Predictor",-0.75323923275055,NA,NA,NA
+"Sensitivity","height","performance_decrease_under_thermal_and_Air","Predictor",0.914121422987973,NA,NA,NA
+"Sensitivity","height","performance_decrease_under_noise_and_light","Predictor",-1.68138757922956,NA,NA,NA
+"Sensitivity","height","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.221856051580757,NA,NA,NA
+"Sensitivity","height","height160 - 170","Covariate contrast",-1.2716792636972,NA,NA,NA
+"Sensitivity","height","height170 - 180","Covariate contrast",0.255713721021302,NA,NA,NA
+"Sensitivity","height","height180 - 190","Covariate contrast",-0.0990005007397768,NA,NA,NA
+"Sensitivity","Age","(Intercept)","Intercept",-0.950944846731319,NA,NA,NA
+"Sensitivity","Age","productivity","Predictor",0.413305851772,NA,NA,NA
+"Sensitivity","Age","Work_effectively","Predictor",-1.05427768592711,NA,NA,NA
+"Sensitivity","Age","performance_decrease_under_thermal_and_Air","Predictor",2.48626828282284,NA,NA,NA
+"Sensitivity","Age","performance_decrease_under_noise_and_light","Predictor",-1.49833269373322,NA,NA,NA
+"Sensitivity","Age","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.9113565714405,NA,NA,NA
+"Sensitivity","Age","Age30 - 45","Covariate contrast",0.0629347636709908,NA,NA,NA
+"Sensitivity","Age","Age45 - 60","Covariate contrast",0.563272674158267,NA,NA,NA
+"Sensitivity","Age","AgeAbove 60","Covariate contrast",1.04440200217474,NA,NA,NA
+"Sensitivity","Weight","(Intercept)","Intercept",-1.70331164030675,NA,NA,NA
+"Sensitivity","Weight","productivity","Predictor",2.60032683062682,NA,NA,NA
+"Sensitivity","Weight","Work_effectively","Predictor",-2.8947282007173,NA,NA,NA
+"Sensitivity","Weight","performance_decrease_under_thermal_and_Air","Predictor",-8.68403939105691,NA,NA,NA
+"Sensitivity","Weight","performance_decrease_under_noise_and_light","Predictor",0.591474274939559,NA,NA,NA
+"Sensitivity","Weight","Combined_Effect_of_Air_thermal_noise_light","Predictor",4.22042297033845,NA,NA,NA
+"Sensitivity","Weight","Weight101-115 kg","Covariate contrast",5.41041155394139,NA,NA,NA
+"Sensitivity","Weight","Weight56-70 kg","Covariate contrast",0.946018485916113,NA,NA,NA
+"Sensitivity","Weight","Weight71-85 kg","Covariate contrast",-1.79607539721955,NA,NA,NA
+"Sensitivity","How_long_in_this_role_environment","(Intercept)","Intercept",-0.557596978841587,0.279274903182821,-1.99658820927625,0.183968498057515
+"Sensitivity","How_long_in_this_role_environment","productivity","Predictor",0.765790590412015,0.456753589314752,1.67659457599643,0.235615695678374
+"Sensitivity","How_long_in_this_role_environment","Work_effectively","Predictor",-0.759243455367261,0.283560370027572,-2.67753725703432,0.115761005288805
+"Sensitivity","How_long_in_this_role_environment","performance_decrease_under_thermal_and_Air","Predictor",0.699627463864389,1.16643794405628,0.599798272535134,0.609544558156253
+"Sensitivity","How_long_in_this_role_environment","performance_decrease_under_noise_and_light","Predictor",-1.01795879554847,0.439488214107415,-2.3162368474793,0.146510913012337
+"Sensitivity","How_long_in_this_role_environment","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.527805507402623,0.939988316079682,-0.561502199946368,0.630980548240693
+"Sensitivity","How_long_in_this_role_environment","How_long_in_this_role_environmentMore than 5 years","Covariate contrast",-0.0747864661106968,0.498212713996924,-0.150109509471809,0.894449471523845
+"Sensitivity","Typical_daily_work_schedule","(Intercept)","Intercept",-0.375824134016223,0.239815522834377,-1.56713848033839,0.25759902239059
+"Sensitivity","Typical_daily_work_schedule","productivity","Predictor",0.315732976716537,0.527080531776244,0.599022270188063,0.609972830764729
+"Sensitivity","Typical_daily_work_schedule","Work_effectively","Predictor",-0.470722201528073,0.335209889372429,-1.40426108074958,0.295394518045986
+"Sensitivity","Typical_daily_work_schedule","performance_decrease_under_thermal_and_Air","Predictor",2.42968519937187,1.86267282020986,1.3044079309098,0.322006197259367
+"Sensitivity","Typical_daily_work_schedule","performance_decrease_under_noise_and_light","Predictor",-1.28903715847657,0.432205004090924,-2.98246699199574,0.0964340658215141
+"Sensitivity","Typical_daily_work_schedule","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.25812216357513,1.00313655142571,-1.25418833735749,0.336490789752184
+"Sensitivity","Typical_daily_work_schedule","Typical_daily_work_scheduleMore than 8 hours","Covariate contrast",-1.07841013073383,0.994601425396123,-1.08426360871575,0.391556718896144
+"Sensitivity","Does_your_work_involve_high_cognitive_load","(Intercept)","Intercept",-0.993868129507168,0.0369542421323432,-26.8945612779138,0.0236600489331284
+"Sensitivity","Does_your_work_involve_high_cognitive_load","productivity","Predictor",0.762258780969572,0.0301702240417139,25.2652675006875,0.025184282975228
+"Sensitivity","Does_your_work_involve_high_cognitive_load","Work_effectively","Predictor",-0.879643051212506,0.0178485933463929,-49.2836065084241,0.0129157030245101
+"Sensitivity","Does_your_work_involve_high_cognitive_load","performance_decrease_under_thermal_and_Air","Predictor",0.140568282029165,0.0817390955738454,1.71971907741714,0.335306519268904
+"Sensitivity","Does_your_work_involve_high_cognitive_load","performance_decrease_under_noise_and_light","Predictor",-0.769791623075142,0.0314825160422237,-24.4514009630842,0.0260216251830783
+"Sensitivity","Does_your_work_involve_high_cognitive_load","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.127507448399322,0.0620439730594322,-2.05511417325229,0.288301512334835
+"Sensitivity","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load  Yes moderately","Covariate contrast",0.428643635469798,0.0414019131476233,10.3532325653991,0.0612997962079632
+"Sensitivity","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load No my work is mostly routine","Covariate contrast",0.989277236242544,0.0505036040902025,19.5882502657758,0.0324718937577534
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","(Intercept)","Intercept",-0.300844367375243,0.0518715364934793,-5.79979672306529,0.108697147449533
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","productivity","Predictor",0.853732700312455,0.0793740537944915,10.7558157798374,0.0590187609074115
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","Work_effectively","Predictor",-0.891712291984216,0.0390568840393283,-22.8311170723785,0.0278660538194612
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_thermal_and_Air","Predictor",0.917077174688812,0.211651454224479,4.33295947835139,0.144396665890585
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_noise_and_light","Predictor",-1.13859710726797,0.0792007089050764,-14.3760974239839,0.0442119961727297
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.905584405560864,0.183977655830766,-4.92225211519096,0.127598491642759
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsRarely","Covariate contrast",-0.523322659276591,0.0661020819872759,-7.91688617882454,0.0799892902101435
+"Sensitivity","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsSometimes","Covariate contrast",-0.351964809254305,0.0777823733646717,-4.52499446891607,0.138464118635522
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","(Intercept)","Intercept",-0.59226987226878,0.22528864228956,-2.62893799815947,0.119337617288866
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","productivity","Predictor",0.739241749894654,0.826932951458553,0.893956092317728,0.465678658223188
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","Work_effectively","Predictor",-0.789863699382917,0.228462846867143,-3.45729605585385,0.0744403954289905
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_thermal_and_Air","Predictor",0.68447056923346,1.66937888311332,0.410015111702475,0.721542469202933
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_noise_and_light","Predictor",-1.00679685567418,0.501230683708984,-2.008649686456,0.18233141941348
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.477317774337677,0.905448167670347,-0.527161897699546,0.650717588178924
+"Sensitivity","More_sensitive_to_IEQ_changes_due_to_health_conditions","More_sensitive_to_IEQ_changes_due_to_health_conditionsYes","Covariate contrast",0.00478186787773802,0.560934280310171,0.00852482732040172,0.993972146307377
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.900717904859865,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.626049219485513,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",-1.09498844926293,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",1.03807016095546,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",-0.517928002535906,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",-2.3811899823835,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeAfter an extended period","Covariate contrast",1.49365442434111,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeI don’t notice at all","Covariate contrast",-0.335443913330423,NA,NA,NA
+"Sensitivity","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeInstantly","Covariate contrast",0.921308161210856,NA,NA,NA
+"Sensitivity","Typical_response_to_IEQ_discomfort","(Intercept)","Intercept",-0.822336661912459,0.277551402003173,-2.96282654664111,0.20722597829695
+"Sensitivity","Typical_response_to_IEQ_discomfort","productivity","Predictor",0.857812939442711,0.441966356388661,1.94090099176771,0.302873766512799
+"Sensitivity","Typical_response_to_IEQ_discomfort","Work_effectively","Predictor",-1.05986731461699,0.371676359606342,-2.85158656778586,0.214720541134272
+"Sensitivity","Typical_response_to_IEQ_discomfort","performance_decrease_under_thermal_and_Air","Predictor",2.34400073090564,2.11543347845014,1.10804747810976,0.467398731595343
+"Sensitivity","Typical_response_to_IEQ_discomfort","performance_decrease_under_noise_and_light","Predictor",-1.67762181251713,0.822254015967574,-2.04027195968513,0.290121045509238
+"Sensitivity","Typical_response_to_IEQ_discomfort","Combined_Effect_of_Air_thermal_noise_light","Predictor",-2.20782490206205,2.02264009282508,-1.09155598660082,0.472150319870599
+"Sensitivity","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI continue working but feel less productive","Covariate contrast",-0.209914688463216,0.484486210463382,-0.433272782443994,0.739713645523226
+"Sensitivity","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI take a break","Covariate contrast",0.966696994348995,0.936575787667012,1.03216099228554,0.489925692613625
+"Sensitivity","Ever_requested_workplace_modifications","(Intercept)","Intercept",-1.37495027900243,0.233729760861649,-5.88264957758761,0.107195199457778
+"Sensitivity","Ever_requested_workplace_modifications","productivity","Predictor",0.154320524654825,0.216134130492912,0.714003495435375,0.605255897396743
+"Sensitivity","Ever_requested_workplace_modifications","Work_effectively","Predictor",-0.430464272010602,0.113874569732934,-3.78016156741714,0.164639353052741
+"Sensitivity","Ever_requested_workplace_modifications","performance_decrease_under_thermal_and_Air","Predictor",2.28907080590524,0.723360094857006,3.16449693891083,0.194853871233344
+"Sensitivity","Ever_requested_workplace_modifications","performance_decrease_under_noise_and_light","Predictor",-1.15268669998348,0.226211993376064,-5.09560383063865,0.123367291845108
+"Sensitivity","Ever_requested_workplace_modifications","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.59303282896965,0.668854835264337,-2.38173179736388,0.253063458671044
+"Sensitivity","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes frequently","Covariate contrast",1.33718957323652,0.43138077290473,3.09978946032404,0.198664817948298
+"Sensitivity","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes occasionally","Covariate contrast",1.03270848279809,0.254163856138909,4.06316027182749,0.153627666960946
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","(Intercept)","Intercept",0.182932809106998,0.470463684385075,0.388835132611994,0.734890168164948
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","productivity","Predictor",0.70460964531865,0.282126162011824,2.49749842515179,0.129823096662057
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Work_effectively","Predictor",-0.845784265050941,0.135108353158745,-6.26004421841475,0.0245809368664622
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_thermal_and_Air","Predictor",-0.0287879504906343,0.852797390776843,-0.0337570808752245,0.976136936463878
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_noise_and_light","Predictor",-0.334063212956195,0.484138676924281,-0.690015544881662,0.561496662280759
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.722107347829298,0.581688973077542,-1.24139769060576,0.340304098565356
+"Sensitivity","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Headache_sleepy_at_work_enough_sleep_due_to_light_air Yes I do experienced such case","Covariate contrast",-0.864267155189839,0.511120872828026,-1.69092518254607,0.23291983199855
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","(Intercept)","Intercept",-0.630413612037389,0.0848929740263012,-7.42598099864044,0.0176551363501806
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","productivity","Predictor",0.822877991053608,0.217680537325898,3.78020929735966,0.063397011307258
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","Work_effectively","Predictor",-0.761444470861815,0.100908149514737,-7.54591650450007,0.0171125803452871
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_thermal_and_Air","Predictor",0.226192885317022,0.598098587167537,0.378186623693966,0.741659477957562
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_noise_and_light","Predictor",-0.776705352382461,0.231499000535853,-3.35511319955859,0.0785154076896087
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.31577562625312,0.43628814736317,-0.723777687204199,0.544411173545896
+"Sensitivity","IEQ_training_receivedWilling_to_join_IEQ_programs","IEQ_training_receivedWilling_to_join_IEQ_programs Yes I have received training on this topic  and it has greatly benefited my work","Covariate contrast",0.580896032573093,0.231968062309695,2.50420694465064,0.129257326599867
+"Sensitivity","Country","(Intercept)","Intercept",-0.673987292293521,NA,NA,NA
+"Sensitivity","Country","productivity","Predictor",0.485246463398488,NA,NA,NA
+"Sensitivity","Country","Work_effectively","Predictor",-0.883819736946285,NA,NA,NA
+"Sensitivity","Country","performance_decrease_under_thermal_and_Air","Predictor",1.37730948337862,NA,NA,NA
+"Sensitivity","Country","performance_decrease_under_noise_and_light","Predictor",-1.13874845080026,NA,NA,NA
+"Sensitivity","Country","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.44123754791335,NA,NA,NA
+"Sensitivity","Country","CountryGCC","Covariate contrast",0.150110243817701,NA,NA,NA
+"Sensitivity","Country","CountryMediterranean","Covariate contrast",0.749287349937821,NA,NA,NA
+"Sensitivity","Country","CountryNorth America","Covariate contrast",-0.931143395289133,NA,NA,NA
+"Sensitivity","profession","(Intercept)","Intercept",-0.670761524743177,0.718545935011994,-0.933498461350256,0.521887533327066
+"Sensitivity","profession","productivity","Predictor",0.594819929125429,0.950359798306301,0.625889195003299,0.643977725560035
+"Sensitivity","profession","Work_effectively","Predictor",-0.813231139032406,0.308954246500658,-2.6322057335136,0.231136228515879
+"Sensitivity","profession","performance_decrease_under_thermal_and_Air","Predictor",0.853355740297177,2.73957221138548,0.311492333274037,0.807762099144029
+"Sensitivity","profession","performance_decrease_under_noise_and_light","Predictor",-0.990380477939909,0.913419421706172,-1.08425598843736,0.474278668976378
+"Sensitivity","profession","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.381688574930977,2.45381047980539,-0.155549329531451,0.901761485967946
+"Sensitivity","profession","professionMore-Movement","Covariate contrast",0.254527911727492,1.48076763786773,0.171889164254025,0.8916309643823
+"Sensitivity","profession","professionOffice-work","Covariate contrast",0.0502371141956108,1.0827770645686,0.0463965444406844,0.970484209246451
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.950944846731319,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.413305851772,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",-1.05427768592711,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",2.48626828282284,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",-1.49833269373322,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.9113565714405,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","Age30 - 45","Covariate contrast",0.0629347636709908,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","Age45 - 60","Covariate contrast",0.563272674158267,NA,NA,NA
+"Sensitivity","Age + How_quickly_notice_IEQ_parameter_change","AgeAbove 60","Covariate contrast",1.04440200217474,NA,NA,NA
+"performance_decrease_under_noise_and_light","Language","(Intercept)","Intercept",-0.234577492218367,0.724181272567589,-0.323920958887367,0.776734942585449
+"performance_decrease_under_noise_and_light","Language","productivity","Predictor",0.415492539726642,0.494193453026284,0.840748773951369,0.488985214879804
+"performance_decrease_under_noise_and_light","Language","Work_effectively","Predictor",-0.64356268965218,0.318403286279422,-2.02121874171678,0.180646297474871
+"performance_decrease_under_noise_and_light","Language","performance_decrease_under_thermal_and_Air","Predictor",1.44933703059157,1.23096051913408,1.17740334321292,0.36017100130588
+"performance_decrease_under_noise_and_light","Language","Sensitivity","Predictor",-0.6807310500833,0.338343768856905,-2.01195089947467,0.181886780583242
+"performance_decrease_under_noise_and_light","Language","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.13170507544171,1.82286248612005,-0.620839522486708,0.598028787721753
+"performance_decrease_under_noise_and_light","Language","LanguageEnglish","Covariate contrast",-0.270022493854501,0.870021365762056,-0.310363060587583,0.785641506901127
+"performance_decrease_under_noise_and_light","Gender","(Intercept)","Intercept",-0.405218360833728,0.290683890956378,-1.39401725874977,0.297996761178761
+"performance_decrease_under_noise_and_light","Gender","productivity","Predictor",0.500611156380154,0.507392462558598,0.986634988339701,0.427828403832
+"performance_decrease_under_noise_and_light","Gender","Work_effectively","Predictor",-0.612084078314702,0.289762227026595,-2.11236669663822,0.1690350459274
+"performance_decrease_under_noise_and_light","Gender","performance_decrease_under_thermal_and_Air","Predictor",1.05650930428902,0.77455506978668,1.3640209011607,0.305781369419523
+"performance_decrease_under_noise_and_light","Gender","Sensitivity","Predictor",-0.767495286116406,0.360775007897086,-2.12735158843192,0.167223957805236
+"performance_decrease_under_noise_and_light","Gender","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.509000792486347,0.791547425207569,-0.643045225436581,0.586079227380238
+"performance_decrease_under_noise_and_light","Gender","GenderMale","Covariate contrast",-0.0872094306475666,0.390475260175004,-0.223341756936101,0.844006843534389
+"performance_decrease_under_noise_and_light","height","(Intercept)","Intercept",-0.406469784742377,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","productivity","Predictor",0.568435494747706,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","Work_effectively","Predictor",-0.447986676037952,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","performance_decrease_under_thermal_and_Air","Predictor",0.543670855120055,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","Sensitivity","Predictor",-0.594746869997825,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","Combined_Effect_of_Air_thermal_noise_light","Predictor",0.131948192267731,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","height160 - 170","Covariate contrast",-0.756327261725051,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","height170 - 180","Covariate contrast",0.152084935192916,NA,NA,NA
+"performance_decrease_under_noise_and_light","height","height180 - 190","Covariate contrast",-0.0588802379431994,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","(Intercept)","Intercept",-0.634668689209445,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","productivity","Predictor",0.275843845295943,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","Work_effectively","Predictor",-0.703633906098847,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","performance_decrease_under_thermal_and_Air","Predictor",1.65935662568244,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","Sensitivity","Predictor",-0.667408516267784,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.27565565340378,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","Age30 - 45","Covariate contrast",0.0420031972433195,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","Age45 - 60","Covariate contrast",0.375932979714156,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age","AgeAbove 60","Covariate contrast",0.697042790658547,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","(Intercept)","Intercept",2.87977298840395,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","productivity","Predictor",-4.39634814361545,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","Work_effectively","Predictor",4.89408977425622,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","performance_decrease_under_thermal_and_Air","Predictor",14.6820238157345,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","Sensitivity","Predictor",1.69069060544043,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","Combined_Effect_of_Air_thermal_noise_light","Predictor",-7.13542946693621,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","Weight101-115 kg","Covariate contrast",-9.14733198581507,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","Weight56-70 kg","Covariate contrast",-1.59942456671135,NA,NA,NA
+"performance_decrease_under_noise_and_light","Weight","Weight71-85 kg","Covariate contrast",3.03660780074178,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","(Intercept)","Intercept",-0.391231394841688,0.295935881124268,-1.32201405708355,0.31710735183396
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","productivity","Predictor",0.48885072590622,0.483002029632242,1.01210905113262,0.418017097331992
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","Work_effectively","Predictor",-0.538507996672712,0.337847479436233,-1.59393818054029,0.251980379000007
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","performance_decrease_under_thermal_and_Air","Predictor",1.14048464643082,0.691472111928582,1.6493574024987,0.240852265234783
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","Sensitivity","Predictor",-0.715592443223162,0.308946144260645,-2.3162368474793,0.146510913012337
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.670562834679554,0.703004800903402,-0.953852425784065,0.440825899411505
+"performance_decrease_under_noise_and_light","How_long_in_this_role_environment","How_long_in_this_role_environmentMore than 5 years","Covariate contrast",-0.11565487818136,0.412026293990975,-0.280697809504102,0.805314510974186
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","(Intercept)","Intercept",-0.195773813925327,0.209270951135212,-0.935504009817571,0.448285930859298
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","productivity","Predictor",0.0639385916176448,0.398684926172408,0.160373737305521,0.887320847879298
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","Work_effectively","Predictor",-0.231344502912632,0.287900521087668,-0.803557082976539,0.505978206777404
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","performance_decrease_under_thermal_and_Air","Predictor",2.23162911009871,0.815459451143521,2.73665245643948,0.111610694919485
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","Sensitivity","Predictor",-0.633365292876995,0.212362884342661,-2.98246699199574,0.0964340658215142
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.09391566951157,0.533834205263485,-2.0491674357428,0.176973964814038
+"performance_decrease_under_noise_and_light","Typical_daily_work_schedule","Typical_daily_work_scheduleMore than 8 hours","Covariate contrast",-0.939390115442952,0.574926704001163,-1.63393021911373,0.243885242576349
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","(Intercept)","Intercept",-1.28895546805926,0.0708328134407021,-18.1971519335218,0.0349494299878024
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","productivity","Predictor",0.988066702933717,0.0643820101494854,15.346937764751,0.0414233177890107
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","Work_effectively","Predictor",-1.14092090795701,0.0492495141314254,-23.1661353026223,0.027463570935032
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","performance_decrease_under_thermal_and_Air","Predictor",0.186168813666999,0.0994303620826609,1.87235377371178,0.312290000898721
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","Sensitivity","Predictor",-1.29688367788043,0.0530392381131217,-24.4514009630841,0.0260216251830784
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.166914154058973,0.0775587294297016,-2.15210016056622,0.276916898513677
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load  Yes moderately","Covariate contrast",0.555854356058521,0.0587917616347198,9.45463004684416,0.0670847655576952
+"performance_decrease_under_noise_and_light","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load No my work is mostly routine","Covariate contrast",1.28227554803961,0.0940792856192938,13.6297330448334,0.046624620973332
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","(Intercept)","Intercept",-0.262985058722628,0.0488092592765686,-5.38801577037816,0.116825474856192
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","productivity","Predictor",0.744985977711312,0.0966522915592393,7.70789771968005,0.0821344081401001
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","Work_effectively","Predictor",-0.779965140112559,0.056774257693763,-13.7380068325974,0.0462584540493097
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_thermal_and_Air","Predictor",0.812389376317282,0.14152372573648,5.74030518267987,0.109801567918744
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","Sensitivity","Predictor",-0.874044657335026,0.060798465088087,-14.3760974239839,0.0442119961727296
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.795916492441711,0.148450087084307,-5.36150909759788,0.117390073575677
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsRarely","Covariate contrast",-0.458270001882133,0.0598053866339809,-7.66268772220843,0.0826135961708474
+"performance_decrease_under_noise_and_light","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsSometimes","Covariate contrast",-0.307715731059822,0.0710727933075229,-4.32958543965446,0.144505369767655
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","(Intercept)","Intercept",-0.46168637650577,0.206363551123877,-2.23724768250681,0.154718421085368
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","productivity","Predictor",0.184762188186285,0.783704226362953,0.235754997830926,0.835565223556994
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","Work_effectively","Predictor",-0.57772037624142,0.270738558787031,-2.13386810814734,0.166444612486956
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_thermal_and_Air","Predictor",1.44166767972791,0.976449761519944,1.47643815026777,0.27783923193058
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","Sensitivity","Predictor",-0.664068331074271,0.330604353537591,-2.008649686456,0.18233141941348
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.627719402791853,0.647204401748967,-0.969893593269052,0.434413279959115
+"performance_decrease_under_noise_and_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","More_sensitive_to_IEQ_changes_due_to_health_conditionsYes","Covariate contrast",0.190185971727351,0.435268741863394,0.436939190517475,0.704805575461274
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-1.7390793709738,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","productivity","Predictor",1.20875723347689,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",-2.11417116645863,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",2.00427502639904,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",-1.93077029066539,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",-4.5975308744161,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeAfter an extended period","Covariate contrast",2.88390358703873,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeI don’t notice at all","Covariate contrast",-0.647665142042917,NA,NA,NA
+"performance_decrease_under_noise_and_light","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeInstantly","Covariate contrast",1.77883442621348,NA,NA,NA
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","(Intercept)","Intercept",-0.438313768885536,0.153904026305582,-2.84796817475878,0.214973088321644
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","productivity","Predictor",0.417877190472183,0.303565715878454,1.37656253198072,0.39996027850211
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","Work_effectively","Predictor",-0.575634125774088,0.173327142769376,-3.3210847220854,0.186193183257879
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","performance_decrease_under_thermal_and_Air","Predictor",1.60869610022655,0.5179142494394,3.10610511675984,0.198286518322005
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","Sensitivity","Predictor",-0.480622784162496,0.235567999589951,-2.04027195968513,0.290121045509238
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.48005653698792,0.614802304166784,-2.40736986012729,0.25063959123355
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI continue working but feel less productive","Covariate contrast",-0.174093399279583,0.222626350240406,-0.781998173583609,0.577496193864554
+"performance_decrease_under_noise_and_light","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI take a break","Covariate contrast",0.647206274457555,0.316468714978083,2.04508769374685,0.289528339884063
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","(Intercept)","Intercept",-1.16943350737472,0.205123185962844,-5.70112784610586,0.110541083361506
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","productivity","Predictor",0.128013240124407,0.186348243754116,0.686957051730086,0.616806739326803
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","Work_effectively","Predictor",-0.355846943154224,0.130611479303614,-2.72446912822293,0.223948418650948
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","performance_decrease_under_thermal_and_Air","Predictor",2.01578149714793,0.336465463066663,5.99105025156339,0.105291126062697
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","Sensitivity","Predictor",-0.835365876119537,0.163938544652291,-5.09560383063865,0.123367291845108
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.41802018092532,0.390603777684807,-3.63032889576808,0.171117765070217
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes frequently","Covariate contrast",1.15987704196495,0.292209747009841,3.96933043416203,0.157115128582182
+"performance_decrease_under_noise_and_light","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes occasionally","Covariate contrast",0.870799121579846,0.247831666382586,3.51367173650668,0.176516546676616
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","(Intercept)","Intercept",-0.54058495835264,0.513885832539077,-1.05195536464129,0.403165473916141
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","productivity","Predictor",0.360617770139758,0.706991571071933,0.510073648534441,0.660717201274427
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Work_effectively","Predictor",-0.461239289127202,0.735772364803934,-0.626877701842079,0.594758716515097
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_thermal_and_Air","Predictor",1.18285553138373,0.744462546061434,1.58887178091309,0.253030436877048
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Sensitivity","Predictor",-0.575595185980951,0.834177128690146,-0.690015544881662,0.561496662280759
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.470648410290373,0.959932416152251,-0.490293277288102,0.672437355843626
+"performance_decrease_under_noise_and_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Headache_sleepy_at_work_enough_sleep_due_to_light_air Yes I do experienced such case","Covariate contrast",0.201034198705072,1.03606426655203,0.19403641761925,0.864069022656446
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","(Intercept)","Intercept",-0.694949763921979,0.219912205932295,-3.16012365469125,0.0872327937642829
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","productivity","Predictor",0.854339782698328,0.422248525964681,2.023310278577,0.180367930693287
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","Work_effectively","Predictor",-0.84501739286613,0.255640308060899,-3.30549356349871,0.0806107806140779
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_thermal_and_Air","Predictor",0.596082512096599,0.60154913952718,0.990912417504448,0.426163468245049
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","Sensitivity","Predictor",-1.09325093648553,0.325846214854796,-3.35511319955859,0.0785154076896087
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","Combined_Effect_of_Air_thermal_noise_light","Predictor",-0.483642336667742,0.47026017977737,-1.02845692122328,0.411851505288169
+"performance_decrease_under_noise_and_light","IEQ_training_receivedWilling_to_join_IEQ_programs","IEQ_training_receivedWilling_to_join_IEQ_programs Yes I have received training on this topic  and it has greatly benefited my work","Covariate contrast",0.575626822892809,0.384119481619502,1.49856190700322,0.272721646746689
+"performance_decrease_under_noise_and_light","Country","(Intercept)","Intercept",-0.591866704029213,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","productivity","Predictor",0.426122611238224,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","Work_effectively","Predictor",-0.776132548259608,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","performance_decrease_under_thermal_and_Air","Predictor",1.20949405675214,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","Sensitivity","Predictor",-0.878157067346391,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.26563293842509,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","CountryGCC","Covariate contrast",0.131820371489604,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","CountryMediterranean","Covariate contrast",0.657991981821146,NA,NA,NA
+"performance_decrease_under_noise_and_light","Country","CountryNorth America","Covariate contrast",-0.817690153286066,NA,NA,NA
+"performance_decrease_under_noise_and_light","profession","(Intercept)","Intercept",-0.154655823488686,0.713010530131453,-0.21690538491791,0.864020152397075
+"performance_decrease_under_noise_and_light","profession","productivity","Predictor",0.340698159892388,0.759217875575842,0.448748864920995,0.731465507668539
+"performance_decrease_under_noise_and_light","profession","Work_effectively","Predictor",-0.436740830908059,0.475586501312399,-0.918320494174784,0.527090050441383
+"performance_decrease_under_noise_and_light","profession","performance_decrease_under_thermal_and_Air","Predictor",1.67638923077611,1.31361948589376,1.2761604473578,0.423136312532895
+"performance_decrease_under_noise_and_light","profession","Sensitivity","Predictor",-0.545607500822775,0.503209119102131,-1.08425598843736,0.474278668976378
+"performance_decrease_under_noise_and_light","profession","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.20207324013637,1.39728045449341,-0.860294893749289,0.547719530029134
+"performance_decrease_under_noise_and_light","profession","professionMore-Movement","Covariate contrast",-0.224141162726127,1.09243290806066,-0.20517613582699,0.871168769738627
+"performance_decrease_under_noise_and_light","profession","professionOffice-work","Covariate contrast",-0.380598026980013,0.708817484134651,-0.536947853994685,0.686294673287153
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.634668689209445,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.275843845295943,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",-0.703633906098847,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",1.65935662568244,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",-0.667408516267784,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","Combined_Effect_of_Air_thermal_noise_light","Predictor",-1.27565565340378,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","Age30 - 45","Covariate contrast",0.0420031972433195,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","Age45 - 60","Covariate contrast",0.375932979714156,NA,NA,NA
+"performance_decrease_under_noise_and_light","Age + How_quickly_notice_IEQ_parameter_change","AgeAbove 60","Covariate contrast",0.697042790658547,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Language","(Intercept)","Intercept",0.261887454846177,0.187994663271711,1.39305792137125,0.298241913046663
+"Combined_Effect_of_Air_thermal_noise_light","Language","productivity","Predictor",0.00962891677310373,0.204096203674215,0.0471783237500767,0.966658435058051
+"Combined_Effect_of_Air_thermal_noise_light","Language","Work_effectively","Predictor",-0.156979299769901,0.163080083352306,-0.962590259601323,0.437320280863545
+"Combined_Effect_of_Air_thermal_noise_light","Language","performance_decrease_under_thermal_and_Air","Predictor",0.695163962919449,0.286434855508171,2.42695310836435,0.135987365383692
+"Combined_Effect_of_Air_thermal_noise_light","Language","Sensitivity","Predictor",-0.0233708571984691,0.208327553735477,-0.112183226747548,0.920922887340847
+"Combined_Effect_of_Air_thermal_noise_light","Language","performance_decrease_under_noise_and_light","Predictor",-0.142776469777144,0.229973229161165,-0.620839522486708,0.598028787721753
+"Combined_Effect_of_Air_thermal_noise_light","Language","LanguageEnglish","Covariate contrast",-0.411619817365621,0.124013895465649,-3.31914271235546,0.0800264545993839
+"Combined_Effect_of_Air_thermal_noise_light","Gender","(Intercept)","Intercept",-0.259216299929258,0.276721006761577,-0.936742399728976,0.447778204036537
+"Combined_Effect_of_Air_thermal_noise_light","Gender","productivity","Predictor",0.146052730283207,0.492390288890138,0.296619843198805,0.794724703864734
+"Combined_Effect_of_Air_thermal_noise_light","Gender","Work_effectively","Predictor",-0.13628326981396,0.412449022593612,-0.330424518785296,0.772482185879794
+"Combined_Effect_of_Air_thermal_noise_light","Gender","performance_decrease_under_thermal_and_Air","Predictor",0.818543142213034,0.656357111462682,1.24710028720329,0.338597626204685
+"Combined_Effect_of_Air_thermal_noise_light","Gender","Sensitivity","Predictor",-0.0918424393649342,0.525951311630706,-0.174621561604586,0.877454560824487
+"Combined_Effect_of_Air_thermal_noise_light","Gender","performance_decrease_under_noise_and_light","Predictor",-0.33660145236559,0.523449112209895,-0.643045225436581,0.586079227380238
+"Combined_Effect_of_Air_thermal_noise_light","Gender","GenderMale","Covariate contrast",0.190927006452157,0.291748146425101,0.654424059901175,0.580037323823659
+"Combined_Effect_of_Air_thermal_noise_light","height","(Intercept)","Intercept",3.08052560445561,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","productivity","Predictor",-4.30802032963298,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","Work_effectively","Predictor",3.39517100112262,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","performance_decrease_under_thermal_and_Air","Predictor",-4.12033576039385,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","Sensitivity","Predictor",4.50742719378108,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","performance_decrease_under_noise_and_light","Predictor",7.57873209790506,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","height160 - 170","Covariate contrast",5.73200169495628,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","height170 - 180","Covariate contrast",-1.15261097995437,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","height","height180 - 190","Covariate contrast",0.446237549232413,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","(Intercept)","Intercept",-0.497523518604713,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","productivity","Predictor",0.216236916725857,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","Work_effectively","Predictor",-0.551586083769053,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","performance_decrease_under_thermal_and_Air","Predictor",1.30078726281253,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","Sensitivity","Predictor",-0.523188616369129,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","performance_decrease_under_noise_and_light","Predictor",-0.783910608894914,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","Age30 - 45","Covariate contrast",0.0329267519265439,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","Age45 - 60","Covariate contrast",0.294697851031403,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age","AgeAbove 60","Covariate contrast",0.546419238450951,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","(Intercept)","Intercept",0.403587899193468,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","productivity","Predictor",-0.616129437476332,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","Work_effectively","Predictor",0.685885803641421,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","performance_decrease_under_thermal_and_Air","Predictor",2.05762300416077,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","Sensitivity","Predictor",0.236943075854742,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","performance_decrease_under_noise_and_light","Predictor",-0.140145733993132,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","Weight101-115 kg","Covariate contrast",-1.28195955523091,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","Weight56-70 kg","Covariate contrast",-0.22415252986841,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Weight","Weight71-85 kg","Covariate contrast",0.425567629084228,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","(Intercept)","Intercept",-0.124618982681759,0.326115546272966,-0.382131376765002,0.739147278351188
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","productivity","Predictor",0.338349267863738,0.433671530629692,0.780197093806122,0.516950502758435
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","Work_effectively","Predictor",-0.163470844141593,0.408453116342372,-0.400219358357321,0.72769628287433
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","performance_decrease_under_thermal_and_Air","Predictor",0.821980846845241,0.668496664091318,1.22959603390475,0.343868350649436
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","Sensitivity","Predictor",-0.258002908016004,0.459486905021293,-0.561502199946368,0.630980548240693
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","performance_decrease_under_noise_and_light","Predictor",-0.46628840519975,0.488847533009587,-0.953852425784065,0.440825899411505
+"Combined_Effect_of_Air_thermal_noise_light","How_long_in_this_role_environment","How_long_in_this_role_environmentMore than 5 years","Covariate contrast",-0.189270829375899,0.323710751858991,-0.584691204382193,0.617927532114063
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","(Intercept)","Intercept",-0.0723612489039328,0.181713228066811,-0.398216737844355,0.728958506991001
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","productivity","Predictor",-0.0145046345067527,0.301705642317594,-0.0480754499496041,0.966025148748068
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","Work_effectively","Predictor",-0.0595990668311987,0.245540712785556,-0.242725803615507,0.830840398735963
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","performance_decrease_under_thermal_and_Air","Predictor",1.71186529698903,0.566302546664709,3.02288115614387,0.0942232653737234
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","Sensitivity","Predictor",-0.349921879472072,0.279002657774142,-1.25418833735749,0.336490789752184
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","performance_decrease_under_noise_and_light","Predictor",-0.619217617475367,0.302180098451012,-2.0491674357428,0.176973964814037
+"Combined_Effect_of_Air_thermal_noise_light","Typical_daily_work_schedule","Typical_daily_work_scheduleMore than 8 hours","Covariate contrast",-0.776741067870729,0.367696077837656,-2.11245404748014,0.169024411388162
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","(Intercept)","Intercept",-6.28273730392175,3.11761467701159,-2.01523855730116,0.293238762715523
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","productivity","Predictor",4.85877535696492,2.30955068557717,2.10377515735304,0.282482466091764
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","Work_effectively","Predictor",-5.57645173797604,2.72040177433896,-2.04986329246572,0.288942794474393
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","performance_decrease_under_thermal_and_Air","Predictor",1.04358624691426,0.475277891177116,2.19573909556286,0.272064726426727
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","Sensitivity","Predictor",-6.34125520180316,3.08559752267581,-2.05511417325228,0.288301512334836
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","performance_decrease_under_noise_and_light","Predictor",-4.9272545437834,2.28950986300147,-2.15210016056622,0.276916898513677
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load  Yes moderately","Covariate contrast",2.68069651095446,1.4271368738139,1.87837379871668,0.311441543644169
+"Combined_Effect_of_Air_thermal_noise_light","Does_your_work_involve_high_cognitive_load","Does_your_work_involve_high_cognitive_load No my work is mostly routine","Covariate contrast",6.22399151979853,3.17181136439827,1.96228300007346,0.300042978345992
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","(Intercept)","Intercept",-0.316848011315959,0.0935270276440947,-3.38776949612559,0.182727981598851
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","productivity","Predictor",0.910695662472999,0.177611630431534,5.12745511237259,0.12261981561529
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","Work_effectively","Predictor",-0.947135565957055,0.189435710085196,-4.99977309204846,0.125671472546931
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_thermal_and_Air","Predictor",1.00048680960846,0.190730436949651,5.24555401649171,0.119924707910656
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","Sensitivity","Predictor",-1.0604891010709,0.215447944610159,-4.92225211519096,0.127598491642759
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","performance_decrease_under_noise_and_light","Predictor",-1.21417484733097,0.226461398316933,-5.36150909759787,0.117390073575677
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsRarely","Covariate contrast",-0.559133016631197,0.114891346000462,-4.86662430283435,0.129017608406988
+"Combined_Effect_of_Air_thermal_noise_light","Actively_adjust_environment_during_IEQ_fluctuations","Actively_adjust_environment_during_IEQ_fluctuationsSometimes","Covariate contrast",-0.382201853056588,0.07794948517041,-4.90319919651853,0.128081068421327
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","(Intercept)","Intercept",-0.249493699969748,0.299953525128935,-0.831774521944701,0.493032314618973
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","productivity","Predictor",0.12601589801094,0.71030915326467,0.177409931199331,0.87552782941585
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","Work_effectively","Predictor",-0.26537031816212,0.399719202978807,-0.663891842534744,0.575052311004116
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_thermal_and_Air","Predictor",1.10748894059689,1.00221807003877,1.10503788916323,0.384292453880888
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","Sensitivity","Predictor",-0.255591159111624,0.484843764746627,-0.527161897699546,0.650717588178924
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","performance_decrease_under_noise_and_light","Predictor",-0.509604030819928,0.525422617858825,-0.969893593269053,0.434413279959115
+"Combined_Effect_of_Air_thermal_noise_light","More_sensitive_to_IEQ_changes_due_to_health_conditions","More_sensitive_to_IEQ_changes_due_to_health_conditionsYes","Covariate contrast",0.13485689863362,0.399247161574997,0.337777977184912,0.767689313793589
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.378263772115434,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.262914435268561,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",-0.45984925913676,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",0.435945963419677,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",-0.41995809128973,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",-0.217508055370482,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeAfter an extended period","Covariate contrast",0.627272261092754,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeI don’t notice at all","Covariate contrast",-0.140872385577002,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","How_quickly_notice_IEQ_parameter_change","How_quickly_notice_IEQ_parameter_changeInstantly","Covariate contrast",0.386910816871762,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","(Intercept)","Intercept",-0.247893857408851,0.15022330222302,-1.65016913981048,0.34684221780312
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","productivity","Predictor",0.242322211552603,0.21246526883915,1.14052622754101,0.458265598664388
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","Work_effectively","Predictor",-0.328132375599958,0.181741436201731,-1.80549016480609,0.322006524475313
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","performance_decrease_under_thermal_and_Air","Predictor",1.00620586975317,0.315460490440826,3.18964149312992,0.193410924176298
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","Sensitivity","Predictor",-0.246256115653592,0.225600994063944,-1.09155598660081,0.472150319870599
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","performance_decrease_under_noise_and_light","Predictor",-0.576222765002835,0.239357804775527,-2.40736986012729,0.25063959123355
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI continue working but feel less productive","Covariate contrast",-0.12705858259417,0.122277887351376,-1.03909697285704,0.48779515791773
+"Combined_Effect_of_Air_thermal_noise_light","Typical_response_to_IEQ_discomfort","Typical_response_to_IEQ_discomfortI take a break","Covariate contrast",0.42169901745448,0.155693891187592,2.70851357261272,0.225160650751371
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","(Intercept)","Intercept",-0.775008830101617,0.225756088741973,-3.43294763131466,0.180450777231352
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","productivity","Predictor",0.0835871548535452,0.128996003476312,0.647982515744332,0.633971867353867
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","Work_effectively","Predictor",-0.219192466748637,0.135547254786452,-1.61709263012345,0.352582091102481
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","performance_decrease_under_thermal_and_Air","Predictor",1.36340399237574,0.267837223293378,5.09042012760982,0.123489793670527
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","Sensitivity","Predictor",-0.533657817307611,0.224062935171067,-2.38173179736387,0.253063458671044
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","performance_decrease_under_noise_and_light","Predictor",-0.655473461516966,0.180554842367329,-3.63032889576808,0.171117765070217
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes frequently","Covariate contrast",0.793727978361332,0.177006053635888,4.48418549567845,0.139684346510553
+"Combined_Effect_of_Air_thermal_noise_light","Ever_requested_workplace_modifications","Ever_requested_workplace_modifications Yes occasionally","Covariate contrast",0.576545534894159,0.215646176580634,2.67357179262845,0.227859764969967
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","(Intercept)","Intercept",0.18142164581964,0.42689281378667,0.424981728341535,0.712206280884313
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","productivity","Predictor",0.485621333924193,0.394586583505203,1.23070918836192,0.343530272465701
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Work_effectively","Predictor",-0.542919960160795,0.407889743514407,-1.33104587402213,0.314629472951741
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_thermal_and_Air","Predictor",0.296269407908768,0.750626404436084,0.394696224590372,0.731180828478299
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Sensitivity","Predictor",-0.602678651142249,0.485483947411052,-1.24139769060576,0.340304098565356
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","performance_decrease_under_noise_and_light","Predictor",-0.227977580505406,0.464982064951798,-0.490293277288102,0.672437355843626
+"Combined_Effect_of_Air_thermal_noise_light","Headache_sleepy_at_work_enough_sleep_due_to_light_air","Headache_sleepy_at_work_enough_sleep_due_to_light_air Yes I do experienced such case","Covariate contrast",-0.645343354137113,0.567021197669934,-1.13812915070729,0.373037499032937
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","(Intercept)","Intercept",-0.469229073959584,0.564394904867908,-0.831384319582763,0.493209049562212
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","productivity","Predictor",0.630555278101622,0.777544729232135,0.810956919127118,0.502550728982231
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","Work_effectively","Predictor",-0.540058122435009,0.691957955299158,-0.780478233249768,0.516817071089332
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_thermal_and_Air","Predictor",0.804045998709027,0.688929811244389,1.16709421712599,0.363497625328844
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","Sensitivity","Predictor",-0.657305889161473,0.908159923664554,-0.723777687204199,0.544411173545896
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","performance_decrease_under_noise_and_light","Predictor",-0.715236499383295,0.695446240502292,-1.02845692122328,0.411851505288169
+"Combined_Effect_of_Air_thermal_noise_light","IEQ_training_receivedWilling_to_join_IEQ_programs","IEQ_training_receivedWilling_to_join_IEQ_programs Yes I have received training on this topic  and it has greatly benefited my work","Covariate contrast",0.320261322415891,0.641813352120697,0.498994483922272,0.667262727702542
+"Combined_Effect_of_Air_thermal_noise_light","Country","(Intercept)","Intercept",-0.467644832921076,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","productivity","Predictor",0.33668735879178,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","Work_effectively","Predictor",-0.613236685531745,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","performance_decrease_under_thermal_and_Air","Predictor",0.955643630970282,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","Sensitivity","Predictor",-0.693848145607791,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","performance_decrease_under_noise_and_light","Predictor",-0.790118500901503,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","CountryGCC","Covariate contrast",0.104153714309645,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","CountryMediterranean","Covariate contrast",0.519891638281733,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Country","CountryNorth America","Covariate contrast",-0.646072118116307,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","profession","(Intercept)","Intercept",0.157768211663714,0.363028653360598,0.434588868408143,0.73900856334087
+"Combined_Effect_of_Air_thermal_noise_light","profession","productivity","Predictor",0.161514001424409,0.421596233481046,0.383101148914012,0.767090069841208
+"Combined_Effect_of_Air_thermal_noise_light","profession","Work_effectively","Predictor",-0.0373406745042586,0.348318136306393,-0.107202785649417,0.932012241936903
+"Combined_Effect_of_Air_thermal_noise_light","profession","performance_decrease_under_thermal_and_Air","Predictor",0.869338758655273,0.761159160348599,1.14212480640334,0.457823630258461
+"Combined_Effect_of_Air_thermal_noise_light","profession","Sensitivity","Predictor",-0.0618933833092261,0.397901961362755,-0.155549329531452,0.901761485967946
+"Combined_Effect_of_Air_thermal_noise_light","profession","performance_decrease_under_noise_and_light","Predictor",-0.353824361061377,0.411282646953023,-0.860294893749288,0.547719530029134
+"Combined_Effect_of_Air_thermal_noise_light","profession","professionMore-Movement","Covariate contrast",-0.356663614591116,0.488725919435832,-0.729782482179042,0.59865207715928
+"Combined_Effect_of_Air_thermal_noise_light","profession","professionOffice-work","Covariate contrast",-0.371169115059021,0.22968744470325,-1.61597476753055,0.352779051462056
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","(Intercept)","Intercept",-0.497523518604713,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","productivity","Predictor",0.216236916725857,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","Work_effectively","Predictor",-0.551586083769053,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_thermal_and_Air","Predictor",1.30078726281253,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","Sensitivity","Predictor",-0.523188616369129,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","performance_decrease_under_noise_and_light","Predictor",-0.783910608894914,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","Age30 - 45","Covariate contrast",0.0329267519265439,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","Age45 - 60","Covariate contrast",0.294697851031403,NA,NA,NA
+"Combined_Effect_of_Air_thermal_noise_light","Age + How_quickly_notice_IEQ_parameter_change","AgeAbove 60","Covariate contrast",0.546419238450951,NA,NA,NA

@@ -1,0 +1,18 @@
+
+T01 Descriptive statistics - SUMMARY
+====================================
+ Dataset    What_It_Tests                                                                    N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                  Significant_Means                              
+ Continuous Univariate description and Shapiro-Wilk normality test of every numeric variable     6          1             0                   16.7               0                    |Skewness|         0.7418            1.266          Moderate skew           productivity (skew = -1.27)                       Shapiro-Wilk p < .05 (departure from normality)
+ Ranked     Univariate description and Shapiro-Wilk normality test of every numeric variable    22         22                22                100                 100                |Skewness|         0.5824            1.462          Moderate skew           IEQ_improvement_boosts_performance (skew = -1.46) Shapiro-Wilk p < .05 (departure from normality)
+
+Headline metrics
+================
+ Metric                                      Value                                                                            
+ Continuous dataset N                        9                                                                                
+ Ranked dataset N                            219                                                                              
+ Numeric variables (continuous / ranked)     6 / 22                                                                           
+ Categorical variables (continuous / ranked) 17 / 17                                                                          
+ Free-text columns dropped from ranked data  Time stamp; Top_IEQ_improvement_for_productivity_environment_Past_impact_Response
+ Figure pages                                264                                                                              
+
+Figure pages written: 264 

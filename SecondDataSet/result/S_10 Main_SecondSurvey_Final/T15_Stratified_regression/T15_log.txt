@@ -1,0 +1,15 @@
+
+*** ERROR in T15: 'by' must specify uniquely valid columns
+Call stack (innermost last):
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   merge(het, skipped, by = c("Outcome", "Stratifier"), all.x = TRUE)
+   merge.default(het, skipped, by = c("Outcome", "Stratifier"), all.x = TRUE)
+   merge(as.data.frame(x), as.data.frame(y), ...)
+   merge.data.frame(as.data.frame(x), as.data.frame(y), ...)
+   fix.by(by.x, x)
+   stop(ngettext(sum(bad), "'by' must specify a uniquely valid column", "'by' must specify uniquely valid columns
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))

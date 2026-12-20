@@ -1,0 +1,291 @@
+WARNING while reading SCFA data: EOF within quoted string 
+Data provided as data.frame                                                                               
+thematicAnalysisClass initialized with 9 rows and 23 columns
+Numeric columns: 6 | Categorical columns: 17 
+  -> Continuous (interval-scale): 6 [productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light] 
+  -> Ordinal (Likert-type):       0  
+Data source: Direct data.frame 
+Data provided as data.frame
+thematicAnalysisClass initialized with 219 rows and 41 columns
+Numeric columns: 22 | Categorical columns: 19 
+  -> Continuous (interval-scale): 0  
+  -> Ordinal (Likert-type):       22 [Do_cultur_personal_preferences_affect_your_comfort, Sensitive_to_air_quality_changes, Sensitive_to_thermal_condition_changes, Sensitive_to_noise_sound_changes, Sensitive_to_light_level_changes, Work_effectively_if_only_air_quality_is_not_optimal, Work_effectively_if_only_thermal_comfort_is_not_optimal, Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences, Work_Effective_even_if_noise_sound_isnt_ideal, How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor, When_thermal_lighting_discomfort_combined_how_does_this_impact_work, Performance_decrease_if_lighting_not_in_comfort_range, Performance_decrease_if_thermal_conditions_not_in_comfort_range, Performance_decrease_if_air_quality_is_poor, Performance_decrease_if_excessive_noise_or_complete_silence, Do_air_quality_changes_directly_impact_productivity, Do_thermal_changes_directly_impact_productivity, Do_noise_changes_directly_impact_productivity, Do_lighting_changes_directly_impact_productivity, IEQ_improvement_boosts_performance, Informed_about_IEQ_parameters, If_yes_how_much_does_it_affect_work] 
+Data source: Direct data.frame 
+
+Auto-detected CONTINUOUS variables:
+[1] "productivity"                               "Work_effectively"                          
+[3] "performance_decrease_under_thermal_and_Air" "Sensitivity"                               
+[5] "performance_decrease_under_noise_and_light" "Combined_Effect_of_Air_thermal_noise_light"
+
+Auto-detected ORDINAL variables:
+ [1] "Do_cultur_personal_preferences_affect_your_comfort"                              
+ [2] "Sensitive_to_air_quality_changes"                                                
+ [3] "Sensitive_to_thermal_condition_changes"                                          
+ [4] "Sensitive_to_noise_sound_changes"                                                
+ [5] "Sensitive_to_light_level_changes"                                                
+ [6] "Work_effectively_if_only_air_quality_is_not_optimal"                             
+ [7] "Work_effectively_if_only_thermal_comfort_is_not_optimal"                         
+ [8] "Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences"
+ [9] "Work_Effective_even_if_noise_sound_isnt_ideal"                                   
+[10] "How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor"         
+[11] "When_thermal_lighting_discomfort_combined_how_does_this_impact_work"             
+[12] "Performance_decrease_if_lighting_not_in_comfort_range"                           
+[13] "Performance_decrease_if_thermal_conditions_not_in_comfort_range"                 
+[14] "Performance_decrease_if_air_quality_is_poor"                                     
+[15] "Performance_decrease_if_excessive_noise_or_complete_silence"                     
+[16] "Do_air_quality_changes_directly_impact_productivity"                             
+[17] "Do_thermal_changes_directly_impact_productivity"                                 
+[18] "Do_noise_changes_directly_impact_productivity"                                   
+[19] "Do_lighting_changes_directly_impact_productivity"                                
+[20] "IEQ_improvement_boosts_performance"                                              
+[21] "Informed_about_IEQ_parameters"                                                   
+[22] "If_yes_how_much_does_it_affect_work"                                             
+
+=== Running thematic analysis on CONTINUOUS data ===
+
+
+##############################################################################
+# THEMATIC ANALYSIS PIPELINE  |  variable type: CONTINUOUS
+##############################################################################
+
+======================================================================
+FACTORABILITY DIAGNOSTICS (PEARSON correlations)
+======================================================================
+
+Sample size (complete cases): 9
+Overall KMO (Measure of Sampling Adequacy): 0.5795  (Miserable)
+Bartlett's test of sphericity: chi-sq = 59.0085, df = 15, p = 0.000000
+Interpretation: Data are suitable for factor analysis (correlations are significantly different from an identity matrix and sampling adequacy is acceptable).
+======================================================================
+
+
+Running parallel analysis (pearson correlations) to suggest the number of themes...
+Parallel analysis suggests that the number of factors =  1  and the number of components =  NA 
+Parallel analysis suggests 1 theme(s)/factor(s).
+
+
+======================================================================
+EXPLORATORY FACTOR ANALYSIS  (PEARSON correlations, 1 theme(s))
+======================================================================
+
+Loadings (variables assigned to their dominant theme):
+                                   Variable Dominant_Theme Loading Loading_Strength
+                               productivity        Theme_1  0.9570      Very strong
+                           Work_effectively        Theme_1 -0.7494      Very strong
+ performance_decrease_under_thermal_and_Air        Theme_1  0.9846      Very strong
+                                Sensitivity        Theme_1  0.4532         Moderate
+ performance_decrease_under_noise_and_light        Theme_1  0.8979      Very strong
+ Combined_Effect_of_Air_thermal_noise_light        Theme_1  0.9606      Very strong
+
+Variance explained per theme:
+   Theme SS_Loadings Proportion_Variance Cumulative_Variance
+ Theme_1      4.3813              0.7302                  NA
+
+Model fit: chi-sq = 17.6050, df = 9, p = 0.04 | TLI = 0.6059 | RMSEA = 0.3039
+======================================================================
+
+
+Hierarchical clustering (pearson distance, ward.D2 linkage, k = 1):
+                                   Variable   Cluster
+                               productivity Cluster_1
+                           Work_effectively Cluster_1
+ performance_decrease_under_thermal_and_Air Cluster_1
+                                Sensitivity Cluster_1
+ performance_decrease_under_noise_and_light Cluster_1
+ Combined_Effect_of_Air_thermal_noise_light Cluster_1
+
+======================================================================
+CROSS-VALIDATION: EFA THEMES  vs.  HIERARCHICAL CLUSTERS
+======================================================================
+
+                                   Variable Dominant_Theme   Cluster Cluster_Aligned Agrees
+ Combined_Effect_of_Air_thermal_noise_light        Theme_1 Cluster_1         Theme_1   TRUE
+ performance_decrease_under_noise_and_light        Theme_1 Cluster_1         Theme_1   TRUE
+ performance_decrease_under_thermal_and_Air        Theme_1 Cluster_1         Theme_1   TRUE
+                               productivity        Theme_1 Cluster_1         Theme_1   TRUE
+                                Sensitivity        Theme_1 Cluster_1         Theme_1   TRUE
+                           Work_effectively        Theme_1 Cluster_1         Theme_1   TRUE
+
+Simple percentage agreement (after optimal label alignment): 100.00%
+Adjusted Rand Index (chance-corrected agreement):            0.0000  (Slight agreement)
+Note: ARI = 1 indicates perfect agreement between the two methods; ARI = 0 indicates
+      agreement no better than chance; negative values indicate systematic disagreement.
+======================================================================
+
+
+=== Running thematic analysis on ORDINAL data ===
+
+
+##############################################################################
+# THEMATIC ANALYSIS PIPELINE  |  variable type: ORDINAL (Likert)
+##############################################################################
+
+======================================================================
+FACTORABILITY DIAGNOSTICS (POLYCHORIC correlations)
+======================================================================
+
+Sample size (complete cases): 211
+Overall KMO (Measure of Sampling Adequacy): 0.8020  (Meritorious)
+Bartlett's test of sphericity: chi-sq = 3761.7619, df = 231, p = 0.000000
+Interpretation: Data are suitable for factor analysis (correlations are significantly different from an identity matrix and sampling adequacy is acceptable).
+======================================================================
+
+
+Running parallel analysis (polychoric correlations) to suggest the number of themes...
+Parallel analysis suggests that the number of factors =  6  and the number of components =  NA 
+Parallel analysis suggests 6 theme(s)/factor(s).
+
+
+======================================================================
+EXPLORATORY FACTOR ANALYSIS  (POLYCHORIC correlations, 6 theme(s))
+======================================================================
+
+Loadings (variables assigned to their dominant theme):
+                                                                         Variable Dominant_Theme Loading
+                               Do_cultur_personal_preferences_affect_your_comfort        Theme_4  0.3223
+                                                 Sensitive_to_air_quality_changes        Theme_3  0.5921
+                                           Sensitive_to_thermal_condition_changes        Theme_3  0.6703
+                                                 Sensitive_to_noise_sound_changes        Theme_3  0.7922
+                                                 Sensitive_to_light_level_changes        Theme_3  0.8396
+                              Work_effectively_if_only_air_quality_is_not_optimal        Theme_2  0.8527
+                          Work_effectively_if_only_thermal_comfort_is_not_optimal        Theme_2  0.9590
+ Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences        Theme_2  0.8445
+                                    Work_Effective_even_if_noise_sound_isnt_ideal        Theme_2  0.8161
+          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor        Theme_4  0.7039
+              When_thermal_lighting_discomfort_combined_how_does_this_impact_work        Theme_4  0.8872
+                            Performance_decrease_if_lighting_not_in_comfort_range        Theme_6  0.5259
+                  Performance_decrease_if_thermal_conditions_not_in_comfort_range        Theme_5  0.4977
+                                      Performance_decrease_if_air_quality_is_poor        Theme_5  0.5452
+                      Performance_decrease_if_excessive_noise_or_complete_silence        Theme_6  0.6331
+                              Do_air_quality_changes_directly_impact_productivity        Theme_1  0.7795
+                                  Do_thermal_changes_directly_impact_productivity        Theme_1  0.7938
+                                    Do_noise_changes_directly_impact_productivity        Theme_1  0.7922
+                                 Do_lighting_changes_directly_impact_productivity        Theme_1  0.8456
+                                               IEQ_improvement_boosts_performance        Theme_5  0.3376
+                                                    Informed_about_IEQ_parameters        Theme_5  0.6359
+                                              If_yes_how_much_does_it_affect_work        Theme_4  0.3396
+ Loading_Strength
+             Weak
+           Strong
+           Strong
+      Very strong
+      Very strong
+      Very strong
+      Very strong
+      Very strong
+      Very strong
+      Very strong
+      Very strong
+         Moderate
+         Moderate
+         Moderate
+           Strong
+      Very strong
+      Very strong
+      Very strong
+      Very strong
+             Weak
+           Strong
+             Weak
+
+Variance explained per theme:
+   Theme SS_Loadings Proportion_Variance Cumulative_Variance
+ Theme_1      3.3893              0.1541              0.1541
+ Theme_2      3.0968              0.1408              0.2948
+ Theme_3      2.7319              0.1242              0.4190
+ Theme_4      2.6733              0.1215              0.5405
+ Theme_5      1.8030              0.0820              0.6225
+ Theme_6      1.5729              0.0715              0.6940
+
+Model fit: chi-sq = 554.4981, df = 114, p = <2e-16 | TLI = 0.7417 | RMSEA = 0.1352
+======================================================================
+
+
+Hierarchical clustering (polychoric distance, ward.D2 linkage, k = 6):
+                                                                         Variable   Cluster
+                               Do_cultur_personal_preferences_affect_your_comfort Cluster_1
+                                                 Sensitive_to_air_quality_changes Cluster_2
+                                           Sensitive_to_thermal_condition_changes Cluster_2
+                                                 Sensitive_to_noise_sound_changes Cluster_2
+                                                 Sensitive_to_light_level_changes Cluster_2
+                              Work_effectively_if_only_air_quality_is_not_optimal Cluster_3
+                          Work_effectively_if_only_thermal_comfort_is_not_optimal Cluster_3
+ Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences Cluster_3
+                                    Work_Effective_even_if_noise_sound_isnt_ideal Cluster_3
+          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor Cluster_1
+              When_thermal_lighting_discomfort_combined_how_does_this_impact_work Cluster_1
+                            Performance_decrease_if_lighting_not_in_comfort_range Cluster_4
+                  Performance_decrease_if_thermal_conditions_not_in_comfort_range Cluster_1
+                                      Performance_decrease_if_air_quality_is_poor Cluster_1
+                      Performance_decrease_if_excessive_noise_or_complete_silence Cluster_4
+                              Do_air_quality_changes_directly_impact_productivity Cluster_5
+                                  Do_thermal_changes_directly_impact_productivity Cluster_5
+                                    Do_noise_changes_directly_impact_productivity Cluster_5
+                                 Do_lighting_changes_directly_impact_productivity Cluster_5
+                                               IEQ_improvement_boosts_performance Cluster_1
+                                                    Informed_about_IEQ_parameters Cluster_6
+                                              If_yes_how_much_does_it_affect_work Cluster_4
+
+======================================================================
+CROSS-VALIDATION: EFA THEMES  vs.  HIERARCHICAL CLUSTERS
+======================================================================
+
+                                                                         Variable Dominant_Theme   Cluster
+                              Do_air_quality_changes_directly_impact_productivity        Theme_1 Cluster_5
+                               Do_cultur_personal_preferences_affect_your_comfort        Theme_4 Cluster_1
+                                 Do_lighting_changes_directly_impact_productivity        Theme_1 Cluster_5
+                                    Do_noise_changes_directly_impact_productivity        Theme_1 Cluster_5
+                                  Do_thermal_changes_directly_impact_productivity        Theme_1 Cluster_5
+          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor        Theme_4 Cluster_1
+                                               IEQ_improvement_boosts_performance        Theme_5 Cluster_1
+                                              If_yes_how_much_does_it_affect_work        Theme_4 Cluster_4
+                                                    Informed_about_IEQ_parameters        Theme_5 Cluster_6
+                                      Performance_decrease_if_air_quality_is_poor        Theme_5 Cluster_1
+                      Performance_decrease_if_excessive_noise_or_complete_silence        Theme_6 Cluster_4
+                            Performance_decrease_if_lighting_not_in_comfort_range        Theme_6 Cluster_4
+                  Performance_decrease_if_thermal_conditions_not_in_comfort_range        Theme_5 Cluster_1
+                                                 Sensitive_to_air_quality_changes        Theme_3 Cluster_2
+                                                 Sensitive_to_light_level_changes        Theme_3 Cluster_2
+                                                 Sensitive_to_noise_sound_changes        Theme_3 Cluster_2
+                                           Sensitive_to_thermal_condition_changes        Theme_3 Cluster_2
+              When_thermal_lighting_discomfort_combined_how_does_this_impact_work        Theme_4 Cluster_1
+                                    Work_Effective_even_if_noise_sound_isnt_ideal        Theme_2 Cluster_3
+                              Work_effectively_if_only_air_quality_is_not_optimal        Theme_2 Cluster_3
+                          Work_effectively_if_only_thermal_comfort_is_not_optimal        Theme_2 Cluster_3
+ Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences        Theme_2 Cluster_3
+ Cluster_Aligned Agrees
+         Theme_1   TRUE
+         Theme_4   TRUE
+         Theme_1   TRUE
+         Theme_1   TRUE
+         Theme_1   TRUE
+         Theme_4   TRUE
+         Theme_4  FALSE
+         Theme_6  FALSE
+         Theme_5   TRUE
+         Theme_4  FALSE
+         Theme_6   TRUE
+         Theme_6   TRUE
+         Theme_4  FALSE
+         Theme_3   TRUE
+         Theme_3   TRUE
+         Theme_3   TRUE
+         Theme_3   TRUE
+         Theme_4   TRUE
+         Theme_2   TRUE
+         Theme_2   TRUE
+         Theme_2   TRUE
+         Theme_2   TRUE
+
+Simple percentage agreement (after optimal label alignment): 81.82%
+Adjusted Rand Index (chance-corrected agreement):            0.7035  (Substantial agreement)
+Note: ARI = 1 indicates perfect agreement between the two methods; ARI = 0 indicates
+      agreement no better than chance; negative values indicate systematic disagreement.
+======================================================================
+
+No numeric columns to plot in cross-validation for continuous 
+No numeric columns to plot in cross-validation for ordinal 
+
+Saving thematic analysis outputs to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/IEQ_Thematic_Analysis_20261220_011507 
+Called from: selectChildren(ac[!fin], -1)
+There were 50 or more warnings (use warnings() to see the first 50)

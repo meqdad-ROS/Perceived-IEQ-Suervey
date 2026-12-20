@@ -1,0 +1,44 @@
+Numeric predictors dropped for collinearity (|gamma| > 0.7): Sensitive_to_light_level_changes, Work_effectively_if_only_thermal_comfort_is_not_optimal, Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences, Work_Effective_even_if_noise_sound_isnt_ideal, When_thermal_lighting_discomfort_combined_how_does_this_impact_work, Do_thermal_changes_directly_impact_productivity, Do_lighting_changes_directly_impact_productivity, Do_noise_changes_directly_impact_productivity 
+Categorical predictors retained (2-8 levels): Language, Gender, height, Age, Weight, How_long_in_this_role_environment, Typical_daily_work_schedule, Does_your_work_involve_high_cognitive_load, Actively_adjust_environment_during_IEQ_fluctuations, More_sensitive_to_IEQ_changes_due_to_health_conditions, How_quickly_notice_IEQ_parameter_change, Typical_response_to_IEQ_discomfort, Ever_requested_workplace_modifications, Headache_sleepy_at_work_enough_sleep_due_to_light_air, IEQ_training_receivedWilling_to_join_IEQ_programs, Country, profession 
+Outcome: Do_cultur_personal_preferences_affect_your_comfort 
+Outcome: Sensitive_to_air_quality_changes 
+Outcome: Sensitive_to_thermal_condition_changes 
+Outcome: Sensitive_to_noise_sound_changes 
+Outcome: Sensitive_to_light_level_changes 
+Outcome: Work_effectively_if_only_air_quality_is_not_optimal 
+Outcome: Work_effectively_if_only_thermal_comfort_is_not_optimal 
+Outcome: Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences 
+Outcome: Work_Effective_even_if_noise_sound_isnt_ideal 
+Outcome: How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor 
+Outcome: When_thermal_lighting_discomfort_combined_how_does_this_impact_work 
+Outcome: Performance_decrease_if_lighting_not_in_comfort_range 
+Outcome: Performance_decrease_if_thermal_conditions_not_in_comfort_range 
+Outcome: Performance_decrease_if_air_quality_is_poor 
+Outcome: Performance_decrease_if_excessive_noise_or_complete_silence 
+Outcome: Do_air_quality_changes_directly_impact_productivity 
+Outcome: Do_thermal_changes_directly_impact_productivity 
+Outcome: Do_noise_changes_directly_impact_productivity 
+Outcome: Do_lighting_changes_directly_impact_productivity 
+Outcome: IEQ_improvement_boosts_performance 
+Outcome: Informed_about_IEQ_parameters 
+Outcome: If_yes_how_much_does_it_affect_work 
+
+T14 Ordinal logistic regression - SUMMARY
+=========================================
+ Dataset What_It_Tests                                                                                N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                      Significant_Means                               
+ Ranked  Likelihood-ratio test of each single predictor on each ranked item (proportional-odds model)   668        327               172                 49                25.7                McFadden R2        0.0121            0.3197         Negligible              Work effectively if only thermal comfor… (R2 = 0.320) Predictor is associated with the ordinal outcome
+ Ranked  Global likelihood-ratio test of the multivariable model (screened numeric items)                22         21                21               95.5                95.5                McFadden R2        0.251             0.3916         Medium                  Do thermal changes directly impact prod… (R2 = 0.392) Model fits better than thresholds only          
+ Ranked  Global likelihood-ratio test of the multivariable model (items + demographics)                   2          2                 2                100                 100                McFadden R2        0.2318            0.3048         Medium                  Work Effective even if noise sound isnt… (R2 = 0.305) Model fits better than thresholds only          
+
+Headline metrics
+================
+ Metric                                                                 Value                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ Models fitted                                                          692                                                                                                                                                                                                                                                                                                                                                                                                                                              
+ Models that failed                                                     20                                                                                                                                                                                                                                                                                                                                                                                                                                               
+ Numeric predictors dropped (|gamma| > .7)                              Sensitive_to_light_level_changes; Work_effectively_if_only_thermal_comfort_is_not_optimal; Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences; Work_Effective_even_if_noise_sound_isnt_ideal; When_thermal_lighting_discomfort_combined_how_does_this_impact_work; Do_thermal_changes_directly_impact_productivity; Do_lighting_changes_directly_impact_productivity; Do_noise_changes_directly_impact_productivity
+ Multivariable models with < 10 observations per slope                  2                                                                                                                                                                                                                                                                                                                                                                                                                                                
+ Brant test available                                                   TRUE                                                                                                                                                                                                                                                                                                                                                                                                                                             
+ Multivariable models violating proportional odds (Brant omnibus p<.05) 6                                                                                                                                                                                                                                                                                                                                                                                                                                                
+ Note                                                                   Reference level of every categorical predictor is its largest group. The items + demographics model is heavily over-parameterised; treat it as exploratory.                                                                                                                                                                                                                                                                                      
+
+Figure pages written: 24 

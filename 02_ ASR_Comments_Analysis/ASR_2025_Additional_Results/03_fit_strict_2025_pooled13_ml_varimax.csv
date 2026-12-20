@@ -1,0 +1,2 @@
+"label","n","items","factors","correlation","extraction","rotation","KMO","Bartlett_chisq","Bartlett_df","Bartlett_p","min_eigen_before_smoothing","smoothed","RMSEA","RMSR","TLI"
+"strict_2025_pooled13_ml_varimax",570,13,4,"pearson","ml","varimax",0.71605389300045,2220.4046215505,78,0,0.302320899737475,FALSE,0.093257182302981,0.0235762795931386,0.81856523474746

@@ -1,0 +1,284 @@
+source("~/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/SRC_R_CodeBothDataSets/B_00_Reliapility_compinedDataset.r")
+Run started: 2026-12-20 15:46:53.524999 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 21 cols
+Complete-case rows used: 572 
+Numeric item columns used: 13 
+
+=== Split-Half Correlation of Odd vs Even Columns ===
+            Odd_Column          Even_Column Pearson_r Spearman_Brown_Adjusted
+1       AQ.sensitivity       TC.sensitivity 0.6085163               0.7566181
+2       SQ.sensitivity       LQ.sensitivity 0.6055107               0.7542905
+3 Performance.under.AQ Performance.under.TC 0.5762949               0.7312019
+4 Performance.under.LQ Performance.under.SQ 0.5378638               0.6994947
+5          Effect...LQ          Effect...SQ 0.5133679               0.6784443
+6          Effect...AQ          Effect...TC 0.5669346               0.7236225
+
+=== psych::splitHalf Results ===
+Split half reliabilities  
+Call: splitHalf(r = clean_items, raw = FALSE, brute = FALSE, n.sample = 5000, 
+    covar = FALSE, check.keys = FALSE, key = NULL, ci = 0.05, 
+    use = "pairwise")
+
+Maximum split half reliability (lambda 4) =  0.86
+Guttman lambda 6                          =  0.76
+Average split half reliability            =  0.64
+Guttman lambda 3 (alpha)                  =  0.64
+Guttman lambda 2                          =  0.7
+Minimum split half reliability  (beta)    =  0.05
+Average interitem r =  0.12  with median =  0.1Warning in tryCatch(expr, error = function(e) { :
+  Guttman has been deprecated.  The use of the splitHalf function is recommended
+Warning in splitHalf(r) :
+  Some items were negatively correlated with total scale and were automatically reversed.
+Warning in ICLUST.cluster(r.mat, ICLUST.options, smc.items) :
+  Clusters formed as requested do not meet the alpha and beta criteria. Perhaps you should rethink the number of cluster settings.
+Warning in cor.smooth(r) :
+  Matrix was not positive definite, smoothing was done
+=== Guttman Lambda Bounds ===
+Call: guttman(r = clean_items, key = NULL)
+
+Alternative estimates of reliability
+
+Guttman bounds 
+L1 =  0.59 
+L2 =  0.7 
+L3 (alpha) =  0.64 
+L4 (max) =  0.89 
+L5 =  0.66 
+L6 (smc) =  0.76 
+TenBerge bounds 
+mu0 =  0.64 mu1 =  0.7 mu2 =  0.7 mu3 =  0.7 
+
+alpha of first PC =  0.76 
+estimated greatest lower bound based upon communalities=  0.8 
+
+beta found by splitHalf  =  0.42 
+
+=== Ten Berge Mu ===
+$mu0
+[1] 0.6425666
+
+$mu1
+[1] 0.6994485
+
+$mu2
+[1] 0.7025298
+
+$mu3
+[1] 0.7028859
+
+
+=== GLB ===
+Call: glb(r = clean_items, key = NULL)
+
+Estimates of the Greatest Lower Bound for reliability, based on factor and cluster models
+GLB estimated from factor based communalities =  0.8 with  4  factors.
+Use glb.fa to see more details 
+
+ Various estimates based upon splitting the scale into two (see keys for the various splits)
+Beta =  -0.52 
+Beta fa -0.38  This is an estimate of the worst split half reliability
+Kmeans clusters for best split  0.86
+Cluster based estimates 
+glb.IC =  0.25
+glb.max  0.86 Is the maximum of these estimates
+ alpha-PC =  0.7 An estimate of alpha based on eignvalues
+TenBerge bounds 
+mu0 =  0.64 mu1 =  0.7 mu2 =  0.7 mu3 =  0.7 
+
+estimated greatest lower bound based upon splitHalf =  0.76 
+
+Use short = FALSE to see the various ways of splitting the scale
+=== GLB (FA) ===
+$glb
+[1] 0.8013768
+
+$communality
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity        LQ.sensitivity 
+            0.4633746             0.5715169             0.5479999             0.5029554 
+ Performance.under.AQ  Performance.under.TC  Performance.under.LQ  Performance.under.SQ 
+            0.4951253             0.6588372             0.5322655             0.5483249 
+          Effect...LQ           Effect...SQ           Effect...AQ           Effect...TC 
+            0.4782419             0.5604808             0.6067985             0.5330518 
+Other.AQ...conditions 
+            0.1546395 
+
+$numf
+[1] 4
+
+$Call
+glb.fa(r = clean_items, key = NULL)
+
+
+=== Reliability Summary ===
+                  Metric      Value
+1  Max_SplitHalf_Lambda4 0.85900204
+2  Min_SplitHalf_Lambda2 0.05162524
+3    Average_SplitHalf_r         NA
+4        Guttman_Lambda1 0.59313838
+5        Guttman_Lambda2 0.69944850
+6  Guttman_Lambda3_Alpha 0.64256658
+7        Guttman_Lambda4 0.89383065
+8        Guttman_Lambda5 0.65513594
+9        Guttman_Lambda6 0.76166977
+10           GLB_FA_beta 0.80137680
+[WARN] alpha failed: unused argument (check.keys = TRUE)
+
+=== KMO Test ===
+Kaiser-Meyer-Olkin factor adequacy
+Call: KMO(r = clean_items)
+Overall MSA =  0.73
+MSA for each item = 
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity        LQ.sensitivity 
+                 0.77                  0.76                  0.71                  0.77 
+ Performance.under.AQ  Performance.under.TC  Performance.under.LQ  Performance.under.SQ 
+                 0.73                  0.72                  0.72                  0.70 
+          Effect...LQ           Effect...SQ           Effect...AQ           Effect...TC 
+                 0.64                  0.66                  0.76                  0.74 
+Other.AQ...conditions 
+                 0.89 
+
+=== Correlation Matrix ===
+                      AQ.sensitivity TC.sensitivity SQ.sensitivity LQ.sensitivity Performance.under.AQ
+AQ.sensitivity                 1.000          0.609          0.433          0.438                0.038
+TC.sensitivity                 0.609          1.000          0.517          0.486                0.005
+SQ.sensitivity                 0.433          0.517          1.000          0.606               -0.033
+LQ.sensitivity                 0.438          0.486          0.606          1.000               -0.015
+Performance.under.AQ           0.038          0.005         -0.033         -0.015                1.000
+Performance.under.TC           0.054         -0.033         -0.082         -0.010                0.576
+Performance.under.LQ           0.105          0.041          0.019          0.042                0.399
+Performance.under.SQ          -0.004         -0.034         -0.052         -0.032                0.445
+Effect...LQ                    0.105          0.062         -0.017          0.116                0.007
+Effect...SQ                    0.134          0.087          0.174          0.152               -0.017
+Effect...AQ                    0.157          0.159          0.134          0.169               -0.224
+Effect...TC                    0.161          0.207          0.123          0.186               -0.118
+Other.AQ...conditions          0.105          0.155          0.183          0.167               -0.162
+                      Performance.under.TC Performance.under.LQ Performance.under.SQ Effect...LQ
+AQ.sensitivity                       0.054                0.105               -0.004       0.105
+TC.sensitivity                      -0.033                0.041               -0.034       0.062
+SQ.sensitivity                      -0.082                0.019               -0.052      -0.017
+LQ.sensitivity                      -0.010                0.042               -0.032       0.116
+Performance.under.AQ                 0.576                0.399                0.445       0.007
+Performance.under.TC                 1.000                0.443                0.466       0.000
+Performance.under.LQ                 0.443                1.000                0.538      -0.204
+Performance.under.SQ                 0.466                0.538                1.000      -0.076
+Effect...LQ                          0.000               -0.204               -0.076       1.000
+Effect...SQ                         -0.039               -0.123               -0.261       0.513
+Effect...AQ                         -0.202               -0.071               -0.140       0.354
+Effect...TC                         -0.296               -0.118               -0.145       0.369
+Other.AQ...conditions               -0.213               -0.101               -0.128       0.080
+                      Effect...SQ Effect...AQ Effect...TC Other.AQ...conditions
+AQ.sensitivity              0.134       0.157       0.161                 0.105
+TC.sensitivity              0.087       0.159       0.207                 0.155
+SQ.sensitivity              0.174       0.134       0.123                 0.183
+LQ.sensitivity              0.152       0.169       0.186                 0.167
+Performance.under.AQ       -0.017      -0.224      -0.118                -0.162
+Performance.under.TC       -0.039      -0.202      -0.296                -0.213
+Performance.under.LQ       -0.123      -0.071      -0.118                -0.101
+Performance.under.SQ       -0.261      -0.140      -0.145                -0.128
+Effect...LQ                 0.513       0.354       0.369                 0.080
+Effect...SQ                 1.000       0.443       0.405                 0.173
+Effect...AQ                 0.443       1.000       0.567                 0.278
+Effect...TC                 0.405       0.567       1.000                 0.241
+Other.AQ...conditions       0.173       0.278       0.241                 1.000
+
+=== Bartlett's Test of Sphericity (n = 572 ) ===
+$chisq
+[1] 2349.118
+
+$p.value
+[1] 0
+
+$df
+[1] 78
+
+
+=== Factor Analysis ( 3 factors, varimax) ===
+Factor Analysis using method =  minres
+Call: fa(r = clean_items, nfactors = nfac, rotate = "varimax", use = "pairwise", 
+    cor = "cor")
+Standardized loadings (pattern matrix) based upon correlation matrix
+                        MR1   MR2   MR3   h2   u2 com
+AQ.sensitivity         0.66  0.09  0.12 0.46 0.54 1.1
+TC.sensitivity         0.75  0.00  0.08 0.57 0.43 1.0
+SQ.sensitivity         0.73 -0.06  0.04 0.54 0.46 1.0
+LQ.sensitivity         0.69  0.00  0.13 0.50 0.50 1.1
+Performance.under.AQ  -0.01  0.71 -0.02 0.50 0.50 1.0
+Performance.under.TC  -0.04  0.77 -0.07 0.60 0.40 1.0
+Performance.under.LQ   0.10  0.61 -0.13 0.40 0.60 1.1
+Performance.under.SQ  -0.01  0.65 -0.14 0.44 0.56 1.1
+Effect...LQ           -0.01  0.01  0.64 0.41 0.59 1.0
+Effect...SQ            0.09 -0.06  0.69 0.49 0.51 1.0
+Effect...AQ            0.15 -0.17  0.65 0.47 0.53 1.3
+Effect...TC            0.17 -0.18  0.63 0.46 0.54 1.3
+Other.AQ...conditions  0.20 -0.21  0.23 0.13 0.87 3.0
+
+                       MR1  MR2  MR3
+SS loadings           2.13 2.01 1.84
+Proportion Var        0.16 0.15 0.14
+Cumulative Var        0.16 0.32 0.46
+Proportion Explained  0.36 0.34 0.31
+Cumulative Proportion 0.36 0.69 1.00
+
+Mean item complexity =  1.2
+Test of the hypothesis that 3 factors are sufficient.
+
+df null model =  78  with the objective function =  4.15 with Chi Square =  2349.12
+df of  the model are 42  and the objective function was  0.61 
+
+The root mean square of the residuals (RMSR) is  0.05 
+The df corrected root mean square of the residuals is  0.07 
+
+The harmonic n.obs is  572 with the empirical chi square  105.06  with prob <  0.00000026 
+The total n.obs was  572  with Likelihood Chi Square =  344.19  with prob <  0.00000000000000000000000000000000000000000000000044 
+
+Tucker Lewis Index of factoring reliability =  0.752
+RMSEA index =  0.112  and the 90 % confidence intervals are  0.101 0.123
+BIC =  77.53
+Fit based upon off diagonal values = 0.97
+Measures of factor score adequacy             
+                                                   MR1  MR2  MR3
+Correlation of (regression) scores with factors   0.90 0.89 0.87
+Multiple R square of scores with factors          0.81 0.79 0.75
+Minimum correlation of possible factor scores     0.61 0.58 0.50
+Warning: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead.
+This warning is displayed once per session.
+Call lifecycle::last_lifecycle_warnings() to see where this warning was generated.
+digraph Factor  {
+  rankdir=RL;
+  size="8,6";
+  node [fontname="Helvetica" fontsize=14 shape=box, width=2];
+  edge [fontname="Helvetica" fontsize=10];
+V1  [label = "AQ.sensitivity"];
+V2  [label = "TC.sensitivity"];
+V3  [label = "SQ.sensitivity"];
+V4  [label = "LQ.sensitivity"];
+V5  [label = "Performance.under.AQ"];
+V6  [label = "Performance.under.TC"];
+V7  [label = "Performance.under.LQ"];
+V8  [label = "Performance.under.SQ"];
+V9  [label = "Effect...LQ"];
+V10  [label = "Effect...SQ"];
+V11  [label = "Effect...AQ"];
+V12  [label = "Effect...TC"];
+V13  [label = "Other.AQ...conditions"];
+node [shape=ellipse, width ="1"];
+MR1-> V1 [ label = 0.7 ];
+MR1-> V2 [ label = 0.8 ];
+MR1-> V3 [ label = 0.7 ];
+MR1-> V4 [ label = 0.7 ];
+MR2-> V5 [ label = 0.7 ];
+MR2-> V6 [ label = 0.8 ];
+MR2-> V7 [ label = 0.6 ];
+MR2-> V8 [ label = 0.7 ];
+MR3-> V9 [ label = 0.6 ];
+MR3-> V10 [ label = 0.7 ];
+MR3-> V11 [ label = 0.6 ];
+MR3-> V12 [ label = 0.6 ];
+{ rank=same;
+V1;V2;V3;V4;V5;V6;V7;V8;V9;V10;V11;V12;V13;}{ rank=same;
+MR1;MR2;MR3;}}
+Run finished: 2026-12-20 15:46:58.61916 
+

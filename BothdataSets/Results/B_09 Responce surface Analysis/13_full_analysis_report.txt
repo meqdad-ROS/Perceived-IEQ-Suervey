@@ -1,0 +1,522 @@
+=============================================================================
+RESPONSE SURFACE METHODOLOGY (RSM) & RSA FULL ANALYSIS REPORT
+Generated: 2026-12-21 00:26:02 +03 
+Input File: BothdataSets/Source_DataSets_/BothDataSetsfull-Cleaned-Cleaned.csv 
+Raw Dimensions: 572 rows x 21 columns
+Bootstrap Resamples: 2000 | Alpha: 0.05 | Seed: 2026
+=============================================================================
+
+--- 1. MISSING DATA AUDIT ---
+             variable total_rows valid_n orig_missing coerced_to_na total_missing pct_missing
+       AQ_sensitivity        572     572            0             0             0           0
+       TC_sensitivity        572     572            0             0             0           0
+       SQ_sensitivity        572     572            0             0             0           0
+       LQ_sensitivity        572     572            0             0             0           0
+ Performance_under_AQ        572     572            0             0             0           0
+ Performance_under_TC        572     572            0             0             0           0
+ Performance_under_LQ        572     572            0             0             0           0
+ Performance_under_SQ        572     572            0             0             0           0
+          Effect___LQ        572     572            0             0             0           0
+          Effect___SQ        572     572            0             0             0           0
+          Effect___AQ        572     572            0             0             0           0
+          Effect___TC        572     572            0             0             0           0
+
+--- 2. DESCRIPTIVE STATISTICS (ALL CORE VARIABLES) ---
+             variable   n missing  mean    sd median iqr min max skewness ex_kurtosis
+       AQ_sensitivity 572       0 3.778 1.049      4   2   1   5   -0.614      -0.210
+       TC_sensitivity 572       0 4.007 1.020      4   2   1   5   -0.928       0.258
+       SQ_sensitivity 572       0 4.030 1.042      4   2   1   5   -0.944       0.194
+       LQ_sensitivity 572       0 3.911 1.047      4   2   1   5   -0.748      -0.112
+ Performance_under_AQ 572       0 2.998 1.269      3   2   1   5   -0.064      -0.986
+ Performance_under_TC 572       0 2.792 1.379      3   2   1   5    0.133      -1.222
+ Performance_under_LQ 572       0 2.937 1.173      3   2   1   5   -0.093      -0.825
+ Performance_under_SQ 572       0 2.892 1.277      3   2   1   5    0.077      -1.012
+          Effect___LQ 572       0 3.149 1.207      3   2   1   5   -0.216      -0.858
+          Effect___SQ 572       0 3.362 1.272      3   2   1   5   -0.334      -0.915
+          Effect___AQ 572       0 3.617 1.212      4   2   1   5   -0.571      -0.592
+          Effect___TC 572       0 3.552 1.254      4   2   1   5   -0.596      -0.635
+
+--- 3. MODEL FIT & INCREMENTAL QUADRATIC TEST (FO -> SO) ---
+ model_id                      predictors              outcome   n x1_mean  x1_sd x2_mean  x2_sd y_mean
+   Model1 AQ Sensitivity + TC Sensitivity Performance under AQ 572  3.7780 1.0494  4.0070 1.0199 2.9983
+   Model2 SQ Sensitivity + LQ Sensitivity Performance under LQ 572  4.0297 1.0424  3.9108 1.0474 2.9371
+   Model3 AQ Sensitivity + TC Sensitivity         Effect on AQ 572  3.7780 1.0494  4.0070 1.0199 3.6171
+   y_sd  r2_fo  r2_so adj_r2_so f_stat df1 df2 p_value    rse   rmse cohen_f2      aic      bic
+ 1.2686 0.0019 0.0089    0.0002 1.0215   5 566  0.4040 1.2685 1.2619   0.0090 1903.338 1933.782
+ 1.1731 0.0019 0.0165    0.0078 1.8962   5 566  0.0932 1.1685 1.1623   0.0168 1809.362 1839.806
+ 1.2123 0.0312 0.0333    0.0247 3.8970   5 566  0.0018 1.1972 1.1909   0.0344 1837.126 1867.570
+ delta_r2_quad delta_f_quad delta_p_quad delta_f2_quad
+        0.0070       1.3359       0.2618        0.0071
+        0.0146       2.7997       0.0394        0.0148
+        0.0021       0.4037       0.7504        0.0021
+
+=============================================================================
+Model1: AQ Sensitivity & TC Sensitivity -> Performance under AQ (n = 572)
+=============================================================================
+
+[Native rsm() Summary - includes Canonical Analysis & Lack-of-Fit if replicated]
+
+Call:
+rsm(formula = Performance_under_AQ ~ SO(x1, x2), data = cd)
+
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  3.058682   0.076253 40.1123  < 2e-16 ***
+x1           0.028863   0.071899  0.4014  0.68825    
+x2          -0.013068   0.079186 -0.1650  0.86898    
+x1:x2        0.114355   0.068127  1.6786  0.09379 .  
+x1^2        -0.100944   0.058271 -1.7323  0.08376 .  
+x2^2        -0.029127   0.061329 -0.4749  0.63502    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Multiple R-squared:  0.008943,	Adjusted R-squared:  0.0001881 
+F-statistic: 1.021 on 5 and 566 DF,  p-value: 0.404
+
+Analysis of Variance Table
+
+Response: Performance_under_AQ
+             Df Sum Sq Mean Sq F value Pr(>F)
+FO(x1, x2)    2   1.77 0.88490  0.5499 0.5773
+TWI(x1, x2)   1   0.78 0.77748  0.4832 0.4873
+PQ(x1, x2)    2   5.67 2.83567  1.7622 0.1726
+Residuals   566 910.78 1.60915               
+Lack of fit  17  25.33 1.49021  0.9240 0.5454
+Pure error  549 885.45 1.61283               
+
+Stationary point of response surface:
+        x1         x2 
+-0.1421072 -0.5032815 
+
+Stationary point in original units:
+AQ_sensitivity TC_sensitivity 
+      3.628930       3.493653 
+
+Eigenanalysis:
+eigen() decomposition
+$values
+[1]  0.002482263 -0.132554026
+
+$vectors
+         [,1]       [,2]
+x1 -0.4838203 -0.8751674
+x2 -0.8751674  0.4838203
+
+
+
+[OLS + HC3 Coefficients & Effect Sizes (b / SD_y)]
+        term              term_label estimate ols_se   ols_t  ols_p ci95_low ci95_high hc3_se   hc3_t
+ (Intercept)               Intercept   3.0587 0.0763 40.1123 0.0000   2.9089    3.2085 0.0714 42.8228
+          x1      x1: AQ Sensitivity   0.0289 0.0719  0.4014 0.6882  -0.1124    0.1701 0.0740  0.3901
+          x2      x2: TC Sensitivity  -0.0131 0.0792 -0.1650 0.8690  -0.1686    0.1425 0.0803 -0.1627
+       x1_x2     x1:x2 (Interaction)   0.1144 0.0681  1.6786 0.0938  -0.0195    0.2482 0.0638  1.7936
+       x1_sq x1^2 (AQ Sensitivity^2)  -0.1009 0.0583 -1.7323 0.0838  -0.2154    0.0135 0.0548 -1.8404
+       x2_sq x2^2 (TC Sensitivity^2)  -0.0291 0.0613 -0.4749 0.6350  -0.1496    0.0913 0.0551 -0.5290
+  hc3_p hc3_ci_low hc3_ci_high b_div_sd_y is_quadratic
+ 0.0000     2.9184      3.1990     2.4110        FALSE
+ 0.6966    -0.1165      0.1742     0.0228        FALSE
+ 0.8708    -0.1709      0.1447    -0.0103        FALSE
+ 0.0734    -0.0109      0.2396     0.0901         TRUE
+ 0.0662    -0.2087      0.0068    -0.0796         TRUE
+ 0.5970    -0.1373      0.0790    -0.0230         TRUE
+
+[RSA Congruence / Incongruence Parameters (OLS, HC3, & Bootstrap 95% CI)]
+        parameter      formula estimate ols_se   ols_t  ols_p ols_ci_low ols_ci_high hc3_se   hc3_t  hc3_p
+     a1_LOC_slope      b1 + b2   0.0158 0.0741  0.2131 0.8314    -0.1298      0.1614 0.0757  0.2086 0.8349
+ a2_LOC_curvature b4 + b5 + b3  -0.0157 0.0529 -0.2970 0.7666    -0.1197      0.0882 0.0518 -0.3033 0.7618
+     a3_LOI_slope      b1 - b2   0.0419 0.1318  0.3180 0.7506    -0.2170      0.3009 0.1346  0.3115 0.7556
+ a4_LOI_curvature b4 + b5 - b3  -0.2444 0.1371 -1.7825 0.0752    -0.5138      0.0249 0.1239 -1.9726 0.0490
+ hc3_ci_low hc3_ci_high boot_ci_low boot_ci_high
+    -0.1330      0.1645     -0.1330       0.1659
+    -0.1175      0.0861     -0.1195       0.0897
+    -0.2225      0.3064     -0.2129       0.3080
+    -0.4878     -0.0010     -0.4682       0.0629
+
+[Stationary Point & Bounded Optimization]
+                        surface_type eigenvalue_1 eigenvalue_2 xs_x1_coded xs_x2_coded xs_x1_orig
+ Ridge / Flat (near-zero eigenvalue)            0      -0.1326      0.1043     -0.0576     3.8874
+ xs_x2_orig yhat_at_xs yhat_xs_ci_low yhat_xs_ci_high xs_inside_bbox xs_inside_hull obs_x1_min_coded
+     3.9482     3.0606         2.9108          3.2103           TRUE           TRUE          -2.6482
+ obs_x1_max_coded obs_x2_min_coded obs_x2_max_coded bbox_max_x1_orig bbox_max_x2_orig bbox_max_yhat
+           1.1649           -2.948           0.9735           2.1757           1.0002        3.0794
+ bbox_min_x1_orig bbox_min_x2_orig bbox_min_yhat
+           0.9989           4.9999        1.9392
+
+[Assumption Diagnostics & Influential Observations]
+   n shapiro_W shapiro_p resid_skewness resid_ex_kurtosis bp_stat bp_df   bp_p dw_stat  dw_p
+ 572    0.9324         0        -0.0732           -0.9718 12.2785     5 0.0312  1.6934 1e-04
+ n_outliers_rstud3 n_cooks_gt_4_n max_cooks_d normality_met homoscedastic_met
+                 0             19      0.0291         FALSE             FALSE
+  NOTE: Breusch-Pagan p < .05 -> Prioritize HC3 robust SEs & Bootstrap CIs.
+  NOTE: Shapiro-Wilk p < .05 -> Check Q-Q plot, skewness/kurtosis, & rlm/bootstrap.
+
+[Multicollinearity (VIF)]
+     model_spec  term   vif
+    Linear (FO)    x1 1.588
+    Linear (FO)    x2 1.588
+ Quadratic (SO)    x1 1.836
+ Quadratic (SO)    x2 2.225
+ Quadratic (SO) x1_x2 2.932
+ Quadratic (SO) x1_sq 2.146
+ Quadratic (SO) x2_sq 2.990
+
+[Robust Regression Comparison (MASS::rlm)]
+ rlm_method        term ols_est  ols_p  hc3_p rlm_est rlm_se   rlm_t rlm_p_approx est_diff_pct
+         MM (Intercept)  3.0587 0.0000 0.0000  3.0736 0.0825 37.2770           NA       0.4880
+         MM          x1  0.0289 0.6882 0.6966  0.0283 0.0777  0.3635           NA      -2.0870
+         MM          x2 -0.0131 0.8690 0.8708 -0.0163 0.0856 -0.1907           NA     -24.9649
+         MM       x1_x2  0.1144 0.0938 0.0734  0.1198 0.0737  1.6260           NA       4.7430
+         MM       x1_sq -0.1009 0.0838 0.0662 -0.1062 0.0630 -1.6856           NA      -5.2134
+         MM       x2_sq -0.0291 0.6350 0.5970 -0.0344 0.0663 -0.5182           NA     -17.9819
+
+[Ridge Analysis (Steepest Ascent & Descent)]
+              direction dist     x1    x2 x1_orig x2_orig  yhat inside_bbox
+ Steepest Descent (Min) 0.00  0.000 0.000  3.7780  4.0070 3.059        TRUE
+ Steepest Descent (Min) 0.25 -0.222 0.115  3.5450  4.1243 3.042        TRUE
+ Steepest Descent (Min) 0.50 -0.441 0.235  3.3152  4.2467 3.010        TRUE
+ Steepest Descent (Min) 0.75 -0.660 0.356  3.0854  4.3701 2.960        TRUE
+ Steepest Descent (Min) 1.00 -0.879 0.476  2.8556  4.4925 2.895        TRUE
+ Steepest Descent (Min) 1.25 -1.099 0.598  2.6247  4.6169 2.812        TRUE
+ Steepest Descent (Min) 1.50 -1.320 0.720  2.3928  4.7413 2.712        TRUE
+ Steepest Descent (Min) 1.75 -1.539 0.841  2.1630  4.8647 2.596        TRUE
+ Steepest Descent (Min) 2.00 -1.759 0.962  1.9321  4.9882 2.463        TRUE
+
+=============================================================================
+Model2: SQ Sensitivity & LQ Sensitivity -> Performance under LQ (n = 572)
+=============================================================================
+
+[Native rsm() Summary - includes Canonical Analysis & Lack-of-Fit if replicated]
+
+Call:
+rsm(formula = Performance_under_LQ ~ SO(x1, x2), data = cd)
+
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  2.971923   0.072703 40.8776  < 2e-16 ***
+x1           0.067124   0.076163  0.8813  0.37852    
+x2          -0.030026   0.069991 -0.4290  0.66809    
+x1:x2        0.058282   0.064733  0.9003  0.36832    
+x1^2         0.076980   0.052973  1.4532  0.14673    
+x2^2        -0.147151   0.057337 -2.5664  0.01053 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Multiple R-squared:  0.01648,	Adjusted R-squared:  0.007787 
+F-statistic: 1.896 on 5 and 566 DF,  p-value: 0.09318
+
+Analysis of Variance Table
+
+Response: Performance_under_LQ
+             Df Sum Sq Mean Sq F value  Pr(>F)
+FO(x1, x2)    2   1.48  0.7386  0.5410 0.58247
+TWI(x1, x2)   1   0.01  0.0122  0.0090 0.92459
+PQ(x1, x2)    2  11.46  5.7277  4.1951 0.01554
+Residuals   566 772.79  1.3654                
+Lack of fit  17   7.89  0.4638  0.3329 0.99495
+Pure error  549 764.90  1.3933                
+
+Stationary point of response surface:
+        x1         x2 
+-0.3696507 -0.1752282 
+
+Stationary point in original units:
+SQ_sensitivity LQ_sensitivity 
+      3.644824       3.727536 
+
+Eigenanalysis:
+eigen() decomposition
+$values
+[1]  0.08070667 -0.15087740
+
+$vectors
+         [,1]       [,2]
+x1 -0.9919209 -0.1268578
+x2 -0.1268578  0.9919209
+
+
+
+[OLS + HC3 Coefficients & Effect Sizes (b / SD_y)]
+        term              term_label estimate ols_se   ols_t  ols_p ci95_low ci95_high hc3_se   hc3_t
+ (Intercept)               Intercept   2.9719 0.0727 40.8776 0.0000   2.8291    3.1147 0.0749 39.6527
+          x1      x1: SQ Sensitivity   0.0671 0.0762  0.8813 0.3785  -0.0825    0.2167 0.0778  0.8628
+          x2      x2: LQ Sensitivity  -0.0300 0.0700 -0.4290 0.6681  -0.1675    0.1074 0.0755 -0.3975
+       x1_x2     x1:x2 (Interaction)   0.0583 0.0647  0.9003 0.3683  -0.0689    0.1854 0.0895  0.6510
+       x1_sq x1^2 (SQ Sensitivity^2)   0.0770 0.0530  1.4532 0.1467  -0.0271    0.1810 0.0668  1.1524
+       x2_sq x2^2 (LQ Sensitivity^2)  -0.1472 0.0573 -2.5664 0.0105  -0.2598   -0.0345 0.0633 -2.3245
+  hc3_p hc3_ci_low hc3_ci_high b_div_sd_y is_quadratic
+ 0.0000     2.8247      3.1191     2.5335        FALSE
+ 0.3886    -0.0857      0.2199     0.0572        FALSE
+ 0.6912    -0.1784      0.1183    -0.0256        FALSE
+ 0.5153    -0.1176      0.2341     0.0497         TRUE
+ 0.2496    -0.0542      0.2082     0.0656         TRUE
+ 0.0205    -0.2715     -0.0228    -0.1254         TRUE
+
+[RSA Congruence / Incongruence Parameters (OLS, HC3, & Bootstrap 95% CI)]
+        parameter      formula estimate ols_se   ols_t  ols_p ols_ci_low ols_ci_high hc3_se   hc3_t  hc3_p
+     a1_LOC_slope      b1 + b2   0.0371 0.0701  0.5293 0.5968    -0.1006      0.1748 0.0719  0.5163 0.6059
+ a2_LOC_curvature b4 + b5 + b3  -0.0119 0.0515 -0.2308 0.8175    -0.1131      0.0893 0.0559 -0.2125 0.8318
+     a3_LOI_slope      b1 - b2   0.0971 0.1284  0.7566 0.4496    -0.1551      0.3494 0.1355  0.7171 0.4736
+ a4_LOI_curvature b4 + b5 - b3  -0.1285 0.1319 -0.9741 0.3304    -0.3875      0.1305 0.1830 -0.7020 0.4830
+ hc3_ci_low hc3_ci_high boot_ci_low boot_ci_high
+    -0.1040      0.1782     -0.1033       0.1743
+    -0.1218      0.0980     -0.1170       0.0895
+    -0.1689      0.3632     -0.1582       0.3604
+    -0.4879      0.2310     -0.4616       0.1711
+
+[Stationary Point & Bounded Optimization]
+ surface_type eigenvalue_1 eigenvalue_2 xs_x1_coded xs_x2_coded xs_x1_orig xs_x2_orig yhat_at_xs
+ Saddle point       0.0807      -0.1509     -0.3697     -0.1752     3.6444     3.7273     2.9621
+ yhat_xs_ci_low yhat_xs_ci_high xs_inside_bbox xs_inside_hull obs_x1_min_coded obs_x1_max_coded
+         2.8017          3.1226           TRUE           TRUE          -2.9079           0.9309
+ obs_x2_min_coded obs_x2_max_coded bbox_max_x1_orig bbox_max_x2_orig bbox_max_yhat bbox_min_x1_orig
+          -2.7803           1.0401           0.9984           3.2008        3.4953           4.6724
+ bbox_min_x2_orig bbox_min_yhat
+           0.9986        1.8886
+
+[Assumption Diagnostics & Influential Observations]
+   n shapiro_W shapiro_p resid_skewness resid_ex_kurtosis bp_stat bp_df   bp_p dw_stat dw_p
+ 572    0.9492         0        -0.0944           -0.7812  8.6456     5 0.1241  1.6636    0
+ n_outliers_rstud3 n_cooks_gt_4_n max_cooks_d normality_met homoscedastic_met
+                 0             29      0.1466         FALSE              TRUE
+  NOTE: Shapiro-Wilk p < .05 -> Check Q-Q plot, skewness/kurtosis, & rlm/bootstrap.
+
+[Multicollinearity (VIF)]
+     model_spec  term   vif
+    Linear (FO)    x1 1.579
+    Linear (FO)    x2 1.579
+ Quadratic (SO)    x1 2.428
+ Quadratic (SO)    x2 2.050
+ Quadratic (SO) x1_x2 2.859
+ Quadratic (SO) x1_sq 2.562
+ Quadratic (SO) x2_sq 2.583
+
+[Robust Regression Comparison (MASS::rlm)]
+ rlm_method        term ols_est  ols_p  hc3_p rlm_est rlm_se   rlm_t rlm_p_approx est_diff_pct
+         MM (Intercept)  2.9719 0.0000 0.0000  2.9881 0.0782 38.2180           NA       0.5434
+         MM          x1  0.0671 0.3785 0.3886  0.0776 0.0819  0.9472           NA      15.5788
+         MM          x2 -0.0300 0.6681 0.6912 -0.0446 0.0753 -0.5929           NA     -48.6264
+         MM       x1_x2  0.0583 0.3683 0.5153  0.0618 0.0696  0.8873           NA       5.9812
+         MM       x1_sq  0.0770 0.1467 0.2496  0.0843 0.0570  1.4793           NA       9.4751
+         MM       x2_sq -0.1472 0.0105 0.0205 -0.1621 0.0617 -2.6294           NA     -10.1799
+
+[Ridge Analysis (Steepest Ascent & Descent)]
+              direction dist     x1     x2 x1_orig x2_orig  yhat inside_bbox
+  Steepest Ascent (Max) 0.00  0.000  0.000  4.0297  3.9108 2.972        TRUE
+  Steepest Ascent (Max) 0.25  0.249 -0.022  4.2893  3.8878 2.994        TRUE
+  Steepest Ascent (Max) 0.50  0.500 -0.002  4.5509  3.9087 3.025        TRUE
+  Steepest Ascent (Max) 0.75  0.750  0.025  4.8116  3.9370 3.066        TRUE
+  Steepest Ascent (Max) 1.00  0.999  0.054  5.0711  3.9674 3.117       FALSE
+  Steepest Ascent (Max) 1.25  1.248  0.084  5.3307  3.9988 3.178       FALSE
+  Steepest Ascent (Max) 1.50  1.496  0.115  5.5892  4.0313 3.249       FALSE
+  Steepest Ascent (Max) 1.75  1.744  0.146  5.8477  4.0638 3.330       FALSE
+  Steepest Ascent (Max) 2.00  1.992  0.177  6.1063  4.0962 3.422       FALSE
+ Steepest Descent (Min) 0.00  0.000  0.000  4.0297  3.9108 2.972        TRUE
+ Steepest Descent (Min) 0.25 -0.128  0.215  3.8963  4.1360 2.950        TRUE
+ Steepest Descent (Min) 0.50 -0.177  0.468  3.8452  4.4010 2.911        TRUE
+ Steepest Descent (Min) 0.75 -0.215  0.719  3.8056  4.6639 2.854        TRUE
+ Steepest Descent (Min) 1.00 -0.250  0.968  3.7691  4.9248 2.779        TRUE
+ Steepest Descent (Min) 1.25 -0.284  1.218  3.7337  5.1866 2.684       FALSE
+ Steepest Descent (Min) 1.50 -0.317  1.467  3.6993  5.4474 2.571       FALSE
+ Steepest Descent (Min) 1.75 -0.350  1.715  3.6649  5.7072 2.439       FALSE
+ Steepest Descent (Min) 2.00 -0.382  1.963  3.6315  5.9669 2.288       FALSE
+
+=============================================================================
+Model3: AQ Sensitivity & TC Sensitivity -> Effect on AQ (n = 572)
+=============================================================================
+
+[Native rsm() Summary - includes Canonical Analysis & Lack-of-Fit if replicated]
+
+Call:
+rsm(formula = Effect___AQ ~ SO(x1, x2), data = cd)
+
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  3.640163   0.071965 50.5825   <2e-16 ***
+x1           0.103905   0.067855  1.5313   0.1263    
+x2           0.113040   0.074733  1.5126   0.1309    
+x1:x2       -0.047514   0.064296 -0.7390   0.4602    
+x1^2        -0.015647   0.054994 -0.2845   0.7761    
+x2^2         0.021517   0.057881  0.3717   0.7102    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Multiple R-squared:  0.03328,	Adjusted R-squared:  0.02474 
+F-statistic: 3.897 on 5 and 566 DF,  p-value: 0.001758
+
+Analysis of Variance Table
+
+Response: Effect___AQ
+             Df Sum Sq Mean Sq F value    Pr(>F)
+FO(x1, x2)    2  26.19 13.0956  9.1369 0.0001243
+TWI(x1, x2)   1   1.46  1.4584  1.0175 0.3135355
+PQ(x1, x2)    2   0.28  0.1386  0.0967 0.9078363
+Residuals   566 811.23  1.4333                  
+Lack of fit  17  31.30  1.8411  1.2960 0.1888286
+Pure error  549 779.93  1.4206                  
+
+Stationary point of response surface:
+       x1        x2 
+2.7307510 0.3882882 
+
+Stationary point in original units:
+AQ_sensitivity TC_sensitivity 
+      6.642558       4.403054 
+
+Eigenanalysis:
+eigen() decomposition
+$values
+[1]  0.0330961 -0.0272261
+
+$vectors
+         [,1]       [,2]
+x1 -0.4381270 -0.8989131
+x2  0.8989131 -0.4381270
+
+
+
+[OLS + HC3 Coefficients & Effect Sizes (b / SD_y)]
+        term              term_label estimate ols_se   ols_t  ols_p ci95_low ci95_high hc3_se   hc3_t
+ (Intercept)               Intercept   3.6402 0.0720 50.5825 0.0000   3.4988    3.7815 0.0697 52.1915
+          x1      x1: AQ Sensitivity   0.1039 0.0679  1.5313 0.1263  -0.0294    0.2372 0.0763  1.3617
+          x2      x2: TC Sensitivity   0.1130 0.0747  1.5126 0.1309  -0.0337    0.2598 0.0815  1.3871
+       x1_x2     x1:x2 (Interaction)  -0.0475 0.0643 -0.7390 0.4602  -0.1738    0.0788 0.0875 -0.5429
+       x1_sq x1^2 (AQ Sensitivity^2)  -0.0156 0.0550 -0.2845 0.7761  -0.1237    0.0924 0.0714 -0.2191
+       x2_sq x2^2 (TC Sensitivity^2)   0.0215 0.0579  0.3717 0.7102  -0.0922    0.1352 0.0646  0.3332
+  hc3_p hc3_ci_low hc3_ci_high b_div_sd_y is_quadratic
+ 0.0000     3.5032      3.7772     3.0027        FALSE
+ 0.1738    -0.0460      0.2538     0.0857        FALSE
+ 0.1660    -0.0470      0.2731     0.0932        FALSE
+ 0.5874    -0.2194      0.1244    -0.0392         TRUE
+ 0.8267    -0.1559      0.1246    -0.0129         TRUE
+ 0.7391    -0.1053      0.1484     0.0177         TRUE
+
+[RSA Congruence / Incongruence Parameters (OLS, HC3, & Bootstrap 95% CI)]
+        parameter      formula estimate ols_se   ols_t  ols_p ols_ci_low ols_ci_high hc3_se   hc3_t  hc3_p
+     a1_LOC_slope      b1 + b2   0.2169 0.0700  3.1008 0.0020     0.0795      0.3544 0.0709  3.0603 0.0023
+ a2_LOC_curvature b4 + b5 + b3  -0.0416 0.0499 -0.8338 0.4047    -0.1397      0.0565 0.0526 -0.7912 0.4292
+     a3_LOI_slope      b1 - b2  -0.0091 0.1244 -0.0734 0.9415    -0.2535      0.2353 0.1411 -0.0648 0.9484
+ a4_LOI_curvature b4 + b5 - b3   0.0534 0.1294  0.4125 0.6801    -0.2008      0.3076 0.1771  0.3015 0.7632
+ hc3_ci_low hc3_ci_high boot_ci_low boot_ci_high
+     0.0777      0.3562      0.0753       0.3537
+    -0.1450      0.0617     -0.1447       0.0559
+    -0.2862      0.2680     -0.2760       0.2472
+    -0.2944      0.4012     -0.3234       0.3148
+
+[Stationary Point & Bounded Optimization]
+ surface_type eigenvalue_1 eigenvalue_2 xs_x1_coded xs_x2_coded xs_x1_orig xs_x2_orig yhat_at_xs
+ Saddle point       0.0331      -0.0272      2.7308      0.3883     6.6436      4.403      3.804
+ yhat_xs_ci_low yhat_xs_ci_high xs_inside_bbox xs_inside_hull obs_x1_min_coded obs_x1_max_coded
+         2.9258          4.6822          FALSE          FALSE          -2.6482           1.1649
+ obs_x2_min_coded obs_x2_max_coded bbox_max_x1_orig bbox_max_x2_orig bbox_max_yhat bbox_min_x1_orig
+           -2.948           0.9735           5.0004           4.9999        3.8165           0.9989
+ bbox_min_x2_orig bbox_min_yhat
+           1.0002        2.7381
+  NOTE: Stationary point lies OUTSIDE observed data range (extrapolation warning).
+        Interpret constrained bounding-box optimum rather than stationary point.
+
+[Assumption Diagnostics & Influential Observations]
+   n shapiro_W shapiro_p resid_skewness resid_ex_kurtosis bp_stat bp_df   bp_p dw_stat   dw_p
+ 572    0.9314         0        -0.6407            -0.371 18.7609     5 0.0021  1.9021 0.1191
+ n_outliers_rstud3 n_cooks_gt_4_n max_cooks_d normality_met homoscedastic_met
+                 0             30      0.1413         FALSE             FALSE
+  NOTE: Breusch-Pagan p < .05 -> Prioritize HC3 robust SEs & Bootstrap CIs.
+  NOTE: Shapiro-Wilk p < .05 -> Check Q-Q plot, skewness/kurtosis, & rlm/bootstrap.
+
+[Multicollinearity (VIF)]
+     model_spec  term   vif
+    Linear (FO)    x1 1.588
+    Linear (FO)    x2 1.588
+ Quadratic (SO)    x1 1.836
+ Quadratic (SO)    x2 2.225
+ Quadratic (SO) x1_x2 2.932
+ Quadratic (SO) x1_sq 2.146
+ Quadratic (SO) x2_sq 2.990
+
+[Robust Regression Comparison (MASS::rlm)]
+ rlm_method        term ols_est  ols_p  hc3_p rlm_est rlm_se   rlm_t rlm_p_approx est_diff_pct
+         MM (Intercept)  3.6402 0.0000 0.0000  3.6948 0.0748 49.3663           NA       1.5023
+         MM          x1  0.1039 0.1263 0.1738  0.1468 0.0706  2.0796           NA      41.2438
+         MM          x2  0.1130 0.1309 0.1660  0.1613 0.0777  2.0756           NA      42.7156
+         MM       x1_x2 -0.0475 0.4602 0.5874 -0.0692 0.0669 -1.0348           NA     -45.6343
+         MM       x1_sq -0.0156 0.7761 0.8267  0.0155 0.0572  0.2712           NA     199.1272
+         MM       x2_sq  0.0215 0.7102 0.7391  0.0415 0.0602  0.6887           NA      92.6789
+
+[Ridge Analysis (Steepest Ascent & Descent)]
+              direction dist     x1     x2 x1_orig x2_orig  yhat inside_bbox
+  Steepest Ascent (Max) 0.00  0.000  0.000  3.7780  4.0070 3.640        TRUE
+  Steepest Ascent (Max) 0.25  0.154  0.197  3.9396  4.2079 3.677        TRUE
+  Steepest Ascent (Max) 0.50  0.269  0.422  4.0603  4.4374 3.713        TRUE
+  Steepest Ascent (Max) 0.75  0.328  0.674  4.1222  4.6944 3.748        TRUE
+  Steepest Ascent (Max) 1.00  0.333  0.942  4.1274  4.9678 3.784        TRUE
+  Steepest Ascent (Max) 1.25  0.297  1.214  4.0896  5.2452 3.821       FALSE
+  Steepest Ascent (Max) 1.50  0.234  1.482  4.0235  5.5185 3.862       FALSE
+  Steepest Ascent (Max) 1.75  0.157  1.742  3.9427  5.7837 3.905       FALSE
+  Steepest Ascent (Max) 2.00  0.070  1.997  3.8514  6.0438 3.952       FALSE
+ Steepest Descent (Min) 0.00  0.000  0.000  3.7780  4.0070 3.640        TRUE
+ Steepest Descent (Min) 0.25 -0.180 -0.174  3.5891  3.8295 3.600        TRUE
+ Steepest Descent (Min) 0.50 -0.374 -0.332  3.3855  3.6684 3.558        TRUE
+ Steepest Descent (Min) 0.75 -0.577 -0.478  3.1725  3.5195 3.513        TRUE
+ Steepest Descent (Min) 1.00 -0.787 -0.617  2.9521  3.3777 3.464        TRUE
+ Steepest Descent (Min) 1.25 -1.000 -0.751  2.7286  3.2410 3.412        TRUE
+ Steepest Descent (Min) 1.50 -1.216 -0.880  2.5019  3.1095 3.357        TRUE
+ Steepest Descent (Min) 1.75 -1.433 -1.005  2.2742  2.9820 3.299        TRUE
+ Steepest Descent (Min) 2.00 -1.651 -1.128  2.0454  2.8565 3.237        TRUE
+
+=============================================================================
+SESSION INFO
+=============================================================================
+R version 4.5.2 (2025-10-31)
+Platform: x86_64-pc-linux-gnu
+Running under: Ubuntu 26.04.1 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
+LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C               LC_TIME=en_US.UTF-8       
+ [4] LC_COLLATE=en_US.UTF-8     LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                  LC_ADDRESS=C              
+[10] LC_TELEPHONE=C             LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: Asia/Riyadh
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices datasets  utils     methods   base     
+
+other attached packages:
+ [1] gridExtra_2.3     sandwich_3.1-1    lmtest_0.9-40     zoo_1.8-15        viridis_0.6.5    
+ [6] viridisLite_0.4.3 tidyr_1.3.2       dplyr_1.2.1       ggplot2_4.0.3     rsm_2.10.6       
+
+loaded via a namespace (and not attached):
+  [1] RColorBrewer_1.1-3    rstudioapi_0.18.0     magrittr_2.0.5        TH.data_1.1-5        
+  [5] estimability_1.5.1    SuppDists_1.1-9.9     farver_2.1.2          nloptr_2.2.1         
+  [9] rmarkdown_2.31        ragg_1.5.2            fs_2.1.0              vctrs_0.7.3          
+ [13] minqa_1.2.8           base64enc_0.1-6       htmltools_0.5.9       forcats_1.0.1        
+ [17] haven_2.5.5           cellranger_1.1.0      Formula_1.2-5         htmlwidgets_1.6.4    
+ [21] plyr_1.8.9            emmeans_2.0.3         rootSolve_1.8.2.4     igraph_2.3.1         
+ [25] lifecycle_1.0.5       pkgconfig_2.0.3       Matrix_1.7-4          R6_2.6.1             
+ [29] fastmap_1.2.0         rbibutils_2.4.1       digest_0.6.39         Exact_3.3            
+ [33] OpenMx_2.22.11        fdrtool_1.2.18        colorspace_2.1-2      patchwork_1.3.2      
+ [37] textshaping_1.1.0     Hmisc_5.2-5           semPlot_1.1.8         labeling_0.4.3       
+ [41] httr_1.4.8            abind_1.4-8           compiler_4.5.2        proxy_0.4-29         
+ [45] withr_3.0.2           glasso_1.11           htmlTable_2.5.0       S7_0.2.2             
+ [49] backports_1.5.1       carData_3.0-6         psych_2.6.5           MASS_7.3-65          
+ [53] corpcor_1.6.10        gtools_3.9.5          gld_2.6.8             tools_4.5.2          
+ [57] pbivnorm_0.6.0        foreign_0.8-91        otel_0.2.0            zip_2.3.3            
+ [61] nnet_7.3-20           glue_1.8.1            quadprog_1.5-8        nlme_3.1-168         
+ [65] lisrelToR_0.3         grid_4.5.2            checkmate_2.3.4       cluster_2.1.8.2      
+ [69] reshape2_1.4.5        generics_0.1.4        isoband_0.3.0         gtable_0.3.6         
+ [73] nortest_1.0-4         tzdb_0.5.0            class_7.3-23          data.table_1.18.4    
+ [77] lmom_3.3              hms_1.1.4             car_3.1-5             sem_3.1-16           
+ [81] ggrepel_0.9.8         pillar_1.11.1         stringr_1.6.0         rockchalk_1.8.164    
+ [85] splines_4.5.2         lattice_0.22-9        renv_1.1.7            survival_3.8-6       
+ [89] kutils_1.73           tidyselect_1.2.1      pbapply_1.7-4         knitr_1.51           
+ [93] reformulas_0.4.4      stats4_4.5.2          xfun_0.62             expm_1.0-0           
+ [97] qgraph_1.9.8          factoextra_2.0.0      arm_1.15-3            stringi_1.8.7        
+[101] boot_1.3-32           evaluate_1.0.5        codetools_0.2-20      kSamples_1.2-12      
+[105] mi_1.2                tibble_3.3.1          cli_3.6.6             RcppParallel_5.1.11-2
+[109] rpart_4.1.24          systemfonts_1.3.3     xtable_1.8-8          DescTools_0.99.60    
+[113] Rdpack_2.6.6          lavaan_0.6-21         Rcpp_1.1.1-1.1        readxl_1.5.0         
+[117] coda_0.19-4.1         png_0.1-9             XML_3.99-0.23         parallel_4.5.2       
+[121] readr_2.2.0           jpeg_0.1-11           lme4_2.0-1            mvtnorm_1.3-7        
+[125] scales_1.4.0          e1071_1.7-17          purrr_1.2.2           openxlsx_4.2.8.1     
+[129] rlang_1.2.0           multcomp_1.4-30       mnormt_2.1.2         

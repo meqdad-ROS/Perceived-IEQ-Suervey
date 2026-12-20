@@ -1,0 +1,19 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-13.9156275914844
+"coefficients",2,"Sensitivity",1.25949811577486
+"coefficients",3,"Li_So_Effect",3.59397113762155
+"coefficients",4,"Performance",-0.654673548211561
+"coefficients",5,"Location.of.LeavingEast Europ",10.6760520192873
+"coefficients",6,"Location.of.LeavingGCC",13.5255949706162
+"coefficients",7,"Location.of.LeavingMediterranean",13.6782922232958
+"coefficients",8,"Location.of.LeavingNorth America",11.9172768763747
+"coefficients",9,"Location.of.LeavingOceania",15.9723998722193
+"coefficients",10,"Location.of.LeavingSudan",-0.383563199212516
+"coefficients",11,"Location.of.LeavingSweden",11.9095496385142
+"coefficients",12,"Location.of.LeavingYemen",29.1923336548538
+"coefficients",13,"OccupationHouse Wife",-0.0808851015872272
+"coefficients",14,"OccupationLab-Work",0.842652194456642
+"coefficients",15,"OccupationMore-Movement",0.275187242283662
+"coefficients",16,"Occupationoffice-work",-0.289858156528272
+"coefficients",17,"OccupationOffice-work",0.282264852072306
+"coefficients",18,"Occupationoutdoor-work",1.59837376961248

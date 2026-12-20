@@ -1,0 +1,4 @@
+"item","value"
+"family","binomial"
+"link","logit"
+"dispersion","1"

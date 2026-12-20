@@ -1,0 +1,64 @@
+"Var1","Var2","Freq"
+"Australia","Active-work",-1
+"East Europ","Active-work",-0.293827160493827
+"GCC","Active-work",0.215543412264724
+"Mediterranean","Active-work",-0.328638497652582
+"North America","Active-work",0.412345679012346
+"Oceania","Active-work",-1
+"Sudan","Active-work",-1
+"Sweden","Active-work",-1
+"Yemen","Active-work",-1
+"Australia","House Wife",-1
+"East Europ","House Wife",-1
+"GCC","House Wife",-0.80464480874317
+"Mediterranean","House Wife",2.52464788732394
+"North America","House Wife",-1
+"Oceania","House Wife",-1
+"Sudan","House Wife",-1
+"Sweden","House Wife",-1
+"Yemen","House Wife",-1
+"Australia","Lab-Work",-1
+"East Europ","Lab-Work",-1
+"GCC","Lab-Work",0.116315378610461
+"Mediterranean","Lab-Work",-0.424547283702213
+"North America","Lab-Work",4.44761904761905
+"Oceania","Lab-Work",-1
+"Sudan","Lab-Work",-1
+"Sweden","Lab-Work",-1
+"Yemen","Lab-Work",-1
+"Australia","More-Movement",-1
+"East Europ","More-Movement",-1
+"GCC","More-Movement",0.230583881932791
+"Mediterranean","More-Movement",-0.27048907618942
+"North America","More-Movement",-0.399475065616798
+"Oceania","More-Movement",-1
+"Sudan","More-Movement",3.50393700787402
+"Sweden","More-Movement",-1
+"Yemen","More-Movement",3.50393700787402
+"Australia","office-work",15.8235294117647
+"East Europ","office-work",3.48627450980392
+"GCC","office-work",-0.0347155255544842
+"Mediterranean","office-work",-0.170671085335543
+"North America","office-work",0.12156862745098
+"Oceania","office-work",-1
+"Sudan","office-work",-1
+"Sweden","office-work",-1
+"Yemen","office-work",-1
+"Australia","Office-work",-1
+"East Europ","Office-work",-0.178666666666667
+"GCC","Office-work",-0.0574863387978143
+"Mediterranean","Office-work",0.0287323943661971
+"North America","Office-work",-0.0613333333333334
+"Oceania","Office-work",0.76
+"Sudan","Office-work",-1
+"Sweden","Office-work",0.76
+"Yemen","Office-work",-1
+"Australia","outdoor-work",-1
+"East Europ","outdoor-work",11.7111111111111
+"GCC","outdoor-work",-1
+"Mediterranean","outdoor-work",1.23787167449139
+"North America","outdoor-work",3.23703703703704
+"Oceania","outdoor-work",-1
+"Sudan","outdoor-work",-1
+"Sweden","outdoor-work",-1
+"Yemen","outdoor-work",-1

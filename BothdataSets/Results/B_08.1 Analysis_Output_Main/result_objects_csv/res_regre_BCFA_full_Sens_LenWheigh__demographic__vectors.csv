@@ -1,0 +1,15 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.10594194278849
+"coefficients",2,"Th_AQ_Effect",0.386489593834695
+"coefficients",3,"Li_So_Effect",-0.142839357908824
+"coefficients",4,"Length160 - 170",-0.0335850003003004
+"coefficients",5,"Length170 - 180",-0.0655563376170841
+"coefficients",6,"Length180 - 190",-0.100360414821874
+"coefficients",7,"Lengthmore than 190",-0.15728472364068
+"coefficients",8,"LengthUnder 150",-0.17274664923975
+"coefficients",9,"Weight>=131 kg",-0.22446287931335
+"coefficients",10,"Weight101-115 kg",-0.142271832044748
+"coefficients",11,"Weight116-130 kg",0.178171473041124
+"coefficients",12,"Weight56-70 kg",-0.100471511151081
+"coefficients",13,"Weight71-85 kg",-0.0770648412988048
+"coefficients",14,"Weight86-100 kg",-0.00021667934466041

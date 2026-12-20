@@ -1,0 +1,12 @@
+"term","Df","logLik","AIC","LRT","Pr(>Chi)"
+"<none>",,-420.656882168838,901.313764337677,,
+"KNOW",,,,,
+"gender",,,,,
+"age_model",,,,,
+"occupation_model",,,,,
+"region_model",,,,,
+"language",,,,,
+"tenure_model",,,,,
+"adjust_model",,,,,
+"health_model",,,,,
+"trained",,,,,

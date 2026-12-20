@@ -1,0 +1,100 @@
+Data file: ../SecondDataSet/Source_DataSets_/SecondDataSetFull.csv 
+Rows: 219  Columns: 41 
+
+Qualitative columns used: 7 
+Numeric columns used : 22 
+   Do_cultur_personal_preferences_affect_your_comfort, Sensitive_to_air_quality_changes, Sensitive_to_thermal_condition_changes, Sensitive_to_noise_sound_changes, Sensitive_to_light_level_changes, Work_effectively_if_only_air_quality_is_not.optimal, Work_effectively_if_only_thermal_comfort_is_not.optimal, Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences, Work_Effective_even_if_noise_sound_isnt_ideal, How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor, When_thermal_lighting_discomfort_combined_how_does_this_impact_work, Performance_decrease_if_lighting_not_in_comfort_range, Performance_decrease_if_thermal_conditions_not_in_comfort_range, Performance_decrease_if_air_quality_is_poor, Performance_decrease_if_excessive_noise_or_complete_silence, Do_air_quality_changes_directly_impact_productivity, Do_thermal_changes_directly_impact_productivity, Do_noise_changes_directly_impact_productivity, Do_lighting_changes_directly_impact_productivity, IEQ_improvement_boosts_performance, Informed_about_IEQ_parameters, If_yes_how_much_does_it_affect_work 
+
+                                                                          variable
+                                Do_cultur_personal_preferences_affect_your_comfort
+                                                  Sensitive_to_air_quality_changes
+                                            Sensitive_to_thermal_condition_changes
+                                                  Sensitive_to_noise_sound_changes
+                                                  Sensitive_to_light_level_changes
+                               Work_effectively_if_only_air_quality_is_not.optimal
+                           Work_effectively_if_only_thermal_comfort_is_not.optimal
+ Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences
+                                     Work_Effective_even_if_noise_sound_isnt_ideal
+           How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor
+               When_thermal_lighting_discomfort_combined_how_does_this_impact_work
+                             Performance_decrease_if_lighting_not_in_comfort_range
+                   Performance_decrease_if_thermal_conditions_not_in_comfort_range
+                                       Performance_decrease_if_air_quality_is_poor
+                       Performance_decrease_if_excessive_noise_or_complete_silence
+                               Do_air_quality_changes_directly_impact_productivity
+                                   Do_thermal_changes_directly_impact_productivity
+                                     Do_noise_changes_directly_impact_productivity
+                                  Do_lighting_changes_directly_impact_productivity
+                                                IEQ_improvement_boosts_performance
+                                                     Informed_about_IEQ_parameters
+                                               If_yes_how_much_does_it_affect_work
+   n mean    sd median q1 q3 min max
+ 216 3.76 1.207      4  3  5   1   5
+ 219 3.70 1.088      4  3  5   1   5
+ 219 3.85 1.125      4  3  5   1   5
+ 219 3.82 1.143      4  3  5   1   5
+ 219 3.74 1.059      4  3  5   1   5
+ 219 3.13 1.284      3  2  4   1   5
+ 219 2.99 1.343      3  2  4   1   5
+ 219 3.05 1.282      3  2  4   1   5
+ 219 3.00 1.353      3  2  4   1   5
+ 219 3.73 1.086      4  3  5   1   5
+ 219 3.90 1.082      4  3  5   1   5
+ 219 3.39 1.010      3  3  4   1   5
+ 219 3.76 0.995      4  3  5   1   5
+ 219 3.68 1.048      4  3  4   1   5
+ 219 3.70 1.027      4  3  5   1   5
+ 217 3.87 1.007      4  3  5   1   5
+ 219 3.98 1.045      4  3  5   1   5
+ 219 3.81 1.066      4  3  5   1   5
+ 219 3.73 1.069      4  3  5   1   5
+ 214 4.40 0.886      5  4  5   1   5
+ 217 3.60 1.143      4  3  4   1   5
+ 219 3.47 1.118      4  3  4   1   5
+
+Frequency table: Gender 
+
+Female   Male 
+    67    152 
+
+Frequency table: height 
+
+    150 - 160     160 - 170     170 - 180     180 - 190 more than 190 
+           38            56            84            39             1 
+    Under 150 
+            1 
+
+Frequency table: Age 
+
+ 18 - 30  30 - 45  45 - 60 Above 60 
+      53      102       55        9 
+
+Frequency table: Weight 
+
+   <=55 kg   >=131 kg 101-115 kg   56-70 kg   71-85 kg  86-100 kg 
+        18          3         30         59         48         61 
+
+Frequency table: How_long_in_this_role_environment 
+
+                          1-3 years         3-5 years  Less than 1 year 
+                5                46                45                17 
+More than 5 years 
+              106 
+
+Frequency table: Typical_daily_work_schedule 
+
+                        4 - 6 hours       6 - 8 hours Less than 4 hours 
+                2                38               112                 5 
+More than 8 hours 
+               62 
+
+Frequency table: Does_your_work_involve_high_cognitive_load 
+
+                               No, my work is mostly physical 
+                             3                              6 
+ No, my work is mostly routine                   Yes, heavily 
+                            25                             93 
+               Yes, moderately 
+                            92 
+
+Analysis completed. Results saved to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/All-Dataandother R code/result/Discriptive_grouped 

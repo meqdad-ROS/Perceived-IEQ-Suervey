@@ -1,0 +1,184 @@
+Run started: 2026-12-20 16:26:01.335999 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 21 cols
+
+Resolved columns:
+   AQ.sensitivity  ->  AQ.sensitivity 
+   TC.sensitivity  ->  TC.sensitivity 
+   SQ.sensitivity  ->  SQ.sensitivity 
+   LQ.sensitivity  ->  LQ.sensitivity 
+   Performance.under.AQ  ->  Performance.under.AQ 
+   Performance.under.TC  ->  Performance.under.TC 
+   Performance.under.LQ  ->  Performance.under.LQ 
+   Performance.under.SQ  ->  Performance.under.SQ 
+   Effect...AQ  ->  Effect...AQ 
+   Effect...TC  ->  Effect...TC 
+   Effect...LQ  ->  Effect...LQ 
+   Effect...SQ  ->  Effect...SQ 
+Rows loaded: 572 | Complete rows on CFA items: 572 
+
+Converged: TRUE 
+
+=== CFA Summary ===
+lavaan 0.6-21 ended normally after 34 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        30
+
+  Number of observations                           572
+
+Model Test User Model:
+                                                      
+  Test statistic                               326.783
+  Degrees of freedom                                48
+  P-value (Chi-square)                           0.000
+
+Model Test Baseline Model:
+
+  Test statistic                              2292.995
+  Degrees of freedom                                66
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.875
+  Tucker-Lewis Index (TLI)                       0.828
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)              -9875.755
+  Loglikelihood unrestricted model (H1)      -9712.364
+                                                      
+  Akaike (AIC)                               19811.511
+  Bayesian (BIC)                             19941.985
+  Sample-size adjusted Bayesian (SABIC)      19846.748
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.101
+  90 Percent confidence interval - lower         0.091
+  90 Percent confidence interval - upper         0.111
+  P-value H_0: RMSEA <= 0.050                    0.000
+  P-value H_0: RMSEA >= 0.080                    1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.052
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Expected
+  Information saturated (h1) model          Structured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  MR3 =~                                                                
+    AQ.sensitivity    1.000                               0.724    0.690
+    TC.sensitivity    1.071    0.073   14.611    0.000    0.775    0.761
+    SQ.sensitivity    1.029    0.073   14.060    0.000    0.745    0.715
+    LQ.sensitivity    1.019    0.073   13.911    0.000    0.738    0.705
+  MR2 =~                                                                
+    Prfrmnc.ndr.AQ    1.000                               0.892    0.703
+    Prfrmnc.ndr.TC    1.168    0.083   14.061    0.000    1.042    0.756
+    Prfrmnc.ndr.LQ    0.828    0.066   12.503    0.000    0.738    0.630
+    Prfrmnc.ndr.SQ    0.959    0.073   13.120    0.000    0.855    0.670
+  MR1 =~                                                                
+    Effect...AQ       1.000                               0.917    0.757
+    Effect...TC       1.023    0.079   12.985    0.000    0.938    0.749
+  MR4 =~                                                                
+    Effect...LQ       1.000                               0.794    0.658
+    Effect...SQ       1.249    0.118   10.577    0.000    0.992    0.780
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  MR2 ~~                                                                
+    MR4              -0.114    0.041   -2.783    0.005   -0.161   -0.161
+  MR3 ~~                                                                
+    MR2              -0.006    0.034   -0.168    0.867   -0.009   -0.009
+  MR2 ~~                                                                
+    MR1              -0.272    0.049   -5.522    0.000   -0.333   -0.333
+  MR3 ~~                                                                
+    MR4               0.117    0.034    3.497    0.000    0.204    0.204
+  MR1 ~~                                                                
+    MR4               0.527    0.062    8.524    0.000    0.725    0.725
+  MR3 ~~                                                                
+    MR1               0.199    0.039    5.107    0.000    0.300    0.300
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .AQ.sensitivity    0.575    0.043   13.264    0.000    0.575    0.523
+   .TC.sensitivity    0.438    0.038   11.366    0.000    0.438    0.421
+   .SQ.sensitivity    0.530    0.042   12.689    0.000    0.530    0.488
+   .LQ.sensitivity    0.551    0.043   12.941    0.000    0.551    0.503
+   .Prfrmnc.ndr.AQ    0.812    0.065   12.397    0.000    0.812    0.505
+   .Prfrmnc.ndr.TC    0.814    0.075   10.787    0.000    0.814    0.428
+   .Prfrmnc.ndr.LQ    0.828    0.059   13.932    0.000    0.828    0.603
+   .Prfrmnc.ndr.SQ    0.897    0.068   13.187    0.000    0.897    0.551
+   .Effect...AQ       0.626    0.066    9.439    0.000    0.626    0.427
+   .Effect...TC       0.689    0.071    9.777    0.000    0.689    0.439
+   .Effect...LQ       0.825    0.072   11.490    0.000    0.825    0.567
+   .Effect...SQ       0.632    0.090    6.995    0.000    0.632    0.391
+    MR3               0.524    0.062    8.507    0.000    1.000    1.000
+    MR2               0.795    0.093    8.522    0.000    1.000    1.000
+    MR1               0.841    0.096    8.778    0.000    1.000    1.000
+    MR4               0.630    0.088    7.133    0.000    1.000    1.000
+
+
+=== Parameter Estimates (Standardized) ===
+                    lhs op                  rhs    est    se      z pvalue ci.lower ci.upper std.lv std.all
+1                   MR3 =~       AQ.sensitivity  1.000 0.000     NA     NA    1.000    1.000  0.724   0.690
+2                   MR3 =~       TC.sensitivity  1.071 0.073 14.611  0.000    0.927    1.215  0.775   0.761
+3                   MR3 =~       SQ.sensitivity  1.029 0.073 14.060  0.000    0.886    1.173  0.745   0.715
+4                   MR3 =~       LQ.sensitivity  1.019 0.073 13.911  0.000    0.876    1.163  0.738   0.705
+5                   MR2 =~ Performance.under.AQ  1.000 0.000     NA     NA    1.000    1.000  0.892   0.703
+6                   MR2 =~ Performance.under.TC  1.168 0.083 14.061  0.000    1.005    1.331  1.042   0.756
+7                   MR2 =~ Performance.under.LQ  0.828 0.066 12.503  0.000    0.698    0.958  0.738   0.630
+8                   MR2 =~ Performance.under.SQ  0.959 0.073 13.120  0.000    0.816    1.102  0.855   0.670
+9                   MR1 =~          Effect...AQ  1.000 0.000     NA     NA    1.000    1.000  0.917   0.757
+10                  MR1 =~          Effect...TC  1.023 0.079 12.985  0.000    0.868    1.177  0.938   0.749
+11                  MR4 =~          Effect...LQ  1.000 0.000     NA     NA    1.000    1.000  0.794   0.658
+12                  MR4 =~          Effect...SQ  1.249 0.118 10.577  0.000    1.018    1.481  0.992   0.780
+13                  MR2 ~~                  MR4 -0.114 0.041 -2.783  0.005   -0.195   -0.034 -0.161  -0.161
+14                  MR3 ~~                  MR2 -0.006 0.034 -0.168  0.867   -0.072    0.060 -0.009  -0.009
+15                  MR2 ~~                  MR1 -0.272 0.049 -5.522  0.000   -0.369   -0.175 -0.333  -0.333
+16                  MR3 ~~                  MR4  0.117 0.034  3.497  0.000    0.052    0.183  0.204   0.204
+17                  MR1 ~~                  MR4  0.527 0.062  8.524  0.000    0.406    0.649  0.725   0.725
+18                  MR3 ~~                  MR1  0.199 0.039  5.107  0.000    0.123    0.276  0.300   0.300
+19       AQ.sensitivity ~~       AQ.sensitivity  0.575 0.043 13.264  0.000    0.490    0.660  0.575   0.523
+20       TC.sensitivity ~~       TC.sensitivity  0.438 0.038 11.366  0.000    0.362    0.513  0.438   0.421
+21       SQ.sensitivity ~~       SQ.sensitivity  0.530 0.042 12.689  0.000    0.448    0.611  0.530   0.488
+22       LQ.sensitivity ~~       LQ.sensitivity  0.551 0.043 12.941  0.000    0.468    0.634  0.551   0.503
+23 Performance.under.AQ ~~ Performance.under.AQ  0.812 0.065 12.397  0.000    0.683    0.940  0.812   0.505
+24 Performance.under.TC ~~ Performance.under.TC  0.814 0.075 10.787  0.000    0.666    0.962  0.814   0.428
+25 Performance.under.LQ ~~ Performance.under.LQ  0.828 0.059 13.932  0.000    0.712    0.945  0.828   0.603
+26 Performance.under.SQ ~~ Performance.under.SQ  0.897 0.068 13.187  0.000    0.764    1.030  0.897   0.551
+27          Effect...AQ ~~          Effect...AQ  0.626 0.066  9.439  0.000    0.496    0.756  0.626   0.427
+28          Effect...TC ~~          Effect...TC  0.689 0.071  9.777  0.000    0.551    0.828  0.689   0.439
+29          Effect...LQ ~~          Effect...LQ  0.825 0.072 11.490  0.000    0.684    0.966  0.825   0.567
+30          Effect...SQ ~~          Effect...SQ  0.632 0.090  6.995  0.000    0.455    0.809  0.632   0.391
+31                  MR3 ~~                  MR3  0.524 0.062  8.507  0.000    0.403    0.645  1.000   1.000
+32                  MR2 ~~                  MR2  0.795 0.093  8.522  0.000    0.612    0.978  1.000   1.000
+33                  MR1 ~~                  MR1  0.841 0.096  8.778  0.000    0.653    1.029  1.000   1.000
+34                  MR4 ~~                  MR4  0.630 0.088  7.133  0.000    0.457    0.803  1.000   1.000
+
+=== Key Fit Measures ===
+          Measure          Value
+1            npar    30.00000000
+3           chisq   326.78265610
+4              df    48.00000000
+5          pvalue     0.00000000
+9             cfi     0.87481667
+10            tli     0.82787293
+19            aic 19811.51054149
+20            bic 19941.98471123
+23          rmsea     0.10076605
+24 rmsea.ci.lower     0.09057495
+25 rmsea.ci.upper     0.11125157
+33           srmr     0.05178035
+
+Factor scores exported: 572 rows x 4 columns.
+
+Run finished: 2026-12-20 16:26:12.394354 

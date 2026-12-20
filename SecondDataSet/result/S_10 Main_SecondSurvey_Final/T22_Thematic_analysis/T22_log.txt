@@ -1,0 +1,21 @@
+Continuous variables: productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+Ordinal variables   : Do_cultur_personal_preferences_affect_your_comfort, Sensitive_to_air_quality_changes, Sensitive_to_thermal_condition_changes, Sensitive_to_noise_sound_changes, Sensitive_to_light_level_changes, Work_effectively_if_only_air_quality_is_not_optimal, Work_effectively_if_only_thermal_comfort_is_not_optimal, Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences, Work_Effective_even_if_noise_sound_isnt_ideal, How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor, When_thermal_lighting_discomfort_combined_how_does_this_impact_work, Performance_decrease_if_lighting_not_in_comfort_range, Performance_decrease_if_thermal_conditions_not_in_comfort_range, Performance_decrease_if_air_quality_is_poor, Performance_decrease_if_excessive_noise_or_complete_silence, Do_air_quality_changes_directly_impact_productivity, Do_thermal_changes_directly_impact_productivity, Do_noise_changes_directly_impact_productivity, Do_lighting_changes_directly_impact_productivity, IEQ_improvement_boosts_performance, Informed_about_IEQ_parameters, If_yes_how_much_does_it_affect_work 
+
+T22 Thematic analysis - SUMMARY
+===============================
+ Dataset    What_It_Tests                                                                                           N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric                      Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                    Significant_Means                                                   
+ Continuous Suitability for factor analysis (Bartlett) and agreement between EFA themes and variable clusters (ARI)     1          1             NA                   100               NA                   Adjusted Rand Index (EFA vs clustering) 0                 0              NA                      1 theme(s), NA% cumulative variance, KMO = 0.58 (Miserable), EFA-cluster agreement 100% (ARI 0.00)  Bartlett's test of sphericity rejects an identity correlation matrix
+ Ranked     Suitability for factor analysis (Bartlett) and agreement between EFA themes and variable clusters (ARI)     1          1             NA                   100               NA                   Adjusted Rand Index (EFA vs clustering) 0.8972            0.8972         NA                      5 theme(s), 66% cumulative variance, KMO = 0.80 (Meritorious), EFA-cluster agreement 95% (ARI 0.90) Bartlett's test of sphericity rejects an identity correlation matrix
+
+Headline metrics
+================
+ Metric                         Value                                                                                                                                       
+ Continuous variables           6                                                                                                                                           
+ Ordinal variables              22                                                                                                                                          
+ Datasets analysed successfully Continuous + Ranked                                                                                                                         
+ Note                           Themes are exploratory; cross-validation (ARI) shows how stable the EFA grouping is against an independent clustering of the same variables.
+
+Figure pages written: 7 
+
+---- FIGURE ERRORS ----
+  k must be between 2 and 5

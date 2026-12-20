@@ -1,0 +1,9 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-0.124720974978813
+"coefficients",2,"FO(Th_AQ_Effect, Li_So_Effect)Th_AQ_Effect",0.48601985978171
+"coefficients",3,"FO(Th_AQ_Effect, Li_So_Effect)Li_So_Effect",-0.155816782886012
+"coefficients",4,"TWI(Th_AQ_Effect, Li_So_Effect)",-0.117365517437012
+"coefficients",5,"PQ(Th_AQ_Effect, Li_So_Effect)Th_AQ_Effect^2",0.207325024983931
+"coefficients",6,"PQ(Th_AQ_Effect, Li_So_Effect)Li_So_Effect^2",0.0948419631062566
+"stationary_point",1,"Th_AQ_Effect",-1.13910544419759
+"stationary_point",2,"Li_So_Effect",0.116641844431542

@@ -1,0 +1,174 @@
+Run started: 2026-12-20 16:02:48.206662 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 21 cols
+Numeric rows after complete-case filtering: 572 
+Numeric columns used: 13 
+
+=== Overall Dataset Summary (raw data) ===
+  Timestamp          Language.         Location.of.Leaving  Occupation            age           
+ Length:572         Length:572         Length:572          Length:572         Length:572        
+ Class :character   Class :character   Class :character    Class :character   Class :character  
+ Mode  :character   Mode  :character   Mode  :character    Mode  :character   Mode  :character  
+                                                                                                
+                                                                                                
+                                                                                                
+    Length             Weight             Gender          AQ.sensitivity  TC.sensitivity  SQ.sensitivity
+ Length:572         Length:572         Length:572         Min.   :1.000   Min.   :1.000   Min.   :1.00  
+ Class :character   Class :character   Class :character   1st Qu.:3.000   1st Qu.:3.000   1st Qu.:3.00  
+ Mode  :character   Mode  :character   Mode  :character   Median :4.000   Median :4.000   Median :4.00  
+                                                          Mean   :3.778   Mean   :4.007   Mean   :4.03  
+                                                          3rd Qu.:5.000   3rd Qu.:5.000   3rd Qu.:5.00  
+                                                          Max.   :5.000   Max.   :5.000   Max.   :5.00  
+ LQ.sensitivity  Performance.under.AQ Performance.under.TC Performance.under.LQ Performance.under.SQ
+ Min.   :1.000   Min.   :1.000        Min.   :1.000        Min.   :1.000        Min.   :1.000       
+ 1st Qu.:3.000   1st Qu.:2.000        1st Qu.:2.000        1st Qu.:2.000        1st Qu.:2.000       
+ Median :4.000   Median :3.000        Median :3.000        Median :3.000        Median :3.000       
+ Mean   :3.911   Mean   :2.998        Mean   :2.792        Mean   :2.937        Mean   :2.892       
+ 3rd Qu.:5.000   3rd Qu.:4.000        3rd Qu.:4.000        3rd Qu.:4.000        3rd Qu.:4.000       
+ Max.   :5.000   Max.   :5.000        Max.   :5.000        Max.   :5.000        Max.   :5.000       
+  Effect...LQ     Effect...SQ     Effect...AQ     Effect...TC    Other.AQ...conditions
+ Min.   :1.000   Min.   :1.000   Min.   :1.000   Min.   :1.000   Min.   :1.000        
+ 1st Qu.:2.000   1st Qu.:2.000   1st Qu.:3.000   1st Qu.:3.000   1st Qu.:3.000        
+ Median :3.000   Median :3.000   Median :4.000   Median :4.000   Median :4.000        
+ Mean   :3.149   Mean   :3.362   Mean   :3.617   Mean   :3.552   Mean   :3.635        
+ 3rd Qu.:4.000   3rd Qu.:4.000   3rd Qu.:5.000   3rd Qu.:5.000   3rd Qu.:4.000        
+ Max.   :5.000   Max.   :5.000   Max.   :5.000   Max.   :5.000   Max.   :5.000        
+
+=== Detailed Numeric Descriptive Statistics (psych::describe) ===
+                Variable vars   n     mean       sd median  trimmed    mad min max range        skew
+1         AQ.sensitivity    1 572 3.777972 1.049395      4 3.884279 1.4826   1   5     4 -0.61103364
+2         TC.sensitivity    2 572 4.006993 1.019917      4 4.157205 1.4826   1   5     4 -0.92353776
+3         SQ.sensitivity    3 572 4.029720 1.042440      4 4.187773 1.4826   1   5     4 -0.93885065
+4         LQ.sensitivity    4 572 3.910839 1.047433      4 4.043668 1.4826   1   5     4 -0.74397882
+5   Performance.under.AQ    5 572 2.998252 1.268643      3 2.997817 1.4826   1   5     4 -0.06351457
+6   Performance.under.TC    6 572 2.791958 1.379258      3 2.740175 1.4826   1   5     4  0.13199528
+7   Performance.under.LQ    7 572 2.937063 1.173059      3 2.936681 1.4826   1   5     4 -0.09260209
+8   Performance.under.SQ    8 572 2.891608 1.277092      3 2.864629 1.4826   1   5     4  0.07684757
+9            Effect...LQ    9 572 3.148601 1.207369      3 3.185590 1.4826   1   5     4 -0.21450562
+10           Effect...SQ   10 572 3.361888 1.272152      3 3.451965 1.4826   1   5     4 -0.33232556
+11           Effect...AQ   11 572 3.617133 1.212278      4 3.733624 1.4826   1   5     4 -0.56821182
+12           Effect...TC   12 572 3.552448 1.253665      4 3.681223 1.4826   1   5     4 -0.59251187
+13 Other.AQ...conditions   13 572 3.634615 1.214791      4 3.792576 1.4826   1   5     4 -0.97856716
+     kurtosis         se
+1  -0.2279117 0.04387742
+2   0.2337053 0.04264488
+3   0.1712153 0.04358660
+4  -0.1318957 0.04379536
+5  -0.9951995 0.05304461
+6  -1.2277124 0.05766966
+7  -0.8360668 0.04904805
+8  -1.0204504 0.05339788
+9  -0.8685347 0.05048262
+10 -0.9243725 0.05319133
+11 -0.6057305 0.05068790
+12 -0.6481345 0.05241836
+13  0.1045651 0.05079297
+
+=== Custom Numeric Summary Table ===
+                                   Variable   N     Mean       SD Variance Median Q1 Q3 IQR Min Max
+AQ.sensitivity               AQ.sensitivity 572 3.777972 1.049395 1.101230      4  3  5   2   1   5
+TC.sensitivity               TC.sensitivity 572 4.006993 1.019917 1.040231      4  3  5   2   1   5
+SQ.sensitivity               SQ.sensitivity 572 4.029720 1.042440 1.086681      4  3  5   2   1   5
+LQ.sensitivity               LQ.sensitivity 572 3.910839 1.047433 1.097115      4  3  5   2   1   5
+Performance.under.AQ   Performance.under.AQ 572 2.998252 1.268643 1.609454      3  2  4   2   1   5
+Performance.under.TC   Performance.under.TC 572 2.791958 1.379258 1.902352      3  2  4   2   1   5
+Performance.under.LQ   Performance.under.LQ 572 2.937063 1.173059 1.376067      3  2  4   2   1   5
+Performance.under.SQ   Performance.under.SQ 572 2.891608 1.277092 1.630963      3  2  4   2   1   5
+Effect...LQ                     Effect...LQ 572 3.148601 1.207369 1.457739      3  2  4   2   1   5
+Effect...SQ                     Effect...SQ 572 3.361888 1.272152 1.618370      3  2  4   2   1   5
+Effect...AQ                     Effect...AQ 572 3.617133 1.212278 1.469618      4  3  5   2   1   5
+Effect...TC                     Effect...TC 572 3.552448 1.253665 1.571675      4  3  5   2   1   5
+Other.AQ...conditions Other.AQ...conditions 572 3.634615 1.214791 1.475717      4  3  4   1   1   5
+                         Skewness   Kurtosis
+AQ.sensitivity        -0.61103364 -0.2279117
+TC.sensitivity        -0.92353776  0.2337053
+SQ.sensitivity        -0.93885065  0.1712153
+LQ.sensitivity        -0.74397882 -0.1318957
+Performance.under.AQ  -0.06351457 -0.9951995
+Performance.under.TC   0.13199528 -1.2277124
+Performance.under.LQ  -0.09260209 -0.8360668
+Performance.under.SQ   0.07684757 -1.0204504
+Effect...LQ           -0.21450562 -0.8685347
+Effect...SQ           -0.33232556 -0.9243725
+Effect...AQ           -0.56821182 -0.6057305
+Effect...TC           -0.59251187 -0.6481345
+Other.AQ...conditions -0.97856716  0.1045651
+
+--- Qualitative Variable: Language. ---
+vec
+ Arabic English 
+    468     104 
+
+Proportions:
+vec
+ Arabic English 
+ 0.8182  0.1818 
+
+--- Qualitative Variable: Location.of.Leaving ---
+vec
+    Australia    East Europ           GCC Mediterranean North America       Oceania         Sudan 
+            1            15           366           142            15            12             1 
+       Sweden         Yemen 
+           19             1 
+
+Proportions:
+vec
+    Australia    East Europ           GCC Mediterranean North America       Oceania         Sudan 
+       0.0017        0.0262        0.6399        0.2483        0.0262        0.0210        0.0017 
+       Sweden         Yemen 
+       0.0332        0.0017 
+
+--- Qualitative Variable: Occupation ---
+vec
+  Active-work    House Wife      Lab-Work More-Movement   office-work   Office-work  outdoor-work 
+           54            16             7           127            34           325             9 
+
+Proportions:
+vec
+  Active-work    House Wife      Lab-Work More-Movement   office-work   Office-work  outdoor-work 
+       0.0944        0.0280        0.0122        0.2220        0.0594        0.5682        0.0157 
+
+--- Qualitative Variable: age ---
+vec
+ 18 - 30  30 - 45  45 - 60 Above 60 
+     119      285      150       18 
+
+Proportions:
+vec
+ 18 - 30  30 - 45  45 - 60 Above 60 
+  0.2080   0.4983   0.2622   0.0315 
+
+--- Qualitative Variable: Length ---
+vec
+    150 - 160     160 - 170     170 - 180     180 - 190 more than 190     Under 150 
+          134           170           190            67             5             6 
+
+Proportions:
+vec
+    150 - 160     160 - 170     170 - 180     180 - 190 more than 190     Under 150 
+       0.2343        0.2972        0.3322        0.1171        0.0087        0.0105 
+
+--- Qualitative Variable: Weight ---
+vec
+   <=55 kg   >=131 kg 101-115 kg 116-130 kg   56-70 kg   71-85 kg  86-100 kg 
+        51          9         45         15        144        177        131 
+
+Proportions:
+vec
+   <=55 kg   >=131 kg 101-115 kg 116-130 kg   56-70 kg   71-85 kg  86-100 kg 
+    0.0892     0.0157     0.0787     0.0262     0.2517     0.3094     0.2290 
+
+--- Qualitative Variable: Gender ---
+vec
+Female   Male 
+   224    348 
+
+Proportions:
+vec
+Female   Male 
+0.3916 0.6084 
+
+=== Combined Qualitative Frequencies Written ===
+
+Run finished: 2026-12-20 16:03:15.975268 

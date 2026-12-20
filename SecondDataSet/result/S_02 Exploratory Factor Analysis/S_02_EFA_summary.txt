@@ -1,0 +1,645 @@
+=== S_02 Exploratory Factor Analysis ===
+Run timestamp: 2026-12-19 22:11:11 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+
+Raw data loaded: 212 rows x 39 cols                                                                       
+Column names:
+ [1] "Language"                                                                        
+ [2] "Gender"                                                                          
+ [3] "height"                                                                          
+ [4] "Age"                                                                             
+ [5] "Weight"                                                                          
+ [6] "How_long_in_this_role_environment"                                               
+ [7] "Typical_daily_work_schedule"                                                     
+ [8] "Does_your_work_involve_high_cognitive_load"                                      
+ [9] "Do_cultur_personal_preferences_affect_your_comfort"                              
+[10] "Sensitive_to_air_quality_changes"                                                
+[11] "Sensitive_to_thermal_condition_changes"                                          
+[12] "Sensitive_to_noise_sound_changes"                                                
+[13] "Sensitive_to_light_level_changes"                                                
+[14] "Actively_adjust_environment_during_IEQ_fluctuations"                             
+[15] "More_sensitive_to_IEQ_changes_due_to_health_conditions"                          
+[16] "How_quickly_notice_IEQ_parameter_change"                                         
+[17] "Work_effectively_if_only_air_quality_is_not_optimal"                             
+[18] "Work_effectively_if_only_thermal_comfort_is_not_optimal"                         
+[19] "Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences"
+[20] "Work_Effective_even_if_noise_sound_isnt_ideal"                                   
+[21] "Typical_response_to_IEQ_discomfort"                                              
+[22] "Ever_requested_workplace_modifications"                                          
+[23] "How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor"         
+[24] "When_thermal_lighting_discomfort_combined_how_does_this_impact_work"             
+[25] "Performance_decrease_if_lighting_not_in_comfort_range"                           
+[26] "Performance_decrease_if_thermal_conditions_not_in_comfort_range"                 
+[27] "Performance_decrease_if_air_quality_is_poor"                                     
+[28] "Performance_decrease_if_excessive_noise_or_complete_silence"                     
+[29] "Do_air_quality_changes_directly_impact_productivity"                             
+[30] "Do_thermal_changes_directly_impact_productivity"                                 
+[31] "Do_noise_changes_directly_impact_productivity"                                   
+[32] "Do_lighting_changes_directly_impact_productivity"                                
+[33] "Headache_sleepy_at_work_enough_sleep_due_to_light_air"                           
+[34] "IEQ_improvement_boosts_performance"                                              
+[35] "Informed_about_IEQ_parameters"                                                   
+[36] "IEQ_training_receivedWilling_to_join_IEQ_programs"                               
+[37] "If_yes_how_much_does_it_affect_work"                                             
+[38] "Country"                                                                         
+[39] "profession"                                                                      
+
+Numeric item indices (validated): 10, 11, 12, 13, 14, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 38 
+Categorical item indices (validated): 2, 3, 4, 5, 6, 7, 8, 9, 15, 16, 17, 22, 23, 34, 37 
+
+NA counts per numeric column:
+                                                Sensitive_to_air_quality_changes 
+                                                                               0 
+                                          Sensitive_to_thermal_condition_changes 
+                                                                               0 
+                                                Sensitive_to_noise_sound_changes 
+                                                                               0 
+                                                Sensitive_to_light_level_changes 
+                                                                               0 
+                             Actively_adjust_environment_during_IEQ_fluctuations 
+                                                                               0 
+                         Work_effectively_if_only_thermal_comfort_is_not_optimal 
+                                                                               0 
+Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences 
+                                                                               0 
+                                   Work_Effective_even_if_noise_sound_isnt_ideal 
+                                                                               0 
+                                              Typical_response_to_IEQ_discomfort 
+                                                                             212 
+             When_thermal_lighting_discomfort_combined_how_does_this_impact_work 
+                                                                               0 
+                           Performance_decrease_if_lighting_not_in_comfort_range 
+                                                                               0 
+                 Performance_decrease_if_thermal_conditions_not_in_comfort_range 
+                                                                               0 
+                                     Performance_decrease_if_air_quality_is_poor 
+                                                                               0 
+                     Performance_decrease_if_excessive_noise_or_complete_silence 
+                                                                               0 
+                             Do_air_quality_changes_directly_impact_productivity 
+                                                                               0 
+                                 Do_thermal_changes_directly_impact_productivity 
+                                                                               0 
+                                   Do_noise_changes_directly_impact_productivity 
+                                                                               0 
+                                Do_lighting_changes_directly_impact_productivity 
+                                                                               0 
+                           Headache_sleepy_at_work_enough_sleep_due_to_light_air 
+                                                                             212 
+                                                   Informed_about_IEQ_parameters 
+                                                                               0 
+                               IEQ_training_receivedWilling_to_join_IEQ_programs 
+                                                                             212 
+                                                                         Country 
+                                                                             212 
+
+WARNING: dropping all-NA columns: Typical_response_to_IEQ_discomfort, Headache_sleepy_at_work_enough_sleep_due_to_light_air, IEQ_training_receivedWilling_to_join_IEQ_programs, Country 
+
+EFA complete cases: 212 | Variables: 18 
+Variables used:
+ [1] "Sensitive_to_air_quality_changes"                                                
+ [2] "Sensitive_to_thermal_condition_changes"                                          
+ [3] "Sensitive_to_noise_sound_changes"                                                
+ [4] "Sensitive_to_light_level_changes"                                                
+ [5] "Actively_adjust_environment_during_IEQ_fluctuations"                             
+ [6] "Work_effectively_if_only_thermal_comfort_is_not_optimal"                         
+ [7] "Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences"
+ [8] "Work_Effective_even_if_noise_sound_isnt_ideal"                                   
+ [9] "When_thermal_lighting_discomfort_combined_how_does_this_impact_work"             
+[10] "Performance_decrease_if_lighting_not_in_comfort_range"                           
+[11] "Performance_decrease_if_thermal_conditions_not_in_comfort_range"                 
+[12] "Performance_decrease_if_air_quality_is_poor"                                     
+[13] "Performance_decrease_if_excessive_noise_or_complete_silence"                     
+[14] "Do_air_quality_changes_directly_impact_productivity"                             
+[15] "Do_thermal_changes_directly_impact_productivity"                                 
+[16] "Do_noise_changes_directly_impact_productivity"                                   
+[17] "Do_lighting_changes_directly_impact_productivity"                                
+[18] "Informed_about_IEQ_parameters"                                                   
+
+Eigenvalues:
+ [1] 6.1258562 2.5731745 1.7441062 1.3983004 0.9891703 0.8565523 0.7889765 0.5508064 0.4753537 0.4346739
+[11] 0.3767288 0.3374862 0.3103558 0.2477055 0.2337480 0.2163329 0.1718434 0.1688288
+
+Parallel Analysis:
+Parallel analysis suggests that the number of factors =  5  and the number of components =  NA 
+Call: fa.parallel(x = efa_data, fa = "fa", n.iter = 100)
+Parallel analysis suggests that the number of factors =  5  and the number of components =  NA 
+
+ Eigen Values of 
+
+ eigen values of factors
+ [1]  5.54  1.67  1.02  0.75  0.39  0.08  0.02 -0.13 -0.16 -0.18 -0.25 -0.26 -0.33 -0.35 -0.41 -0.44 -0.69
+[18] -0.73
+
+ eigen values of simulated factors
+ [1]  0.65  0.46  0.39  0.31  0.25  0.18  0.14  0.08  0.03 -0.01 -0.06 -0.11 -0.16 -0.20 -0.24 -0.29 -0.35
+[18] -0.41
+
+ eigen values of components 
+ [1] 6.13 2.57 1.74 1.40 0.99 0.86 0.79 0.55 0.48 0.43 0.38 0.34 0.31 0.25 0.23 0.22 0.17 0.17
+
+ eigen values of simulated components
+[1] NA
+
+Factors retained for EFA (k): 5 
+
+EFA Results:
+Factor Analysis using method =  minres
+Call: fa(r = efa_data, nfactors = k_factors, rotate = "oblimin", fm = "minres")
+Standardized loadings (pattern matrix) based upon correlation matrix
+                                                                                   MR5   MR4   MR3   MR1
+Sensitive_to_air_quality_changes                                                 -0.03  0.67  0.17  0.14
+Sensitive_to_thermal_condition_changes                                            0.02  0.74  0.07 -0.01
+Sensitive_to_noise_sound_changes                                                  0.19  0.75 -0.16 -0.09
+Sensitive_to_light_level_changes                                                 -0.02  0.81  0.06  0.03
+Actively_adjust_environment_during_IEQ_fluctuations                              -0.06  0.04  0.37  0.13
+Work_effectively_if_only_thermal_comfort_is_not_optimal                          -0.02  0.05 -0.03  0.82
+Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences -0.05 -0.02  0.03  0.86
+Work_Effective_even_if_noise_sound_isnt_ideal                                     0.12 -0.02 -0.03  0.85
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work               0.18  0.19  0.49 -0.09
+Performance_decrease_if_lighting_not_in_comfort_range                             0.05  0.05  0.55 -0.02
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                   0.05  0.09  0.75 -0.02
+Performance_decrease_if_air_quality_is_poor                                       0.02 -0.02  0.72  0.03
+Performance_decrease_if_excessive_noise_or_complete_silence                       0.27 -0.09  0.46 -0.08
+Do_air_quality_changes_directly_impact_productivity                               0.70  0.09  0.12  0.09
+Do_thermal_changes_directly_impact_productivity                                   0.76  0.07  0.14 -0.01
+Do_noise_changes_directly_impact_productivity                                     0.82  0.06 -0.03 -0.03
+Do_lighting_changes_directly_impact_productivity                                  0.76  0.02  0.02  0.09
+Informed_about_IEQ_parameters                                                    -0.07  0.11  0.38  0.12
+                                                                                   MR2   h2   u2 com
+Sensitive_to_air_quality_changes                                                 -0.22 0.66 0.34 1.5
+Sensitive_to_thermal_condition_changes                                           -0.22 0.68 0.32 1.2
+Sensitive_to_noise_sound_changes                                                  0.15 0.65 0.35 1.4
+Sensitive_to_light_level_changes                                                  0.17 0.69 0.31 1.1
+Actively_adjust_environment_during_IEQ_fluctuations                              -0.16 0.19 0.81 1.7
+Work_effectively_if_only_thermal_comfort_is_not_optimal                           0.15 0.67 0.33 1.1
+Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences -0.05 0.74 0.26 1.0
+Work_Effective_even_if_noise_sound_isnt_ideal                                    -0.04 0.75 0.25 1.0
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work              -0.11 0.49 0.51 1.8
+Performance_decrease_if_lighting_not_in_comfort_range                             0.39 0.51 0.49 1.8
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                  -0.08 0.66 0.34 1.1
+Performance_decrease_if_air_quality_is_poor                                       0.04 0.52 0.48 1.0
+Performance_decrease_if_excessive_noise_or_complete_silence                       0.47 0.64 0.36 2.7
+Do_air_quality_changes_directly_impact_productivity                              -0.18 0.70 0.30 1.3
+Do_thermal_changes_directly_impact_productivity                                  -0.37 0.86 0.14 1.6
+Do_noise_changes_directly_impact_productivity                                     0.24 0.79 0.21 1.2
+Do_lighting_changes_directly_impact_productivity                                  0.17 0.68 0.32 1.1
+Informed_about_IEQ_parameters                                                    -0.01 0.18 0.82 1.5
+
+                       MR5  MR4  MR3  MR1  MR2
+SS loadings           2.85 2.58 2.51 2.25 0.88
+Proportion Var        0.16 0.14 0.14 0.12 0.05
+Cumulative Var        0.16 0.30 0.44 0.57 0.62
+Proportion Explained  0.26 0.23 0.23 0.20 0.08
+Cumulative Proportion 0.26 0.49 0.72 0.92 1.00
+
+ With factor correlations of 
+     MR5   MR4  MR3   MR1   MR2
+MR5 1.00  0.49 0.51  0.07  0.10
+MR4 0.49  1.00 0.33  0.14 -0.10
+MR3 0.51  0.33 1.00  0.04  0.00
+MR1 0.07  0.14 0.04  1.00 -0.11
+MR2 0.10 -0.10 0.00 -0.11  1.00
+
+Mean item complexity =  1.4
+Test of the hypothesis that 5 factors are sufficient.
+
+df null model =  153  with the objective function =  10.08 with Chi Square =  2057.86
+df of  the model are 73  and the objective function was  0.75 
+
+The root mean square of the residuals (RMSR) is  0.03 
+The df corrected root mean square of the residuals is  0.04 
+
+The harmonic n.obs is  212 with the empirical chi square  23.51  with prob <  1 
+The total n.obs was  212  with Likelihood Chi Square =  150.39  with prob <  2.7e-07 
+
+Tucker Lewis Index of factoring reliability =  0.913
+RMSEA index =  0.071  and the 90 % confidence intervals are  0.055 0.087
+BIC =  -240.64
+Fit based upon off diagonal values = 0.99
+Measures of factor score adequacy             
+                                                   MR5  MR4  MR3  MR1  MR2
+Correlation of (regression) scores with factors   0.84 0.86 0.83 0.94 0.82
+Multiple R square of scores with factors          0.70 0.75 0.69 0.88 0.67
+Minimum correlation of possible factor scores     0.40 0.49 0.39 0.76 0.35
+
+Factor Loadings (pattern matrix):
+
+Loadings:
+                                                                                 MR5    MR4    MR3   
+Sensitive_to_air_quality_changes                                                         0.665  0.168
+Sensitive_to_thermal_condition_changes                                                   0.743       
+Sensitive_to_noise_sound_changes                                                  0.193  0.747 -0.159
+Sensitive_to_light_level_changes                                                         0.814       
+Actively_adjust_environment_during_IEQ_fluctuations                                             0.375
+Work_effectively_if_only_thermal_comfort_is_not_optimal                                              
+Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences                     
+Work_Effective_even_if_noise_sound_isnt_ideal                                     0.117              
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work               0.175  0.186  0.491
+Performance_decrease_if_lighting_not_in_comfort_range                                           0.552
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                                 0.747
+Performance_decrease_if_air_quality_is_poor                                                     0.718
+Performance_decrease_if_excessive_noise_or_complete_silence                       0.268         0.462
+Do_air_quality_changes_directly_impact_productivity                               0.700         0.119
+Do_thermal_changes_directly_impact_productivity                                   0.759         0.144
+Do_noise_changes_directly_impact_productivity                                     0.824              
+Do_lighting_changes_directly_impact_productivity                                  0.762              
+Informed_about_IEQ_parameters                                                            0.114  0.375
+                                                                                 MR1    MR2   
+Sensitive_to_air_quality_changes                                                  0.141 -0.219
+Sensitive_to_thermal_condition_changes                                                  -0.219
+Sensitive_to_noise_sound_changes                                                         0.155
+Sensitive_to_light_level_changes                                                         0.174
+Actively_adjust_environment_during_IEQ_fluctuations                               0.130 -0.163
+Work_effectively_if_only_thermal_comfort_is_not_optimal                           0.819  0.150
+Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences  0.859       
+Work_Effective_even_if_noise_sound_isnt_ideal                                     0.851       
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work                     -0.107
+Performance_decrease_if_lighting_not_in_comfort_range                                    0.388
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                               
+Performance_decrease_if_air_quality_is_poor                                                   
+Performance_decrease_if_excessive_noise_or_complete_silence                              0.474
+Do_air_quality_changes_directly_impact_productivity                                     -0.179
+Do_thermal_changes_directly_impact_productivity                                         -0.371
+Do_noise_changes_directly_impact_productivity                                            0.236
+Do_lighting_changes_directly_impact_productivity                                         0.169
+Informed_about_IEQ_parameters                                                     0.121       
+
+                 MR5   MR4   MR3   MR1   MR2
+SS loadings    2.498 2.304 2.215 2.227 0.853
+Proportion Var 0.139 0.128 0.123 0.124 0.047
+Cumulative Var 0.139 0.267 0.390 0.514 0.561
+
+=== Section 6: Per-response factor scores + categoricals ===
+Per-response table dimensions: 212 x 21 
+Columns: respondent_id, MR1..MRk, categorical columns (original order)
+
+
+Categorical factor-mean profile (per category, original order):
+                                                                  variable                       category
+1                                                                      Age                       Above 60
+2                                                                      Age                        30 - 45
+3                                                                      Age                        45 - 60
+4                                                                      Age                        18 - 30
+5                       Do_cultur_personal_preferences_affect_your_comfort                              3
+6                       Do_cultur_personal_preferences_affect_your_comfort                              2
+7                       Do_cultur_personal_preferences_affect_your_comfort                              1
+8                       Do_cultur_personal_preferences_affect_your_comfort                              5
+9                       Do_cultur_personal_preferences_affect_your_comfort                              4
+10                              Does_your_work_involve_high_cognitive_load                Yes, moderately
+11                              Does_your_work_involve_high_cognitive_load  No, my work is mostly routine
+12                              Does_your_work_involve_high_cognitive_load                   Yes, heavily
+13                              Does_your_work_involve_high_cognitive_load No, my work is mostly physical
+14                                  Ever_requested_workplace_modifications                Yes, frequently
+15                                  Ever_requested_workplace_modifications   No, but I have considered it
+16                                  Ever_requested_workplace_modifications              Yes, occasionally
+17                                  Ever_requested_workplace_modifications     No, I have never needed to
+18                                                                  Gender                           Male
+19                                                                  Gender                         Female
+20                                                                  height                      170 - 180
+21                                                                  height                      150 - 160
+22                                                                  height                      160 - 170
+23                                                                  height                      180 - 190
+24                                                                  height                      Under 150
+25                                                                  height                  more than 190
+26 How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor                              4
+27 How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor                              5
+28 How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor                              3
+29 How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor                              1
+30 How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor                              2
+31                                       How_long_in_this_role_environment                      1-3 years
+32                                       How_long_in_this_role_environment              More than 5 years
+33                                       How_long_in_this_role_environment                      3-5 years
+34                                       How_long_in_this_role_environment               Less than 1 year
+35                                 How_quickly_notice_IEQ_parameter_change                      Instantly
+36                                 How_quickly_notice_IEQ_parameter_change            After a short while
+37                                 How_quickly_notice_IEQ_parameter_change          I don’t notice at all
+38                                 How_quickly_notice_IEQ_parameter_change       After an extended period
+39                                      IEQ_improvement_boosts_performance                              5
+40                                      IEQ_improvement_boosts_performance                              4
+41                                      IEQ_improvement_boosts_performance                              1
+42                                      IEQ_improvement_boosts_performance                              3
+43                                      IEQ_improvement_boosts_performance                              2
+44                                     If_yes_how_much_does_it_affect_work                              5
+45                                     If_yes_how_much_does_it_affect_work                              4
+46                                     If_yes_how_much_does_it_affect_work                              3
+47                                     If_yes_how_much_does_it_affect_work                              1
+48                                     If_yes_how_much_does_it_affect_work                              2
+49                  More_sensitive_to_IEQ_changes_due_to_health_conditions                            Yes
+50                  More_sensitive_to_IEQ_changes_due_to_health_conditions                             No
+51                  More_sensitive_to_IEQ_changes_due_to_health_conditions              Prefer not to say
+52                                             Typical_daily_work_schedule                    6 - 8 hours
+53                                             Typical_daily_work_schedule              More than 8 hours
+54                                             Typical_daily_work_schedule                    4 - 6 hours
+55                                             Typical_daily_work_schedule              Less than 4 hours
+56                                                                  Weight                       56-70 kg
+57                                                                  Weight                     101-115 kg
+58                                                                  Weight                      86-100 kg
+59                                                                  Weight                       >=131 kg
+60                                                                  Weight                       71-85 kg
+61                                                                  Weight                        <=55 kg
+62                     Work_effectively_if_only_air_quality_is_not_optimal                              3
+63                     Work_effectively_if_only_air_quality_is_not_optimal                              5
+64                     Work_effectively_if_only_air_quality_is_not_optimal                              4
+65                     Work_effectively_if_only_air_quality_is_not_optimal                              2
+66                     Work_effectively_if_only_air_quality_is_not_optimal                              1
+   category_order   n           MR1         MR2          MR3          MR4          MR5
+1               1   9  0.1323992254 -0.22898284  0.425850916 -0.334380225  0.121103892
+2               2  99 -0.0979518410  0.01734580 -0.012119947  0.213179655 -0.053452567
+3               3  53 -0.0194792810 -0.05713087 -0.078725457  0.036193866  0.029542503
+4               4  51  0.1870204142  0.06610878  0.030189525 -0.392424288  0.051688558
+5               1  49 -0.2128562343 -0.30063860 -0.433696347 -0.114969762 -0.012460496
+6               2  18 -0.2220054230 -0.63929229 -0.161296891  0.122180490  0.033100477
+7               3  14 -0.3252905670 -0.36116322 -0.630114539  0.146637642 -0.025438463
+8               4  76  0.3134045652  0.35677445  0.432888900 -0.008559895  0.128851381
+9               5  55 -0.0879750168  0.07599963  0.001391131  0.036943537 -0.171305650
+10              1  90  0.0057335546 -0.07672624 -0.054715418 -0.058599072 -0.021672618
+11              2  23 -0.5111802444 -0.27219303 -0.603827038  0.059524898 -0.159939256
+12              3  93  0.1339777778  0.17238042  0.244734661  0.063061701  0.040330028
+13              4   6 -0.2031346047 -0.47759626 -0.657985654 -0.326649060  0.313074322
+14              1  71  0.2826444338  0.19492284  0.413811142  0.042670894 -0.128738538
+15              2  23 -0.5641336929 -0.42439407 -0.804252604 -0.090983388 -0.037298875
+16              3  98 -0.0105710418 -0.01915566 -0.072771228  0.004689421 -0.011712763
+17              4  20 -0.3028358884 -0.11006018 -0.187560044 -0.069828942  0.557308052
+18              1 146 -0.0393571117 -0.06525971  0.023048487  0.028936601  0.053058177
+19              2  66  0.0870627016  0.14436238 -0.050986047 -0.064011270 -0.117371118
+20              1  78  0.0966732264 -0.02806337  0.182467955 -0.035091925  0.017399630
+21              2  37  0.1090207690 -0.04253613 -0.148028626 -0.044781381  0.086799939
+22              3  56 -0.1338756127  0.18401672 -0.076485479  0.018699941 -0.070830130
+23              4  39 -0.0400540251 -0.12701895 -0.072821041  0.095679974  0.031293984
+24              5   1  0.0609082812  0.25050822  0.883187492  0.321772847 -2.616330174
+25              6   1 -2.5760471029 -1.83892544 -2.515421396 -0.706407292  0.793583176
+26              1  76  0.1013339533  0.03758526  0.065538158 -0.156322846 -0.123764423
+27              2  59  0.5799654693  0.38586501  0.712282102  0.015299215  0.286369591
+28              3  51 -0.3399566401 -0.08990588 -0.399982969  0.111447066 -0.074159726
+29              4   9 -0.9413583102 -0.73538403 -1.229544246  0.544885570 -0.335696345
+30              5  17 -0.9476076294 -0.84816819 -0.914147906  0.022947772 -0.040370388
+31              1  44  0.0650337339 -0.19160814 -0.092994388 -0.276309501  0.183193803
+32              2 103 -0.0741375177  0.01650540 -0.005840259  0.174317586 -0.113453250
+33              3  45  0.0008597329  0.06657218 -0.001971971 -0.038638816 -0.020368972
+34              4  17  0.1982613759  0.11360106  0.206162270 -0.356543365  0.292832190
+35              1  93  0.1485957836  0.03578359  0.129772131  0.023657031 -0.019065399
+36              2 103 -0.0433616873  0.08241785  0.026684299  0.019999277 -0.023221604
+37              3   4 -0.7419937187 -0.71130053 -1.183202625 -0.169063297 -0.077840036
+38              4  12 -0.5320982675 -0.74764254 -0.840373373 -0.298648019  0.373022282
+39              1 128  0.3111117043  0.20151611  0.297822554  0.031676809 -0.018338225
+40              2  50 -0.1948009456 -0.05765692 -0.133892780 -0.022804582  0.148467165
+41              3   2 -1.5481410576 -1.17269747 -2.733415778  0.854288839 -0.456063870
+42              4  24 -0.7120980862 -0.51380512 -0.607903283 -0.017064497 -0.128908169
+43              5   7 -1.4022570667 -1.28691894 -1.693615862 -0.534302088 -0.003589362
+44              1  38  0.5416937681  0.20740663  0.682029295 -0.038239852  0.388192496
+45              2  74  0.1980430662  0.11764661  0.179355764 -0.004202362  0.006434196
+46              3  67 -0.1834139714  0.05434522 -0.242787234  0.135799809 -0.201534031
+47              4  16 -0.5622956776 -0.59041783 -0.804281706 -0.144612344 -0.218547538
+48              5  17 -0.8208284212 -0.63422032 -0.591422811 -0.295335324  0.104240904
+49              1 163  0.1026302511  0.11453369  0.148132524  0.079156726 -0.038477363
+50              2  38 -0.2373721184 -0.37806121 -0.482254220 -0.276718660  0.069732997
+51              3  11 -0.7007809479 -0.39115146 -0.529085559 -0.217021563  0.329268745
+52              1 110  0.0343814446  0.01902337  0.019569961 -0.007121845 -0.017566820
+53              2  60 -0.0850910003 -0.06599857 -0.057070840  0.224656760 -0.185277517
+54              3  38  0.0823665062  0.06415850  0.038440105 -0.373830306  0.331250141
+55              4   4 -0.4516065300 -0.14267000 -0.047292312  0.377387232  0.115373974
+56              1  56 -0.1151831473 -0.10042488 -0.028957505 -0.130014785 -0.031870418
+57              2  29 -0.0152768755 -0.24224242  0.053177692  0.116277395 -0.123632101
+58              3  59  0.0642886880  0.01916545  0.056477289  0.045135994  0.065994901
+59              4   3 -0.8458653528 -0.57214379 -1.078856096  0.151222504 -0.542271347
+60              5  47  0.0205733846  0.16320391  0.045486201  0.130474945 -0.121492104
+61              6  18  0.2594944458  0.30910607 -0.119665333 -0.296679447  0.489628782
+62              1  63 -0.3036604649 -0.42379330 -0.397998803 -0.213637872  0.169822337
+63              2  38  0.3969992456  0.52250821  0.344682213  1.084034790 -0.096729682
+64              3  47  0.0209618671  0.11777781  0.073933186  0.484104408  0.061144385
+65              4  34  0.0010036489 -0.03656965 -0.098298944 -0.617627853  0.016158004
+66              5  30  0.1008435379  0.08504923  0.394776827 -0.982923208 -0.348207918
+
+=== Section 7: MR -> components -> per-response contributions ===
+
+Component table (factor -> items with loadings, participation):
+   factor                                                                             item      loading
+1     MR1 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences  0.859220156
+2     MR1                                    Work_Effective_even_if_noise_sound_isnt_ideal  0.851454313
+3     MR1                          Work_effectively_if_only_thermal_comfort_is_not_optimal  0.818545775
+4     MR1                                                 Sensitive_to_air_quality_changes  0.141396335
+5     MR1                              Actively_adjust_environment_during_IEQ_fluctuations  0.130176513
+6     MR1                                                    Informed_about_IEQ_parameters  0.121351993
+7     MR1                                                 Sensitive_to_noise_sound_changes -0.089527374
+8     MR1                                 Do_lighting_changes_directly_impact_productivity  0.088321477
+9     MR1              When_thermal_lighting_discomfort_combined_how_does_this_impact_work -0.087730759
+10    MR1                              Do_air_quality_changes_directly_impact_productivity  0.087197266
+11    MR1                      Performance_decrease_if_excessive_noise_or_complete_silence -0.079441410
+12    MR1                                                 Sensitive_to_light_level_changes  0.034630146
+13    MR1                                      Performance_decrease_if_air_quality_is_poor  0.034152547
+14    MR1                                    Do_noise_changes_directly_impact_productivity -0.030393867
+15    MR1                  Performance_decrease_if_thermal_conditions_not_in_comfort_range -0.024452423
+16    MR1                            Performance_decrease_if_lighting_not_in_comfort_range -0.022585852
+17    MR1                                  Do_thermal_changes_directly_impact_productivity -0.007949462
+18    MR1                                           Sensitive_to_thermal_condition_changes -0.007550829
+19    MR2                      Performance_decrease_if_excessive_noise_or_complete_silence  0.473576200
+20    MR2                            Performance_decrease_if_lighting_not_in_comfort_range  0.388475028
+21    MR2                                  Do_thermal_changes_directly_impact_productivity -0.371337709
+22    MR2                                    Do_noise_changes_directly_impact_productivity  0.235863522
+23    MR2                                           Sensitive_to_thermal_condition_changes -0.219082721
+24    MR2                                                 Sensitive_to_air_quality_changes -0.218549832
+25    MR2                              Do_air_quality_changes_directly_impact_productivity -0.178808677
+26    MR2                                                 Sensitive_to_light_level_changes  0.173716014
+27    MR2                                 Do_lighting_changes_directly_impact_productivity  0.169291443
+28    MR2                              Actively_adjust_environment_during_IEQ_fluctuations -0.163401118
+29    MR2                                                 Sensitive_to_noise_sound_changes  0.154766423
+30    MR2                          Work_effectively_if_only_thermal_comfort_is_not_optimal  0.150159000
+31    MR2              When_thermal_lighting_discomfort_combined_how_does_this_impact_work -0.107394602
+32    MR2                  Performance_decrease_if_thermal_conditions_not_in_comfort_range -0.083118118
+33    MR2 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences -0.045340648
+34    MR2                                    Work_Effective_even_if_noise_sound_isnt_ideal -0.043690503
+35    MR2                                      Performance_decrease_if_air_quality_is_poor  0.040230828
+36    MR2                                                    Informed_about_IEQ_parameters -0.010837081
+37    MR3                  Performance_decrease_if_thermal_conditions_not_in_comfort_range  0.746812401
+38    MR3                                      Performance_decrease_if_air_quality_is_poor  0.718462215
+39    MR3                            Performance_decrease_if_lighting_not_in_comfort_range  0.552017206
+40    MR3              When_thermal_lighting_discomfort_combined_how_does_this_impact_work  0.490555183
+41    MR3                      Performance_decrease_if_excessive_noise_or_complete_silence  0.462078947
+42    MR3                                                    Informed_about_IEQ_parameters  0.375233939
+43    MR3                              Actively_adjust_environment_during_IEQ_fluctuations  0.374781947
+44    MR3                                                 Sensitive_to_air_quality_changes  0.167548401
+45    MR3                                                 Sensitive_to_noise_sound_changes -0.159291673
+46    MR3                                  Do_thermal_changes_directly_impact_productivity  0.143746834
+47    MR3                              Do_air_quality_changes_directly_impact_productivity  0.118858453
+48    MR3                                           Sensitive_to_thermal_condition_changes  0.071860985
+49    MR3                                                 Sensitive_to_light_level_changes  0.060233263
+50    MR3 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences  0.034187267
+51    MR3                                    Do_noise_changes_directly_impact_productivity -0.033054924
+52    MR3                                    Work_Effective_even_if_noise_sound_isnt_ideal -0.032167787
+53    MR3                          Work_effectively_if_only_thermal_comfort_is_not_optimal -0.025274910
+54    MR3                                 Do_lighting_changes_directly_impact_productivity  0.020495194
+55    MR4                                                 Sensitive_to_light_level_changes  0.813892623
+56    MR4                                                 Sensitive_to_noise_sound_changes  0.747369588
+57    MR4                                           Sensitive_to_thermal_condition_changes  0.742533007
+58    MR4                                                 Sensitive_to_air_quality_changes  0.665418435
+59    MR4              When_thermal_lighting_discomfort_combined_how_does_this_impact_work  0.186470379
+60    MR4                                                    Informed_about_IEQ_parameters  0.114319490
+61    MR4                              Do_air_quality_changes_directly_impact_productivity  0.091674165
+62    MR4                      Performance_decrease_if_excessive_noise_or_complete_silence -0.090241423
+63    MR4                  Performance_decrease_if_thermal_conditions_not_in_comfort_range  0.087653003
+64    MR4                                  Do_thermal_changes_directly_impact_productivity  0.068549873
+65    MR4                                    Do_noise_changes_directly_impact_productivity  0.062390413
+66    MR4                            Performance_decrease_if_lighting_not_in_comfort_range  0.050557406
+67    MR4                          Work_effectively_if_only_thermal_comfort_is_not_optimal  0.047953177
+68    MR4                              Actively_adjust_environment_during_IEQ_fluctuations  0.043243392
+69    MR4                                 Do_lighting_changes_directly_impact_productivity  0.024249053
+70    MR4                                    Work_Effective_even_if_noise_sound_isnt_ideal -0.021455959
+71    MR4                                      Performance_decrease_if_air_quality_is_poor -0.018532024
+72    MR4 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences -0.017192527
+73    MR5                                    Do_noise_changes_directly_impact_productivity  0.823954189
+74    MR5                                 Do_lighting_changes_directly_impact_productivity  0.762470163
+75    MR5                                  Do_thermal_changes_directly_impact_productivity  0.759345634
+76    MR5                              Do_air_quality_changes_directly_impact_productivity  0.699964477
+77    MR5                      Performance_decrease_if_excessive_noise_or_complete_silence  0.267890129
+78    MR5                                                 Sensitive_to_noise_sound_changes  0.193191385
+79    MR5              When_thermal_lighting_discomfort_combined_how_does_this_impact_work  0.175205511
+80    MR5                                    Work_Effective_even_if_noise_sound_isnt_ideal  0.116717936
+81    MR5                                                    Informed_about_IEQ_parameters -0.066761444
+82    MR5                              Actively_adjust_environment_during_IEQ_fluctuations -0.063068695
+83    MR5                            Performance_decrease_if_lighting_not_in_comfort_range  0.053867479
+84    MR5                  Performance_decrease_if_thermal_conditions_not_in_comfort_range  0.049611865
+85    MR5 Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences -0.047431825
+86    MR5                                                 Sensitive_to_air_quality_changes -0.026627327
+87    MR5                                                 Sensitive_to_light_level_changes -0.021268670
+88    MR5                                      Performance_decrease_if_air_quality_is_poor  0.017558273
+89    MR5                                           Sensitive_to_thermal_condition_changes  0.016933744
+90    MR5                          Work_effectively_if_only_thermal_comfort_is_not_optimal -0.016756275
+   abs_loading share_within_factor rank_in_factor
+1  0.859220156         0.244368878              1
+2  0.851454313         0.242160212              2
+3  0.818545775         0.232800768              3
+4  0.141396335         0.040214215              4
+5  0.130176513         0.037023210              5
+6  0.121351993         0.034513448              6
+7  0.089527374         0.025462280              7
+8  0.088321477         0.025119313              8
+9  0.087730759         0.024951308              9
+10 0.087197266         0.024799579             10
+11 0.079441410         0.022593753             11
+12 0.034630146         0.009849082             12
+13 0.034152547         0.009713249             13
+14 0.030393867         0.008644251             14
+15 0.024452423         0.006954459             15
+16 0.022585852         0.006423591             16
+17 0.007949462         0.002260889             17
+18 0.007550829         0.002147514             18
+19 0.473576200         0.146725248              1
+20 0.388475028         0.120358867              2
+21 0.371337709         0.115049315              3
+22 0.235863522         0.073076167              4
+23 0.219082721         0.067877073              5
+24 0.218549832         0.067711972              6
+25 0.178808677         0.055399210              7
+26 0.173716014         0.053821381              8
+27 0.169291443         0.052450543              9
+28 0.163401118         0.050625579             10
+29 0.154766423         0.047950344             11
+30 0.150159000         0.046522854             12
+31 0.107394602         0.033273420             13
+32 0.083118118         0.025751983             14
+33 0.045340648         0.014047618             15
+34 0.043690503         0.013536364             16
+35 0.040230828         0.012464474             17
+36 0.010837081         0.003357587             18
+37 0.746812401         0.162822653              1
+38 0.718462215         0.156641647              2
+39 0.552017206         0.120352723              3
+40 0.490555183         0.106952558              4
+41 0.462078947         0.100744069              5
+42 0.375233939         0.081809817              6
+43 0.374781947         0.081711272              7
+44 0.167548401         0.036529489              8
+45 0.159291673         0.034729328              9
+46 0.143746834         0.031340188             10
+47 0.118858453         0.025913936             11
+48 0.071860985         0.015667384             12
+49 0.060233263         0.013132267             13
+50 0.034187267         0.007453628             14
+51 0.033054924         0.007206750             15
+52 0.032167787         0.007013334             16
+53 0.025274910         0.005510524             17
+54 0.020495194         0.004468434             18
+55 0.813892623         0.209028295              1
+56 0.747369588         0.191943490              2
+57 0.742533007         0.190701333              3
+58 0.665418435         0.170896353              4
+59 0.186470379         0.047890329              5
+60 0.114319490         0.029360148              6
+61 0.091674165         0.023544254              7
+62 0.090241423         0.023176289              8
+63 0.087653003         0.022511517              9
+64 0.068549873         0.017605348             10
+65 0.062390413         0.016023442             11
+66 0.050557406         0.012984426             12
+67 0.047953177         0.012315594             13
+68 0.043243392         0.011106001             14
+69 0.024249053         0.006227773             15
+70 0.021455959         0.005510435             16
+71 0.018532024         0.004759494             17
+72 0.017192527         0.004415477             18
+73 0.823954189         0.197183089              1
+74 0.762470163         0.182469152              2
+75 0.759345634         0.181721411              3
+76 0.699964477         0.167510718              4
+77 0.267890129         0.064109636              5
+78 0.193191385         0.046233243              6
+79 0.175205511         0.041928986              7
+80 0.116717936         0.027932139              8
+81 0.066761444         0.015976893              9
+82 0.063068695         0.015093169             10
+83 0.053867479         0.012891197             11
+84 0.049611865         0.011872773             12
+85 0.047431825         0.011351061             13
+86 0.026627327         0.006372270             14
+87 0.021268670         0.005089873             15
+88 0.017558273         0.004201926             16
+89 0.016933744         0.004052468             17
+90 0.016756275         0.004009997             18
+
+Per-response component contributions (head):
+  respondent_id  MR                                                    item     z_item      loading
+1             1 MR1                        Sensitive_to_air_quality_changes -0.6379436  0.141396335
+2             1 MR1                  Sensitive_to_thermal_condition_changes -0.7564639 -0.007550829
+3             1 MR1                        Sensitive_to_noise_sound_changes -2.4985096 -0.089527374
+4             1 MR1                        Sensitive_to_light_level_changes -0.7065489  0.034630146
+5             1 MR1     Actively_adjust_environment_during_IEQ_fluctuations  1.1214483  0.130176513
+6             1 MR1 Work_effectively_if_only_thermal_comfort_is_not_optimal  0.0104766  0.818545775
+  contribution contribution_scaled01
+1 -0.090202890                   0.5
+2  0.005711930                   0.5
+3  0.223685001                   1.0
+4 -0.024467892                   0.5
+5  0.145986231                   1.0
+6  0.008575573                   0.5
+
+=== Section 8: Continuous scaling of categorical/ranking variables ===
+
+Continuous categorical scaling (head):
+  respondent_id variable category category_order n_categories ordinal_value continuous_01 continuous_z
+1             1   Gender     Male              1            2             1             0   -0.6707626
+2             2   Gender     Male              1            2             1             0   -0.6707626
+3             3   Gender     Male              1            2             1             0   -0.6707626
+4             4   Gender   Female              2            2             2             1    1.4838082
+5             5   Gender     Male              1            2             1             0   -0.6707626
+6             6   Gender     Male              1            2             1             0   -0.6707626
+          MR1        MR2         MR3         MR4          MR5
+1  1.13296744 -1.1846704  1.76165374  0.02443995  0.297792654
+2  1.08861546 -1.9717311  0.72429949  0.67049978  0.163782383
+3  1.05934267 -0.4957065 -0.49848219  0.20865782 -0.005736703
+4 -3.17361634 -1.8678073 -3.33644066  0.87918903 -0.680642917
+5  0.15876921  0.1522825 -0.04489528  0.77893812  0.453684561
+6 -0.04518813  0.2226068 -0.04872248 -0.79626111 -0.118689250
+Wide continuous-scaling table: 212 x 36 
+
+Saved PDF : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_02_EFA_plots.pdf 
+Saved TXT : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_02_EFA_summary.txt 
+Saved CSVs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Files written:
+ [1] "S_02 Exploratory Factor Analysis"             "S_02_categorical_continuous_scaling_wide.csv"
+ [3] "S_02_categorical_continuous_scaling.csv"      "S_02_efa_categorical_loadings.csv"           
+ [5] "S_02_efa_factor_correlations.csv"             "S_02_efa_loadings.csv"                       
+ [7] "S_02_efa_MR_components.csv"                   "S_02_efa_MR_per_response_components.csv"     
+ [9] "S_02_EFA_plots.pdf"                           "S_02_efa_response_factor_scores.csv"         
+[11] "S_02_EFA_summary.txt"                         "S_02_eigenvalues.csv"                        
+[13] "S_02_parallel_analysis.csv"

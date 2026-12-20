@@ -1,0 +1,140 @@
+================================================================================
+THEMATIC ANALYSIS REPORT
+Test name: IEQ_Thematic_Analysis 
+Generated: 2026-12-21 01:39:48 
+Data source: Direct data.frame 
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION: CONTINUOUS VARIABLES (PEARSON correlations)
+--------------------------------------------------------------------------------
+
+Variables analysed: Sensitivity, Performance, Th_AQ_Effect, Li_So_Effect 
+
+Factorability diagnostics:
+  KMO = 0.4955 (Unacceptable) | Bartlett chi-sq = 951.7847, df = 6, p = 0.000000
+
+Number of themes retained: 3 
+
+EFA theme assignment (dominant loading per variable):
+     Variable Dominant_Theme Loading Loading_Strength
+  Sensitivity        Theme_3  0.6017           Strong
+  Performance        Theme_2  0.6715           Strong
+ Th_AQ_Effect        Theme_1  0.6261           Strong
+ Li_So_Effect        Theme_1  0.9871      Very strong
+
+Variance explained per theme:
+   Theme SS_Loadings Proportion_Variance Cumulative_Variance
+ Theme_1      1.4966              0.3742              0.3742
+ Theme_2      0.6078              0.1519              0.5261
+ Theme_3      0.5002              0.1251              0.6512
+
+CAUTION: An ultra-Heywood case was detected in this solution (see methodological
+notes). Loadings and variance-explained figures above should be interpreted cautiously.
+
+Hierarchical clustering assignment (3 clusters, ward.D2 linkage):
+     Variable   Cluster
+  Sensitivity Cluster_1
+  Performance Cluster_2
+ Th_AQ_Effect Cluster_3
+ Li_So_Effect Cluster_3
+
+Cross-validation of EFA themes vs. clusters:
+     Variable Dominant_Theme Cluster_Aligned Agrees
+ Li_So_Effect        Theme_1         Theme_1   TRUE
+  Performance        Theme_2         Theme_2   TRUE
+  Sensitivity        Theme_3         Theme_3   TRUE
+ Th_AQ_Effect        Theme_1         Theme_1   TRUE
+
+  Percentage agreement: 100.00%
+  Adjusted Rand Index:  1.0000 (Almost perfect agreement)
+
+--------------------------------------------------------------------------------
+SECTION: ORDINAL VARIABLES (POLYCHORIC correlations)
+--------------------------------------------------------------------------------
+
+Variables analysed: AQ.sensitivity, TC.sensitivity, SQ.sensitivity, LQ.sensitivity, Performance.under.AQ, Performance.under.TC, Performance.under.LQ, Performance.under.SQ, Effect...LQ, Effect...SQ, Effect...AQ, Effect...TC, Other.AQ...conditions 
+
+Factorability diagnostics:
+  KMO = 0.7085 (Middling) | Bartlett chi-sq = 3083.7606, df = 78, p = 0.000000
+
+Number of themes retained: 4 
+
+EFA theme assignment (dominant loading per variable):
+              Variable Dominant_Theme Loading Loading_Strength
+        AQ.sensitivity        Theme_1  0.7088      Very strong
+        TC.sensitivity        Theme_1  0.7914      Very strong
+        SQ.sensitivity        Theme_1  0.8033      Very strong
+        LQ.sensitivity        Theme_1  0.7372      Very strong
+  Performance.under.AQ        Theme_2  0.6604           Strong
+  Performance.under.TC        Theme_2  0.7145      Very strong
+  Performance.under.LQ        Theme_2  0.7603      Very strong
+  Performance.under.SQ        Theme_2  0.7826      Very strong
+           Effect...LQ        Theme_4  0.6116           Strong
+           Effect...SQ        Theme_4  0.6401           Strong
+           Effect...AQ        Theme_3  0.7967      Very strong
+           Effect...TC        Theme_3  0.6605           Strong
+ Other.AQ...conditions        Theme_3  0.3343             Weak
+
+Variance explained per theme:
+   Theme SS_Loadings Proportion_Variance Cumulative_Variance
+ Theme_1      2.4019              0.1848              0.1848
+ Theme_2      2.2397              0.1723              0.3570
+ Theme_3      1.6606              0.1277              0.4848
+ Theme_4      1.1353              0.0873              0.5721
+
+Hierarchical clustering assignment (4 clusters, ward.D2 linkage):
+              Variable   Cluster
+        AQ.sensitivity Cluster_1
+        TC.sensitivity Cluster_1
+        SQ.sensitivity Cluster_1
+        LQ.sensitivity Cluster_1
+  Performance.under.AQ Cluster_2
+  Performance.under.TC Cluster_2
+  Performance.under.LQ Cluster_2
+  Performance.under.SQ Cluster_2
+           Effect...LQ Cluster_3
+           Effect...SQ Cluster_3
+           Effect...AQ Cluster_3
+           Effect...TC Cluster_3
+ Other.AQ...conditions Cluster_4
+
+Cross-validation of EFA themes vs. clusters:
+              Variable Dominant_Theme Cluster_Aligned Agrees
+        AQ.sensitivity        Theme_1         Theme_1   TRUE
+           Effect...AQ        Theme_3         Theme_3   TRUE
+           Effect...LQ        Theme_4         Theme_3  FALSE
+           Effect...SQ        Theme_4         Theme_3  FALSE
+           Effect...TC        Theme_3         Theme_3   TRUE
+        LQ.sensitivity        Theme_1         Theme_1   TRUE
+ Other.AQ...conditions        Theme_3         Theme_4  FALSE
+  Performance.under.AQ        Theme_2         Theme_2   TRUE
+  Performance.under.LQ        Theme_2         Theme_2   TRUE
+  Performance.under.SQ        Theme_2         Theme_2   TRUE
+  Performance.under.TC        Theme_2         Theme_2   TRUE
+        SQ.sensitivity        Theme_1         Theme_1   TRUE
+        TC.sensitivity        Theme_1         Theme_1   TRUE
+
+  Percentage agreement: 76.92%
+  Adjusted Rand Index:  0.7746 (Substantial agreement)
+
+================================================================================
+METHODOLOGICAL NOTES
+================================================================================
+- Continuous variables: Pearson correlations feed the EFA and the clustering
+  distance metric (1 - |r|), appropriate for approximately interval-scaled data
+  such as CFA/BCFA factor scores.
+- Ordinal variables: Polychoric correlations are used instead of Pearson, since
+  Likert-type items are ordered categories rather than continuous measurements;
+  polychoric correlations estimate the correlation between the assumed latent
+  continuous variables underlying the observed ordinal responses (Olsson, 1979).
+- The number of themes/factors is chosen via parallel analysis (Horn, 1965),
+  which retains factors whose eigenvalues exceed those from randomly generated
+  data of the same dimensions, avoiding both over- and under-extraction.
+- Oblique (oblimin) rotation is used by default because psychological/behavioural
+  themes are rarely uncorrelated in reality.
+- The Adjusted Rand Index (Hubert & Arabie, 1985) corrects the raw agreement rate
+  for the agreement expected by chance alone, given the size of each theme/cluster.
+================================================================================
+END OF REPORT
+================================================================================

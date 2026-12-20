@@ -1,0 +1,6 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",8.51442047173246e-17
+"coefficients",2,"Th_AQ_Effect",-0.753871222844098
+"coefficients",3,"Li_So_Effect",0.50657944271206
+"vif",1,"Th_AQ_Effect",3.52099605280839
+"vif",2,"Li_So_Effect",3.52099605280839

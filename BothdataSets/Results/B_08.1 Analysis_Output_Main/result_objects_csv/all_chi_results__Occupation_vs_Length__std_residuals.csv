@@ -1,0 +1,43 @@
+"Var1","Var2","Freq"
+"Active-work","150 - 160",-0.683803206191266
+"House Wife","150 - 160",0.600746268656716
+"Lab-Work","150 - 160",-0.390191897654584
+"More-Movement","150 - 160",0.243624397696557
+"office-work","150 - 160",-0.121158911325724
+"Office-work","150 - 160",0.0376119402985074
+"outdoor-work","150 - 160",-1
+"Active-work","160 - 170",-0.376906318082789
+"House Wife","160 - 170",0.472058823529412
+"Lab-Work","160 - 170",0.442016806722689
+"More-Movement","160 - 170",-0.0992125984251969
+"office-work","160 - 170",0.0885813148788927
+"Office-work","160 - 170",0.0767058823529411
+"outdoor-work","160 - 170",-0.626143790849673
+"Active-work","170 - 180",0.616764132553606
+"House Wife","170 - 180",-0.435526315789474
+"Lab-Work","170 - 180",-0.13984962406015
+"More-Movement","170 - 180",-0.146622461665976
+"office-work","170 - 180",-0.203095975232198
+"Office-work","170 - 180",-0.0181052631578947
+"outdoor-work","170 - 180",0.672514619883041
+"Active-work","180 - 190",0.580983969043671
+"House Wife","180 - 190",-1
+"Lab-Work","180 - 190",0.219616204690832
+"More-Movement","180 - 190",0.344458808320602
+"office-work","180 - 190",0.757682177348551
+"Office-work","180 - 190",-0.290746268656716
+"outdoor-work","180 - 190",0.897180762852405
+"Active-work","more than 190",-1
+"House Wife","more than 190",-1
+"Lab-Work","more than 190",-1
+"More-Movement","more than 190",-1
+"office-work","more than 190",-1
+"Office-work","more than 190",0.408
+"outdoor-work","more than 190",11.7111111111111
+"Active-work","Under 150",0.765432098765432
+"House Wife","Under 150",-1
+"Lab-Work","Under 150",-1
+"More-Movement","Under 150",-1
+"office-work","Under 150",-1
+"Office-work","Under 150",0.466666666666667
+"outdoor-work","Under 150",-1

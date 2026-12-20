@@ -1,0 +1,784 @@
+Run started: 2026-12-20 18:26:46.958578 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 12 cols
+Demographic columns: Timestamp, Language., Location.of.Leaving, Occupation, age, Length 
+Outcome columns:    Weight, Gender, Sensitivity, Performance 
+
+=== Output result of ONE-WAY ANOVA test over variables and factors ===
+[1] One-way ANOVA of group Timestamp regarding Weight p = NA
+[2] One-way ANOVA of group Timestamp regarding Gender p = NA
+[3] One-way ANOVA of group Timestamp regarding Sensitivity p = 0.5357527
+[4] One-way ANOVA of group Timestamp regarding Performance p = 0.04742915
+[5] One-way ANOVA of group Language. regarding Weight p = NA
+[6] One-way ANOVA of group Language. regarding Gender p = NA
+[7] One-way ANOVA of group Language. regarding Sensitivity p = 0.4583062
+[8] One-way ANOVA of group Language. regarding Performance p = 0.9503492
+[9] One-way ANOVA of group Location.of.Leaving regarding Weight p = NA
+[10] One-way ANOVA of group Location.of.Leaving regarding Gender p = NA
+[11] One-way ANOVA of group Location.of.Leaving regarding Sensitivity p = 0.1987847
+[12] One-way ANOVA of group Location.of.Leaving regarding Performance p = 0.002469243
+[13] One-way ANOVA of group Occupation regarding Weight p = NA
+[14] One-way ANOVA of group Occupation regarding Gender p = NA
+[15] One-way ANOVA of group Occupation regarding Sensitivity p = 0.2136862
+[16] One-way ANOVA of group Occupation regarding Performance p = 0.000000000000000000000000000000006318786
+[17] One-way ANOVA of group age regarding Weight p = NA
+[18] One-way ANOVA of group age regarding Gender p = NA
+[19] One-way ANOVA of group age regarding Sensitivity p = 0.2196422
+[20] One-way ANOVA of group age regarding Performance p = 0.2352037
+[21] One-way ANOVA of group Length regarding Weight p = NA
+[22] One-way ANOVA of group Length regarding Gender p = NA
+[23] One-way ANOVA of group Length regarding Sensitivity p = 0.4476238
+[24] One-way ANOVA of group Length regarding Performance p = 0.02049857
+
+=== Output result of TWO-WAY ANOVA test over variables and factors ===
+[1] Two-way ANOVA of Timestamp x Language. regarding Weight p = NA, NA, NA
+[2] Two-way ANOVA of Timestamp x Language. regarding Gender p = NA, NA, NA
+[3] Two-way ANOVA of Timestamp x Language. regarding Sensitivity p = 0.7158, 0.6188, 0.8547
+[4] Two-way ANOVA of Timestamp x Language. regarding Performance p = 0.006741, 0.111711, 0.023045
+[5] Two-way ANOVA of Timestamp x Location.of.Leaving regarding Weight p = NA, NA, NA
+[6] Two-way ANOVA of Timestamp x Location.of.Leaving regarding Gender p = NA, NA, NA
+[7] Two-way ANOVA of Timestamp x Location.of.Leaving regarding Sensitivity p = 0.6044, 0.8031, 0.4167
+[8] Two-way ANOVA of Timestamp x Location.of.Leaving regarding Performance p = 0.05432, 0.77375, 0.19128
+[9] Two-way ANOVA of Timestamp x Occupation regarding Weight p = NA, NA, NA
+[10] Two-way ANOVA of Timestamp x Occupation regarding Gender p = NA, NA, NA
+[11] Two-way ANOVA of Timestamp x Occupation regarding Sensitivity p = 0.6048, 0.8999, 0.3520
+[12] Two-way ANOVA of Timestamp x Occupation regarding Performance p = 0.1060, 0.8351, 0.9180
+[13] Two-way ANOVA of Timestamp x age regarding Weight p = NA, NA, NA
+[14] Two-way ANOVA of Timestamp x age regarding Gender p = NA, NA, NA
+[15] Two-way ANOVA of Timestamp x age regarding Sensitivity p = 0.06443, 0.03322, 0.02588
+[16] Two-way ANOVA of Timestamp x age regarding Performance p = 0.1951, 0.8959, 0.6347
+[17] Two-way ANOVA of Timestamp x Length regarding Weight p = NA, NA, NA
+[18] Two-way ANOVA of Timestamp x Length regarding Gender p = NA, NA, NA
+[19] Two-way ANOVA of Timestamp x Length regarding Sensitivity p = 0.3342, 0.6353, 0.1886
+[20] Two-way ANOVA of Timestamp x Length regarding Performance p = 0.02146, 0.37553, 0.06981
+[21] Two-way ANOVA of Language. x Location.of.Leaving regarding Weight p = NA, NA, NA
+[22] Two-way ANOVA of Language. x Location.of.Leaving regarding Gender p = NA, NA, NA
+[23] Two-way ANOVA of Language. x Location.of.Leaving regarding Sensitivity p = 0.4579, 0.2319, 0.6771
+[24] Two-way ANOVA of Language. x Location.of.Leaving regarding Performance p = 0.949501, 0.002175, 0.105630
+[25] Two-way ANOVA of Language. x Occupation regarding Weight p = NA, NA, NA
+[26] Two-way ANOVA of Language. x Occupation regarding Gender p = NA, NA, NA
+[27] Two-way ANOVA of Language. x Occupation regarding Sensitivity p = 0.4565, 0.1891, 0.2386
+[28] Two-way ANOVA of Language. x Occupation regarding Performance p = 0.942981577598794196148901392007246614, 0.000000000000000000000000000000007296, 0.727778765019797990731831305311061442
+[29] Two-way ANOVA of Language. x age regarding Weight p = NA, NA, NA
+[30] Two-way ANOVA of Language. x age regarding Gender p = NA, NA, NA
+[31] Two-way ANOVA of Language. x age regarding Sensitivity p = 0.4567, 0.2153, 0.1369
+[32] Two-way ANOVA of Language. x age regarding Performance p = 0.949759, 0.226795, 0.001718
+[33] Two-way ANOVA of Language. x Length regarding Weight p = NA, NA, NA
+[34] Two-way ANOVA of Language. x Length regarding Gender p = NA, NA, NA
+[35] Two-way ANOVA of Language. x Length regarding Sensitivity p = 0.4596, 0.4792, 0.8332
+[36] Two-way ANOVA of Language. x Length regarding Performance p = 0.9500, 0.0205, 0.4691
+[37] Two-way ANOVA of Location.of.Leaving x Occupation regarding Weight p = NA, NA, NA
+[38] Two-way ANOVA of Location.of.Leaving x Occupation regarding Gender p = NA, NA, NA
+[39] Two-way ANOVA of Location.of.Leaving x Occupation regarding Sensitivity p = 0.17985, 0.16481, 0.01033
+[40] Two-way ANOVA of Location.of.Leaving x Occupation regarding Performance p = 0.000141302743929571479001433553790, 0.000000000000000000000000000001769, 0.159349981817827252017494288338639
+[41] Two-way ANOVA of Location.of.Leaving x age regarding Weight p = NA, NA, NA
+[42] Two-way ANOVA of Location.of.Leaving x age regarding Gender p = NA, NA, NA
+[43] Two-way ANOVA of Location.of.Leaving x age regarding Sensitivity p = 0.19113, 0.29445, 0.09758
+[44] Two-way ANOVA of Location.of.Leaving x age regarding Performance p = 0.002046, 0.151088, 0.039506
+[45] Two-way ANOVA of Location.of.Leaving x Length regarding Weight p = NA, NA, NA
+[46] Two-way ANOVA of Location.of.Leaving x Length regarding Gender p = NA, NA, NA
+[47] Two-way ANOVA of Location.of.Leaving x Length regarding Sensitivity p = 0.1995, 0.4581, 0.4702
+[48] Two-way ANOVA of Location.of.Leaving x Length regarding Performance p = 0.001824, 0.010348, 0.076842
+[49] Two-way ANOVA of Occupation x age regarding Weight p = NA, NA, NA
+[50] Two-way ANOVA of Occupation x age regarding Gender p = NA, NA, NA
+[51] Two-way ANOVA of Occupation x age regarding Sensitivity p = 0.2161, 0.3389, 0.6714
+[52] Two-way ANOVA of Occupation x age regarding Performance p = 0.00000000000000000000000000000002321, 0.88355819743139440980428389593726024, 0.89107517263938418317081868735840544
+[53] Two-way ANOVA of Occupation x Length regarding Weight p = NA, NA, NA
+[54] Two-way ANOVA of Occupation x Length regarding Gender p = NA, NA, NA
+[55] Two-way ANOVA of Occupation x Length regarding Sensitivity p = 0.20295, 0.52167, 0.04068
+[56] Two-way ANOVA of Occupation x Length regarding Performance p = 0.000000000000000000000000000000009655, 0.200581525822772915867986398552602623, 0.607378019238835831217215854849200696
+[57] Two-way ANOVA of age x Length regarding Weight p = NA, NA, NA
+[58] Two-way ANOVA of age x Length regarding Gender p = NA, NA, NA
+[59] Two-way ANOVA of age x Length regarding Sensitivity p = 0.2228, 0.4469, 0.7934
+[60] Two-way ANOVA of age x Length regarding Performance p = 0.22919, 0.01772, 0.48338
+
+=== MANOVA Tests ===
+
+--- MANOVA (1): Location.of.Leaving (Location.of.Leaving) ---
+                     Df  Pillai approx F num Df den Df   Pr(>F)   
+Location.of.Leaving   8 0.10717   1.9374     32   2252 0.001283 **
+Residuals           563                                           
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+ Response Sensitivity :
+                     Df Sum Sq Mean Sq F value Pr(>F)
+Location.of.Leaving   8   4.72 0.59002  1.3877 0.1988
+Residuals           563 239.38 0.42519               
+
+ Response Performance :
+                     Df Sum Sq Mean Sq F value   Pr(>F)   
+Location.of.Leaving   8  14.89 1.86165  3.0233 0.002469 **
+Residuals           563 346.68 0.61577                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Th_AQ_Effect :
+                     Df Sum Sq Mean Sq F value   Pr(>F)   
+Location.of.Leaving   8  14.68 1.83494  2.8851 0.003715 **
+Residuals           563 358.07 0.63601                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Li_So_Effect :
+                     Df  Sum Sq Mean Sq F value Pr(>F)
+Location.of.Leaving   8   3.638 0.45481  0.9656  0.462
+Residuals           563 265.191 0.47103               
+
+
+--- MANOVA (2): Occupation (Occupation) ---
+            Df  Pillai approx F num Df den Df                Pr(>F)    
+Occupation   6 0.29708   7.5549     24   2260 < 0.00000000000000022 ***
+Residuals  565                                                         
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+ Response Sensitivity :
+             Df  Sum Sq Mean Sq F value Pr(>F)
+Occupation    6   3.568 0.59462  1.3967 0.2137
+Residuals   565 240.533 0.42572               
+
+ Response Performance :
+             Df  Sum Sq Mean Sq F value                Pr(>F)    
+Occupation    6  91.103 15.1838  31.718 < 0.00000000000000022 ***
+Residuals   565 270.470  0.4787                                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Th_AQ_Effect :
+             Df Sum Sq Mean Sq F value           Pr(>F)    
+Occupation    6  37.88  6.3133  10.652 0.00000000003155 ***
+Residuals   565 334.87  0.5927                             
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Li_So_Effect :
+             Df Sum Sq Mean Sq F value    Pr(>F)    
+Occupation    6  12.04  2.0066   4.415 0.0002247 ***
+Residuals   565 256.79  0.4545                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+--- MANOVA (3): age (age) ---
+           Df   Pillai approx F num Df den Df   Pr(>F)   
+age         3 0.046279    2.221     12   1701 0.009047 **
+Residuals 568                                            
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+ Response Sensitivity :
+             Df Sum Sq Mean Sq F value Pr(>F)
+age           3   1.89 0.63000  1.4774 0.2196
+Residuals   568 242.21 0.42643               
+
+ Response Performance :
+             Df Sum Sq Mean Sq F value Pr(>F)
+age           3   2.70 0.89873  1.4224 0.2352
+Residuals   568 358.88 0.63183               
+
+ Response Th_AQ_Effect :
+             Df Sum Sq Mean Sq F value     Pr(>F)    
+age           3  13.92  4.6405  7.3455 0.00007755 ***
+Residuals   568 358.83  0.6317                       
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Li_So_Effect :
+             Df  Sum Sq Mean Sq F value  Pr(>F)    
+age           3  10.668  3.5560  7.8239 0.00004 ***
+Residuals   568 258.162  0.4545                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+--- MANOVA (4): Length (Length) ---
+           Df   Pillai approx F num Df den Df Pr(>F)
+Length      5 0.044249   1.2662     20   2264 0.1908
+Residuals 566                                       
+ Response Sensitivity :
+             Df  Sum Sq Mean Sq F value Pr(>F)
+Length        5   2.033 0.40660  0.9507 0.4476
+Residuals   566 242.068 0.42768               
+
+ Response Performance :
+             Df Sum Sq Mean Sq F value Pr(>F)  
+Length        5   8.39 1.67846  2.6899 0.0205 *
+Residuals   566 353.18 0.62399                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Th_AQ_Effect :
+             Df Sum Sq Mean Sq F value Pr(>F)
+Length        5   5.94 1.18725  1.8319 0.1047
+Residuals   566 366.82 0.64809               
+
+ Response Li_So_Effect :
+             Df  Sum Sq Mean Sq F value Pr(>F)
+Length        5   2.023 0.40456  0.8582  0.509
+Residuals   566 266.807 0.47139               
+
+
+--- MANOVA (5): Weight (Weight) ---
+           Df   Pillai approx F num Df den Df  Pr(>F)  
+Weight      6 0.074662   1.7911     24   2260 0.01051 *
+Residuals 565                                          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+ Response Sensitivity :
+             Df  Sum Sq Mean Sq F value Pr(>F)
+Weight        6   3.076 0.51271  1.2019 0.3035
+Residuals   565 241.024 0.42659               
+
+ Response Performance :
+             Df Sum Sq Mean Sq F value Pr(>F)
+Weight        6   6.35 1.05778  1.6824 0.1229
+Residuals   565 355.23 0.62872               
+
+ Response Th_AQ_Effect :
+             Df Sum Sq Mean Sq F value  Pr(>F)  
+Weight        6   8.22 1.37029  2.1239 0.04901 *
+Residuals   565 364.53 0.64519                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Li_So_Effect :
+             Df Sum Sq Mean Sq F value  Pr(>F)  
+Weight        6   6.35 1.05837  2.2782 0.03503 *
+Residuals   565 262.48 0.46457                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+--- MANOVA (6): Gender (Gender) ---
+           Df   Pillai approx F num Df den Df    Pr(>F)    
+Gender      1 0.033821    4.962      4    567 0.0006146 ***
+Residuals 570                                              
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+ Response Sensitivity :
+             Df  Sum Sq Mean Sq F value   Pr(>F)   
+Gender        1   3.958  3.9584  9.3956 0.002278 **
+Residuals   570 240.142  0.4213                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Performance :
+             Df Sum Sq Mean Sq F value   Pr(>F)   
+Gender        1   5.06  5.0634  8.0955 0.004597 **
+Residuals   570 356.51  0.6255                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Th_AQ_Effect :
+             Df Sum Sq Mean Sq F value   Pr(>F)   
+Gender        1   4.98  4.9791  7.7169 0.005651 **
+Residuals   570 367.77  0.6452                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response Li_So_Effect :
+             Df  Sum Sq Mean Sq F value Pr(>F)
+Gender        1   0.697 0.69749  1.4827 0.2239
+Residuals   570 268.132 0.47041               
+
+
+=== ANOVA + TukeyHSD Post-Hoc Tests ===
+
+--- (1) Performance ~ Location.of.Leaving ---
+Anova Table (Type II tests)
+
+Response: Performance
+                    Sum Sq  Df F value   Pr(>F)   
+Location.of.Leaving  14.89   8  3.0233 0.002469 **
+Residuals           346.68 563                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Location.of.Leaving
+                                   diff        lwr         upr     p adj
+East Europ-Australia        -0.28266135 -2.8063097  2.24098704 0.9999938
+GCC-Australia               -0.79587633 -3.2427242  1.65097157 0.9846261
+Mediterranean-Australia     -0.90415414 -3.3562550  1.54794673 0.9664371
+North America-Australia     -0.73526654 -3.2589149  1.78838185 0.9925456
+Oceania-Australia           -1.37201698 -3.9153050  1.17127099 0.7587759
+Sudan-Australia              0.25667866 -3.1989692  3.71232654 0.9999998
+Sweden-Australia            -1.17494867 -3.6819391  1.33204180 0.8736783
+Yemen-Australia              0.35598134 -3.0996665  3.81162922 0.9999968
+GCC-East Europ              -0.51321498 -1.1569258  0.13049583 0.2426310
+Mediterranean-East Europ    -0.62149279 -1.2848913  0.04190574 0.0867879
+North America-East Europ    -0.45260519 -1.3448496  0.43963926 0.8157537
+Oceania-East Europ          -1.08935563 -2.0357238 -0.14298749 0.0109701
+Sudan-East Europ             0.53934002 -1.9843084  3.06298841 0.9991560
+Sweden-East Europ           -0.89228732 -1.7362661 -0.04830857 0.0290545
+Yemen-East Europ             0.63864270 -1.8850057  3.16229109 0.9971693
+Mediterranean-GCC           -0.10827781 -0.3498582  0.13330255 0.8993508
+North America-GCC            0.06060979 -0.5831010  0.70432060 0.9999984
+Oceania-GCC                 -0.57614065 -1.2929922  0.14071088 0.2328059
+Sudan-GCC                    1.05255500 -1.3942929  3.49940290 0.9190257
+Sweden-GCC                  -0.37907234 -0.9540189  0.19587426 0.5068539
+Yemen-GCC                    1.15185768 -1.2949902  3.59870558 0.8708658
+North America-Mediterranean  0.16888760 -0.4945109  0.83228614 0.9970483
+Oceania-Mediterranean       -0.46786284 -1.2024444  0.26671877 0.5557420
+Sudan-Mediterranean          1.16083281 -1.2912681  3.61293368 0.8672320
+Sweden-Mediterranean        -0.27079453 -0.8677012  0.32611217 0.8928537
+Yemen-Mediterranean          1.26013549 -1.1919654  3.71223636 0.8046136
+Oceania-North America       -0.63675044 -1.5831186  0.30961770 0.4776658
+Sudan-North America          0.99194521 -1.5317032  3.51559360 0.9510784
+Sweden-North America        -0.43968213 -1.2836609  0.40429662 0.7923990
+Yemen-North America          1.09124789 -1.4324005  3.61489628 0.9167308
+Sudan-Oceania                1.62869565 -0.9145923  4.17198363 0.5481317
+Sweden-Oceania               0.19706831 -0.7039382  1.09807478 0.9990012
+Yemen-Oceania                1.72799833 -0.8152896  4.27128631 0.4635582
+Sweden-Sudan                -1.43162733 -3.9386178  1.07536313 0.6966861
+Yemen-Sudan                  0.09930268 -3.3563452  3.55495056 1.0000000
+Yemen-Sweden                 1.53093001 -0.9760605  4.03792048 0.6129676
+
+Significant pairwise comparisons (p adj < 0.05):
+                         diff       lwr         upr      p adj
+Oceania-East Europ -1.0893556 -2.035724 -0.14298749 0.01097010
+Sweden-East Europ  -0.8922873 -1.736266 -0.04830857 0.02905448
+
+--- (2) Th_AQ_Effect ~ Location.of.Leaving ---
+Anova Table (Type II tests)
+
+Response: Th_AQ_Effect
+                    Sum Sq  Df F value   Pr(>F)   
+Location.of.Leaving  14.68   8  2.8851 0.003715 **
+Residuals           358.07 563                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Location.of.Leaving
+                                     diff         lwr       upr     p adj
+East Europ-Australia         0.7242261626 -1.84056075 3.2890131 0.9939658
+GCC-Australia                1.4826803435 -1.00405413 3.9694148 0.6439974
+Mediterranean-Australia      1.5639335529 -0.92813952 4.0560066 0.5761824
+North America-Australia      1.1939291161 -1.37085779 3.7587160 0.8778767
+Oceania-Australia            1.8213970102 -0.76334963 4.4061437 0.4107882
+Sudan-Australia              0.9732416778 -2.53873743 4.4852208 0.9946901
+Sweden-Australia             1.4833308740 -1.06452656 4.0311883 0.6736705
+Yemen-Australia              1.6677164723 -1.84426264 5.1796956 0.8652035
+GCC-East Europ               0.7584541810  0.10425011 1.4126583 0.0100204
+Mediterranean-East Europ     0.8397073903  0.16549466 1.5139201 0.0037317
+North America-East Europ     0.4697029535 -0.43708615 1.3764921 0.7975939
+Oceania-East Europ           1.0971708477  0.13537576 2.0589659 0.0122728
+Sudan-East Europ             0.2490155152 -2.31577139 2.8138024 0.9999980
+Sweden-East Europ            0.7591047114 -0.09863191 1.6168413 0.1312033
+Yemen-East Europ             0.9434903098 -1.62129660 3.5082772 0.9669073
+Mediterranean-GCC            0.0812532093 -0.16426520 0.3267716 0.9828259
+North America-GCC           -0.2887512274 -0.94295530 0.3654528 0.9071230
+Oceania-GCC                  0.3387166667 -0.38982041 1.0672537 0.8786391
+Sudan-GCC                   -0.5094386658 -2.99617314 1.9772958 0.9993808
+Sweden-GCC                   0.0006505305 -0.58366839 0.5849694 1.0000000
+Yemen-GCC                    0.1850361288 -2.30169835 2.6717706 0.9999997
+North America-Mediterranean -0.3700044368 -1.04421717 0.3042083 0.7410020
+Oceania-Mediterranean        0.2574634574 -0.48909272 1.0040196 0.9777281
+Sudan-Mediterranean         -0.5906918751 -3.08276495 1.9013812 0.9982188
+Sweden-Mediterranean        -0.0806026789 -0.68723967 0.5260343 0.9999765
+Yemen-Mediterranean          0.1037829195 -2.38829016 2.5958560 1.0000000
+Oceania-North America        0.6274678941 -0.33432720 1.5892630 0.5219180
+Sudan-North America         -0.2206874383 -2.78547435 2.3440995 0.9999992
+Sweden-North America         0.2894017579 -0.56833487 1.1471384 0.9805874
+Yemen-North America          0.4737873563 -2.09099955 3.0385743 0.9997122
+Sudan-Oceania               -0.8481553325 -3.43290197 1.7365913 0.9837348
+Sweden-Oceania              -0.3380661362 -1.25376010 0.5776278 0.9661819
+Yemen-Oceania               -0.1536805379 -2.73842718 2.4310661 1.0000000
+Sweden-Sudan                 0.5100891962 -2.03776824 3.0579466 0.9994772
+Yemen-Sudan                  0.6944747946 -2.81750432 4.2064539 0.9995228
+Yemen-Sweden                 0.1843855983 -2.36347184 2.7322430 0.9999998
+
+Significant pairwise comparisons (p adj < 0.05):
+                              diff       lwr      upr       p adj
+GCC-East Europ           0.7584542 0.1042501 1.412658 0.010020383
+Mediterranean-East Europ 0.8397074 0.1654947 1.513920 0.003731678
+Oceania-East Europ       1.0971708 0.1353758 2.058966 0.012272803
+
+--- (3) Performance ~ Occupation ---
+Anova Table (Type II tests)
+
+Response: Performance
+            Sum Sq  Df F value                Pr(>F)    
+Occupation  91.103   6  31.718 < 0.00000000000000022 ***
+Residuals  270.470 565                                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Occupation
+                                  diff         lwr         upr     p adj
+House Wife-Active-work     -0.78481941 -1.36755607 -0.20208275 0.0014775
+Lab-Work-Active-work       -0.44816654 -1.27059705  0.37426396 0.6743642
+More-Movement-Active-work  -0.40096847 -0.73356732 -0.06836962 0.0071318
+office-work-Active-work    -0.01590134 -0.46411511  0.43231243 0.9999999
+Office-work-Active-work    -1.03453658 -1.33539436 -0.73367881 0.0000000
+outdoor-work-Active-work   -0.97603345 -1.71314350 -0.23892340 0.0019252
+Lab-Work-House Wife         0.33665287 -0.59110597  1.26441170 0.9356057
+More-Movement-House Wife    0.38385094 -0.15925726  0.92695914 0.3591928
+office-work-House Wife      0.76891807  0.14824093  1.38959520 0.0050038
+Office-work-House Wife     -0.24971717 -0.77398802  0.27455368 0.7967554
+outdoor-work-House Wife    -0.19121404 -1.04425317  0.66182508 0.9944581
+More-Movement-Lab-Work      0.04719807 -0.74764559  0.84204173 0.9999975
+office-work-Lab-Work        0.43226520 -0.41747007  1.28200047 0.7416991
+Office-work-Lab-Work       -0.58637004 -1.36846329  0.19572320 0.2871354
+outdoor-work-Lab-Work      -0.52786691 -1.55960606  0.50387224 0.7364671
+office-work-More-Movement   0.38506713 -0.01025562  0.78038988 0.0619659
+Office-work-More-Movement  -0.63356811 -0.84781073 -0.41932549 0.0000000
+outdoor-work-More-Movement -0.57506498 -1.28126306  0.13113310 0.1963836
+Office-work-office-work    -1.01863524 -1.38765216 -0.64961832 0.0000000
+outdoor-work-office-work   -0.96013211 -1.72758850 -0.19267572 0.0043818
+outdoor-work-Office-work    0.05850313 -0.63331270  0.75031895 0.9999797
+
+Significant pairwise comparisons (p adj < 0.05):
+                                diff        lwr         upr              p adj
+House Wife-Active-work    -0.7848194 -1.3675561 -0.20208275 0.0014775356401282
+More-Movement-Active-work -0.4009685 -0.7335673 -0.06836962 0.0071317951626051
+Office-work-Active-work   -1.0345366 -1.3353944 -0.73367881 0.0000000004798730
+outdoor-work-Active-work  -0.9760335 -1.7131435 -0.23892340 0.0019251748473628
+office-work-House Wife     0.7689181  0.1482409  1.38959520 0.0050037810023493
+Office-work-More-Movement -0.6335681 -0.8478107 -0.41932549 0.0000000004798684
+Office-work-office-work   -1.0186352 -1.3876522 -0.64961832 0.0000000004799288
+outdoor-work-office-work  -0.9601321 -1.7275885 -0.19267572 0.0043817569087903
+
+--- (4) Th_AQ_Effect ~ Occupation ---
+Anova Table (Type II tests)
+
+Response: Th_AQ_Effect
+           Sum Sq  Df F value           Pr(>F)    
+Occupation  37.88   6  10.652 0.00000000003155 ***
+Residuals  334.87 565                             
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Occupation
+                                  diff         lwr       upr     p adj
+House Wife-Active-work      0.70428241  0.05586622 1.3526986 0.0232891
+Lab-Work-Active-work        0.11245862 -0.80266701 1.0275843 0.9998170
+More-Movement-Active-work   0.31951461 -0.05057104 0.6896003 0.1422473
+office-work-Active-work     0.17155465 -0.32717674 0.6702860 0.9498759
+Office-work-Active-work     0.71454833  0.37978125 1.0493154 0.0000000
+outdoor-work-Active-work    0.44439018 -0.37579864 1.2645790 0.6803422
+Lab-Work-House Wife        -0.59182378 -1.62414917 0.4405016 0.6187870
+More-Movement-House Wife   -0.38476780 -0.98908905 0.2195535 0.4918347
+office-work-House Wife     -0.53272776 -1.22336065 0.1579051 0.2543021
+Office-work-House Wife      0.01026592 -0.57309485 0.5936267 1.0000000
+outdoor-work-House Wife    -0.25989223 -1.20907634 0.6892919 0.9839204
+More-Movement-Lab-Work      0.20705599 -0.67737352 1.0914855 0.9929856
+office-work-Lab-Work        0.05909602 -0.88641186 1.0046039 0.9999966
+Office-work-Lab-Work        0.60208970 -0.26815230 1.4723317 0.3860620
+outdoor-work-Lab-Work       0.33193155 -0.81609364 1.4799567 0.9787226
+office-work-More-Movement  -0.14795996 -0.58783906 0.2919191 0.9549601
+Office-work-More-Movement   0.39503372  0.15664408 0.6334234 0.0000254
+outdoor-work-More-Movement  0.12487557 -0.66091722 0.9106684 0.9991915
+Office-work-office-work     0.54299368  0.13238532 0.9536020 0.0019640
+outdoor-work-office-work    0.27283553 -0.58111992 1.1267910 0.9649196
+outdoor-work-Office-work   -0.27015815 -1.03994768 0.4996314 0.9448907
+
+Significant pairwise comparisons (p adj < 0.05):
+                               diff        lwr       upr            p adj
+House Wife-Active-work    0.7042824 0.05586622 1.3526986 0.02328905396763
+Office-work-Active-work   0.7145483 0.37978125 1.0493154 0.00000001189295
+Office-work-More-Movement 0.3950337 0.15664408 0.6334234 0.00002537809274
+Office-work-office-work   0.5429937 0.13238532 0.9536020 0.00196395517780
+
+--- (5) Li_So_Effect ~ Occupation ---
+Anova Table (Type II tests)
+
+Response: Li_So_Effect
+           Sum Sq  Df F value    Pr(>F)    
+Occupation  12.04   6   4.415 0.0002247 ***
+Residuals  256.79 565                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Occupation
+                                  diff         lwr       upr     p adj
+House Wife-Active-work      0.48437312 -0.08343528 1.0521815 0.1525750
+Lab-Work-Active-work        0.07151336 -0.72984853 0.8728752 0.9999721
+More-Movement-Active-work   0.20601760 -0.11806089 0.5300961 0.4938014
+office-work-Active-work     0.27380785 -0.16292380 0.7105395 0.5112322
+Office-work-Active-work     0.42073621  0.12758566 0.7138868 0.0005036
+outdoor-work-Active-work    0.05488996 -0.66333717 0.7731171 0.9999888
+Lab-Work-House Wife        -0.41285976 -1.31685173 0.4911322 0.8271148
+More-Movement-House Wife   -0.27835552 -0.80755064 0.2508396 0.7101933
+office-work-House Wife     -0.21056527 -0.81534220 0.3942117 0.9469186
+Office-work-House Wife     -0.06363691 -0.57447725 0.4472034 0.9998019
+outdoor-work-House Wife    -0.42948316 -1.26066955 0.4017032 0.7272751
+More-Movement-Lab-Work      0.13450425 -0.63997750 0.9089860 0.9986600
+office-work-Lab-Work        0.20229449 -0.62567267 1.0302617 0.9911769
+Office-work-Lab-Work        0.34922285 -0.41283511 1.1112808 0.8247955
+outdoor-work-Lab-Work      -0.01662340 -1.02193196 0.9886852 1.0000000
+office-work-More-Movement   0.06779025 -0.31740532 0.4529858 0.9985556
+Office-work-More-Movement   0.21471861  0.00596435 0.4234729 0.0391468
+outdoor-work-More-Movement -0.15112765 -0.83923469 0.5369794 0.9950421
+Office-work-office-work     0.14692836 -0.21263526 0.5064920 0.8905976
+outdoor-work-office-work   -0.21891789 -0.96671397 0.5288782 0.9773331
+outdoor-work-Office-work   -0.36584625 -1.03993948 0.3082470 0.6786007
+
+Significant pairwise comparisons (p adj < 0.05):
+                               diff        lwr       upr        p adj
+Office-work-Active-work   0.4207362 0.12758566 0.7138868 0.0005035546
+Office-work-More-Movement 0.2147186 0.00596435 0.4234729 0.0391468190
+
+--- (6) Th_AQ_Effect ~ age ---
+Anova Table (Type II tests)
+
+Response: Th_AQ_Effect
+          Sum Sq  Df F value     Pr(>F)    
+age        13.92   3  7.3455 0.00007755 ***
+Residuals 358.83 568                       
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$age
+                       diff          lwr         upr     p adj
+30 - 45-18 - 30   0.3518965  0.128373383  0.57541954 0.0003303
+45 - 60-18 - 30   0.2580885  0.006677259  0.50949967 0.0416586
+Above 60-18 - 30 -0.1981485 -0.716086931  0.31978995 0.7576410
+45 - 60-30 - 45  -0.0938080 -0.300395558  0.11277956 0.6460544
+Above 60-30 - 45 -0.5500449 -1.047770834 -0.05231906 0.0235740
+Above 60-45 - 60 -0.4562370 -0.967095135  0.05462123 0.0989497
+
+Significant pairwise comparisons (p adj < 0.05):
+                       diff          lwr         upr        p adj
+30 - 45-18 - 30   0.3518965  0.128373383  0.57541954 0.0003303228
+45 - 60-18 - 30   0.2580885  0.006677259  0.50949967 0.0416585569
+Above 60-30 - 45 -0.5500449 -1.047770834 -0.05231906 0.0235739705
+
+--- (7) Li_So_Effect ~ age ---
+Anova Table (Type II tests)
+
+Response: Li_So_Effect
+           Sum Sq  Df F value  Pr(>F)    
+age        10.668   3  7.8239 0.00004 ***
+Residuals 258.162 568                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$age
+                       diff          lwr         upr     p adj
+30 - 45-18 - 30   0.3049266  0.115333680  0.49451957 0.0002295
+45 - 60-18 - 30   0.2227781  0.009530384  0.43602586 0.0366709
+Above 60-18 - 30 -0.1875739 -0.626890831  0.25174306 0.6895887
+45 - 60-30 - 45  -0.0821485 -0.257376693  0.09307969 0.6220330
+Above 60-30 - 45 -0.4925005 -0.914673106 -0.07032792 0.0146494
+Above 60-45 - 60 -0.4103520 -0.843663458  0.02295944 0.0708685
+
+Significant pairwise comparisons (p adj < 0.05):
+                       diff          lwr         upr       p adj
+30 - 45-18 - 30   0.3049266  0.115333680  0.49451957 0.000229543
+45 - 60-18 - 30   0.2227781  0.009530384  0.43602586 0.036670918
+Above 60-30 - 45 -0.4925005 -0.914673106 -0.07032792 0.014649405
+
+--- (8) Performance ~ Length ---
+Anova Table (Type II tests)
+
+Response: Performance
+          Sum Sq  Df F value Pr(>F)  
+Length      8.39   5  2.6899 0.0205 *
+Residuals 353.18 566                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Length
+                                diff         lwr       upr     p adj
+160 - 170-150 - 160      0.174912756 -0.08602789 0.4358534 0.3928623
+170 - 180-150 - 160      0.179906740 -0.07490833 0.4347218 0.3327845
+180 - 190-150 - 160      0.421536003  0.08355676 0.7595152 0.0052415
+more than 190-150 - 160 -0.006622890 -1.03547227 1.0222265 1.0000000
+Under 150-150 - 160      0.013970179 -0.92860889 0.9565493 1.0000000
+170 - 180-160 - 170      0.004993984 -0.23347494 0.2434629 0.9999999
+180 - 190-160 - 170      0.246623248 -0.07920903 0.5724555 0.2562459
+more than 190-160 - 170 -0.181535646 -1.20645893 0.8433876 0.9959260
+Under 150-160 - 170     -0.160942577 -1.09923465 0.7773495 0.9964994
+180 - 190-170 - 180      0.241629264 -0.07931836 0.5625769 0.2618981
+more than 190-170 - 180 -0.186529630 -1.20991052 0.8368513 0.9953376
+Under 150-170 - 180     -0.165936561 -1.10254358 0.7706705 0.9959209
+more than 190-180 - 190 -0.428158893 -1.47534928 0.6190315 0.8514002
+Under 150-180 - 190     -0.407565825 -1.37013113 0.5549995 0.8316197
+Under 150-more than 190  0.020593069 -1.34719092 1.3883771 1.0000000
+
+Significant pairwise comparisons (p adj < 0.05):
+                        diff        lwr       upr       p adj
+180 - 190-150 - 160 0.421536 0.08355676 0.7595152 0.005241515
+
+--- (9) Th_AQ_Effect ~ Weight ---
+Anova Table (Type II tests)
+
+Response: Th_AQ_Effect
+          Sum Sq  Df F value  Pr(>F)  
+Weight      8.22   6  2.1239 0.04901 *
+Residuals 364.53 565                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Weight
+                              diff         lwr        upr     p adj
+>=131 kg-<=55 kg       0.122748365 -0.73657769 0.98207442 0.9995618
+101-115 kg-<=55 kg    -0.057190528 -0.54329875 0.42891770 0.9998581
+116-130 kg-<=55 kg     0.079716689 -0.61840310 0.77783648 0.9998808
+56-70 kg-<=55 kg      -0.176146933 -0.56343995 0.21114609 0.8299139
+71-85 kg-<=55 kg       0.126594722 -0.25113782 0.50432726 0.9557406
+86-100 kg-<=55 kg     -0.081965302 -0.47425207 0.31032146 0.9962302
+101-115 kg->=131 kg   -0.179938894 -1.04781567 0.68793788 0.9963878
+116-130 kg->=131 kg   -0.043031677 -1.04516945 0.95910610 0.9999996
+56-70 kg->=131 kg     -0.298895299 -1.11553767 0.51774708 0.9329973
+71-85 kg->=131 kg      0.003846357 -0.80830558 0.81599829 1.0000000
+86-100 kg->=131 kg    -0.204713667 -1.02373613 0.61430880 0.9900392
+116-130 kg-101-115 kg  0.136907217 -0.57171120 0.84552564 0.9975594
+56-70 kg-101-115 kg   -0.118956405 -0.52486860 0.28695579 0.9772115
+71-85 kg-101-115 kg    0.183785250 -0.21301533 0.58058583 0.8173792
+86-100 kg-101-115 kg  -0.024774773 -0.43545437 0.38590482 0.9999973
+56-70 kg-116-130 kg   -0.255863622 -0.90071612 0.38898887 0.9037062
+71-85 kg-116-130 kg    0.046878033 -0.59227823 0.68603430 0.9999913
+86-100 kg-116-130 kg  -0.161681990 -0.80954599 0.48618201 0.9901210
+71-85 kg-56-70 kg      0.302741655  0.03601075 0.56947256 0.0145973
+86-100 kg-56-70 kg     0.094181632 -0.19278946 0.38115272 0.9600041
+86-100 kg-71-85 kg    -0.208560024 -0.48249140 0.06537135 0.2691960
+
+Significant pairwise comparisons (p adj < 0.05):
+                       diff        lwr       upr      p adj
+71-85 kg-56-70 kg 0.3027417 0.03601075 0.5694726 0.01459732
+
+--- (10) Sensitivity ~ Gender ---
+Anova Table (Type II tests)
+
+Response: Sensitivity
+           Sum Sq  Df F value   Pr(>F)   
+Gender      3.958   1  9.3956 0.002278 **
+Residuals 240.142 570                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Gender
+                  diff       lwr         upr     p adj
+Male-Female -0.1704285 -0.279636 -0.06122105 0.0022781
+
+Significant pairwise comparisons (p adj < 0.05):
+                  diff       lwr         upr       p adj
+Male-Female -0.1704285 -0.279636 -0.06122105 0.002278075
+
+--- (11) Performance ~ Gender ---
+Anova Table (Type II tests)
+
+Response: Performance
+          Sum Sq  Df F value   Pr(>F)   
+Gender      5.06   1  8.0955 0.004597 **
+Residuals 356.51 570                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Gender
+                 diff        lwr       upr     p adj
+Male-Female 0.1927542 0.05969225 0.3258161 0.0045971
+
+Significant pairwise comparisons (p adj < 0.05):
+                 diff        lwr       upr       p adj
+Male-Female 0.1927542 0.05969225 0.3258161 0.004597109
+
+--- (12) Th_AQ_Effect ~ Gender ---
+Anova Table (Type II tests)
+
+Response: Th_AQ_Effect
+          Sum Sq  Df F value   Pr(>F)   
+Gender      4.98   1  7.7169 0.005651 **
+Residuals 367.77 570                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = anova_model)
+
+$Gender
+                  diff        lwr         upr     p adj
+Male-Female -0.1911439 -0.3262918 -0.05599596 0.0056507
+
+Significant pairwise comparisons (p adj < 0.05):
+                  diff        lwr         upr       p adj
+Male-Female -0.1911439 -0.3262918 -0.05599596 0.005650715
+
+=== Two-Way Interaction Analyses (emmeans) ===
+
+--- Interaction [1]: Sensitivity ~ Location.of.Leaving * Occupation ---
+ contrast                                                      estimate        SE  df t.ratio p.value
+ (Mediterranean More-Movement) - (GCC Office-work)           -0.5625351 0.1414513 544  -3.977  0.0215
+ (Mediterranean More-Movement) - (Mediterranean Office-work) -0.6425090 0.1512261 544  -4.249  0.0076
+
+P value adjustment: tukey method for comparing a family of 28 estimates 
+
+--- Interaction [2]: Th_AQ_Effect ~ Location.of.Leaving * Occupation ---
+ contrast                                          estimate         SE  df t.ratio p.value
+ (GCC Active-work) - (GCC Office-work)           -0.8105994 0.12821351 544  -6.322 <0.0001
+ (GCC Active-work) - (Mediterranean Office-work) -0.8341259 0.14278721 544  -5.842 <0.0001
+ (GCC Active-work) - (Oceania Office-work)       -0.9241541 0.24681958 544  -3.744  0.0484
+ (GCC More-Movement) - (GCC Office-work)         -0.3858286 0.09266502 544  -4.164  0.0106
+
+P value adjustment: tukey method for comparing a family of 28 estimates 
+
+--- Interaction [3]: Performance ~ Location.of.Leaving * age ---
+
+
+
+P value adjustment: tukey method for comparing a family of 23 estimates 
+
+--- Interaction [4]: Th_AQ_Effect ~ Weight * Gender ---
+ contrast                               estimate        SE  df t.ratio p.value
+ (56-70 kg Female) - (56-70 kg Male)   0.5563516 0.1340422 558   4.151  0.0030
+ (71-85 kg Female) - (56-70 kg Male)   0.7541089 0.1471367 558   5.125 <0.0001
+ (86-100 kg Female) - (56-70 kg Male)  0.6932279 0.1837964 558   3.772  0.0130
+ (56-70 kg Male) - (71-85 kg Male)    -0.5784339 0.1261621 558  -4.585  0.0005
+
+P value adjustment: tukey method for comparing a family of 14 estimates 
+
+--- Interaction [5]: Li_So_Effect ~ Weight * Gender ---
+ contrast                               estimate        SE  df t.ratio p.value
+ (56-70 kg Female) - (56-70 kg Male)   0.4477995 0.1144730 558   3.912  0.0077
+ (71-85 kg Female) - (56-70 kg Male)   0.4729158 0.1256558 558   3.764  0.0133
+ (86-100 kg Female) - (56-70 kg Male)  0.6124746 0.1569635 558   3.902  0.0080
+ (56-70 kg Male) - (71-85 kg Male)    -0.5552291 0.1077434 558  -5.153 <0.0001
+
+P value adjustment: tukey method for comparing a family of 14 estimates 
+
+Run finished: 2026-12-20 18:33:16.634806 

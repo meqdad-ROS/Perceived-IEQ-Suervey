@@ -1,0 +1,11 @@
+Dataset,Construct,n_items,Items,Raw_Alpha,Std_Alpha,McDonald_Omega_t,Spearman_Brown_2item
+Pooled (N=572/demo),SEN,4,"SEN_AQ, SEN_TC, SEN_SQ, SEN_LQ",-0.044,-0.042,0.098,NA
+Pooled (N=572/demo),RES,4,"RES_AQ, RES_TC, RES_SQ, RES_LQ",0.151,0.154,0.166,NA
+Pooled (N=572/demo),TAI,3,"IMP_AQ, IMP_TC, SYM_IMP",-0.063,-0.064,0.16,NA
+Pooled (N=572/demo),LSI,2,"IMP_SQ, IMP_LQ",-0.079,-0.079,NA,-0.079
+Wave 2,SEN,4,"SEN_AQ, SEN_TC, SEN_SQ, SEN_LQ",-0.071,-0.063,0.16,NA
+Wave 2,RES,4,"RES_AQ, RES_TC, RES_SQ, RES_LQ",-0.026,-0.024,0.095,NA
+Wave 2,TAI_2,3,"IMP_AQ, IMP_TC, IEQ_INFO",0.121,0.12,0.161,NA
+Wave 2,LSI_2,2,"IMP_SQ, IMP_LQ",-0.037,-0.037,NA,-0.037
+Wave 2,CMB,3,"CMB_TL, CMB_AN, CULT_PREF",-0.035,-0.028,0.206,NA
+Wave 2,ATT,4,"ATT_AQ, ATT_TC, ATT_SQ, ATT_LQ",-0.192,-0.189,0.213,NA

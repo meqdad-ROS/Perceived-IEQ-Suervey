@@ -1,0 +1,55 @@
+Run started: 2026-12-19 19:46:54 
+Data file: First Data Set.xlsx 
+Sheet: Real question 
+Rows: 364  Columns: 21 
+
+Grouping variable: Gender 
+Numeric variables : 13 
+   AQ sensitivity, TC sensitivity, SQ sensitivity, LQ sensitivity, Performance under AQ, Performance under TC, Performance under LQ, Performance under SQ, Effect - LQ, Effect - SQ, Effect - AQ, Effect - TC, Other AQ - conditions 
+
+              variable   n mean    sd median q1 q3
+        AQ sensitivity 364 3.81 1.028      4  3  5
+        TC sensitivity 364 4.09 0.952      4  4  5
+        SQ sensitivity 364 4.14 0.969      4  4  5
+        LQ sensitivity 364 4.01 1.029      4  3  5
+  Performance under AQ 364 2.61 1.218      3  2  3
+  Performance under TC 364 2.24 1.264      2  1  3
+  Performance under LQ 364 2.68 1.187      3  2  4
+  Performance under SQ 364 2.44 1.180      2  1  3
+           Effect - LQ 364 3.19 1.158      3  2  4
+           Effect - SQ 364 3.55 1.185      4  3  5
+           Effect - AQ 364 3.88 1.082      4  3  5
+           Effect - TC 364 3.86 1.084      4  3  5
+ Other AQ - conditions 364 3.96 1.059      4  3  5
+              variable  group   n mean    sd
+        AQ sensitivity Female 159 3.87 1.072
+        AQ sensitivity   Male 205 3.77 0.992
+        TC sensitivity Female 159 4.17 0.989
+        TC sensitivity   Male 205 4.02 0.921
+        SQ sensitivity Female 159 4.31 0.864
+        SQ sensitivity   Male 205 4.00 1.027
+        LQ sensitivity Female 159 4.16 1.037
+        LQ sensitivity   Male 205 3.88 1.008
+  Performance under AQ Female 159 2.55 1.286
+  Performance under AQ   Male 205 2.66 1.163
+  Performance under TC Female 159 2.23 1.297
+  Performance under TC   Male 205 2.25 1.241
+  Performance under LQ Female 159 2.69 1.186
+  Performance under LQ   Male 205 2.67 1.190
+  Performance under SQ Female 159 2.31 1.207
+  Performance under SQ   Male 205 2.54 1.153
+           Effect - LQ Female 159 3.11 1.175
+           Effect - LQ   Male 205 3.25 1.144
+           Effect - SQ Female 159 3.64 1.121
+           Effect - SQ   Male 205 3.49 1.231
+           Effect - AQ Female 159 4.09 1.052
+           Effect - AQ   Male 205 3.72 1.079
+           Effect - TC Female 159 3.97 1.087
+           Effect - TC   Male 205 3.77 1.076
+ Other AQ - conditions Female 159 4.10 1.020
+ Other AQ - conditions   Male 205 3.84 1.078
+
+Female   Male 
+   159    205 
+
+Analysis completed. Results saved to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/All-Dataandother R code/result/R-code_DensityPlot 

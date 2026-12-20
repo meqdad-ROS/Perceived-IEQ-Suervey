@@ -1,0 +1,61 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-1.22722580055403
+"coefficients",2,"Sensitivity",0.215732467463168
+"coefficients",3,"Li_So_Effect",0.918531652213871
+"coefficients",4,"Performance",-0.073173831031663
+"coefficients",5,"Location.of.LeavingEast Europ",0.596460008123617
+"coefficients",6,"Location.of.LeavingGCC",1.1147125030765
+"coefficients",7,"Location.of.LeavingMediterranean",1.10091675621225
+"coefficients",8,"Location.of.LeavingNorth America",1.04397016083869
+"coefficients",9,"Location.of.LeavingOceania",1.20510286494011
+"coefficients",10,"Location.of.LeavingSudan",1.06257404840285
+"coefficients",11,"Location.of.LeavingSweden",0.984303545023672
+"coefficients",12,"Location.of.LeavingYemen",1.43656175044074
+"coefficients",13,"OccupationHouse Wife",0.168131938665165
+"coefficients",14,"OccupationLab-Work",0.0707407909997678
+"coefficients",15,"OccupationMore-Movement",0.118539141318578
+"coefficients",16,"Occupationoffice-work",-0.126611292826319
+"coefficients",17,"OccupationOffice-work",0.177984566632697
+"coefficients",18,"Occupationoutdoor-work",0.233744261924318
+"coefficients",19,"Sensitivity:Location.of.LeavingEast Europ",-0.314605159531857
+"coefficients",20,"Sensitivity:Location.of.LeavingGCC",-0.106118606100232
+"coefficients",21,"Sensitivity:Location.of.LeavingMediterranean",-0.121777145568237
+"coefficients",22,"Sensitivity:Location.of.LeavingNorth America",-0.12291926478087
+"coefficients",23,"Sensitivity:Location.of.LeavingOceania",-0.209649318309274
+"coefficients",24,"Sensitivity:Location.of.LeavingSudan",NA
+"coefficients",25,"Sensitivity:Location.of.LeavingSweden",NA
+"coefficients",26,"Sensitivity:Location.of.LeavingYemen",NA
+"coefficients",27,"Sensitivity:OccupationHouse Wife",0.239829228233967
+"coefficients",28,"Sensitivity:OccupationLab-Work",-0.284873920938966
+"coefficients",29,"Sensitivity:OccupationMore-Movement",0.111095312333422
+"coefficients",30,"Sensitivity:Occupationoffice-work",-0.0844589247682052
+"coefficients",31,"Sensitivity:OccupationOffice-work",0.0738686168533064
+"coefficients",32,"Sensitivity:Occupationoutdoor-work",0.329537815950285
+"coefficients",33,"Li_So_Effect:Location.of.LeavingEast Europ",0.104999993192008
+"coefficients",34,"Li_So_Effect:Location.of.LeavingGCC",0.140591922906573
+"coefficients",35,"Li_So_Effect:Location.of.LeavingMediterranean",0.0434519615648346
+"coefficients",36,"Li_So_Effect:Location.of.LeavingNorth America",-0.191389821304961
+"coefficients",37,"Li_So_Effect:Location.of.LeavingOceania",0.214844490894868
+"coefficients",38,"Li_So_Effect:Location.of.LeavingSudan",NA
+"coefficients",39,"Li_So_Effect:Location.of.LeavingSweden",NA
+"coefficients",40,"Li_So_Effect:Location.of.LeavingYemen",NA
+"coefficients",41,"Li_So_Effect:OccupationHouse Wife",-0.054232174450538
+"coefficients",42,"Li_So_Effect:OccupationLab-Work",0.294472138291181
+"coefficients",43,"Li_So_Effect:OccupationMore-Movement",-0.0741742829623326
+"coefficients",44,"Li_So_Effect:Occupationoffice-work",-0.0233422966100713
+"coefficients",45,"Li_So_Effect:OccupationOffice-work",-0.282295289622923
+"coefficients",46,"Li_So_Effect:Occupationoutdoor-work",-0.580320932900237
+"coefficients",47,"Performance:Location.of.LeavingEast Europ",0.180661491231182
+"coefficients",48,"Performance:Location.of.LeavingGCC",0.0120727948261986
+"coefficients",49,"Performance:Location.of.LeavingMediterranean",0.000736888086923978
+"coefficients",50,"Performance:Location.of.LeavingNorth America",-0.370175662840845
+"coefficients",51,"Performance:Location.of.LeavingOceania",-0.00372788377140521
+"coefficients",52,"Performance:Location.of.LeavingSudan",NA
+"coefficients",53,"Performance:Location.of.LeavingSweden",NA
+"coefficients",54,"Performance:Location.of.LeavingYemen",NA
+"coefficients",55,"Performance:OccupationHouse Wife",-0.243664161353489
+"coefficients",56,"Performance:OccupationLab-Work",-0.0665793490373523
+"coefficients",57,"Performance:OccupationMore-Movement",-0.171848372716955
+"coefficients",58,"Performance:Occupationoffice-work",0.0922407395830683
+"coefficients",59,"Performance:OccupationOffice-work",-0.143883868665582
+"coefficients",60,"Performance:Occupationoutdoor-work",-0.556354634835569

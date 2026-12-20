@@ -1,0 +1,142 @@
+Sourced plotting helper: SecondDataSet/SRC_R_CodeSecondDataSets/plotpdf.R 
+=== S_04 Performance Factor Analysis ===
+Run timestamp: 2026-12-19 23:22:17 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Plots directory : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_S04 
+
+Raw data: 219 rows x 41 cols
+Complete rows: 211 
+
+Subset summaries:
+ Performance_decrease_if_excessive_noise_or_complete_silence
+ Min.   :1.000                                              
+ 1st Qu.:3.000                                              
+ Median :4.000                                              
+ Mean   :3.716                                              
+ 3rd Qu.:5.000                                              
+ Max.   :5.000                                              
+ Performance_decrease_if_lighting_not_in_comfort_range
+ Min.   :1.000                                        
+ 1st Qu.:3.000                                        
+ Median :3.000                                        
+ Mean   :3.403                                        
+ 3rd Qu.:4.000                                        
+ Max.   :5.000                                        
+ When_thermal_lighting_discomfort_combined_how_does_this_impact_work If_yes_how_much_does_it_affect_work
+ Min.   :1.000                                                       Min.   :1.000                      
+ 1st Qu.:3.000                                                       1st Qu.:3.000                      
+ Median :4.000                                                       Median :4.000                      
+ Mean   :3.915                                                       Mean   :3.479                      
+ 3rd Qu.:5.000                                                       3rd Qu.:4.000                      
+ Max.   :5.000                                                       Max.   :5.000                      
+ IEQ_improvement_boosts_performance
+ Min.   :1.000                     
+ 1st Qu.:4.000                     
+ Median :5.000                     
+ Mean   :4.398                     
+ 3rd Qu.:5.000                     
+ Max.   :5.000                     
+ Work_effectively_if_only_thermal_comfort_is_not.optimal
+ Min.   :1.000                                          
+ 1st Qu.:2.000                                          
+ Median :3.000                                          
+ Mean   :2.991                                          
+ 3rd Qu.:4.000                                          
+ Max.   :5.000                                          
+ Work_effectively_if_only_air_quality_is_not.optimal
+ Min.   :1.000                                      
+ 1st Qu.:2.000                                      
+ Median :3.000                                      
+ Mean   :3.133                                      
+ 3rd Qu.:4.000                                      
+ Max.   :5.000                                      
+ Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences
+ Min.   :1.000                                                                    
+ 1st Qu.:2.000                                                                    
+ Median :3.000                                                                    
+ Mean   :3.062                                                                    
+ 3rd Qu.:4.000                                                                    
+ Max.   :5.000                                                                    
+ Work_Effective_even_if_noise_sound_isnt_ideal
+ Min.   :1.000                                
+ 1st Qu.:2.000                                
+ Median :3.000                                
+ Mean   :3.005                                
+ 3rd Qu.:4.000                                
+ Max.   :5.000                                
+ Do_cultur_personal_preferences_affect_your_comfort Sensitive_to_air_quality_changes
+ Min.   :1.000                                      Min.   :1.000                   
+ 1st Qu.:3.000                                      1st Qu.:3.000                   
+ Median :4.000                                      Median :4.000                   
+ Mean   :3.754                                      Mean   :3.697                   
+ 3rd Qu.:5.000                                      3rd Qu.:5.000                   
+ Max.   :5.000                                      Max.   :5.000                   
+ Sensitive_to_thermal_condition_changes Sensitive_to_noise_sound_changes Sensitive_to_light_level_changes
+ Min.   :1.000                          Min.   :1.000                    Min.   :1.000                   
+ 1st Qu.:3.000                          1st Qu.:3.000                    1st Qu.:3.000                   
+ Median :4.000                          Median :4.000                    Median :4.000                   
+ Mean   :3.853                          Mean   :3.839                    Mean   :3.744                   
+ 3rd Qu.:5.000                          3rd Qu.:5.000                    3rd Qu.:5.000                   
+ Max.   :5.000                          Max.   :5.000                    Max.   :5.000                   
+ Do_air_quality_changes_directly_impact_productivity Do_thermal_changes_directly_impact_productivity
+ Min.   :1.000                                       Min.   :1.000                                  
+ 1st Qu.:3.000                                       1st Qu.:3.000                                  
+ Median :4.000                                       Median :4.000                                  
+ Mean   :3.882                                       Mean   :3.991                                  
+ 3rd Qu.:5.000                                       3rd Qu.:5.000                                  
+ Max.   :5.000                                       Max.   :5.000                                  
+ Do_noise_changes_directly_impact_productivity Do_lighting_changes_directly_impact_productivity
+ Min.   :1.000                                 Min.   :1.000                                   
+ 1st Qu.:3.000                                 1st Qu.:3.000                                   
+ Median :4.000                                 Median :4.000                                   
+ Mean   :3.825                                 Mean   :3.739                                   
+ 3rd Qu.:5.000                                 3rd Qu.:5.000                                   
+ Max.   :5.000                                 Max.   :5.000                                   
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.000   3.000   4.000   3.754   5.000   5.000 
+ Informed_about_IEQ_parameters Performance_decrease_if_air_quality_is_poor
+ Min.   :1.000                 Min.   :1.000                              
+ 1st Qu.:3.000                 1st Qu.:3.000                              
+ Median :4.000                 Median :4.000                              
+ Mean   :3.611                 Mean   :3.697                              
+ 3rd Qu.:4.000                 3rd Qu.:4.000                              
+ Max.   :5.000                 Max.   :5.000                              
+ Performance_decrease_if_thermal_conditions_not_in_comfort_range
+ Min.   :1.000                                                  
+ 1st Qu.:3.000                                                  
+ Median :4.000                                                  
+ Mean   :3.768                                                  
+ 3rd Qu.:5.000                                                  
+ Max.   :5.000                                                  
+
+
+sensitivity.IEQ.change:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.854   3.413   3.955   3.780   4.212   4.687 
+
+high.performance:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  2.146   2.605   3.029   3.047   3.471   3.912 
+
+belief.about.IEQ:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  2.572   3.563   3.919   3.861   4.183   4.368 
+
+effect.on.performancedue.light.noise:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.9132  3.3275  3.8022  3.7663  4.2759  5.0434 
+
+decreas.Perf.due.air.therm:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.743   3.258   3.826   3.708   4.134   4.622 
+No id variables; using all as measure variables
+Saved PDF : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_04_Performance_factor_plots.pdf 
+Saved PNGs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_S04 
+Saved TXT : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_04_Performance_factor_summary.txt 
+Saved CSVs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Files written (S_04 + plots):
+[1] "S_04 Performance FA"                 "S_04_factor_loadings.csv"           
+[3] "S_04_factor_summary.csv"             "S_04_factored_data.csv"             
+[5] "S_04_missingness.csv"                "S_04_Performance_factor_plots.pdf"  
+[7] "S_04_Performance_factor_summary.txt"
+There were 50 or more warnings (use warnings() to see the first 50)

@@ -1,0 +1,65 @@
+"request","outcome_level","average_predicted_probability"
+"No, I have never needed to","4",0.00278174237564551
+"No, I have never needed to","5",0.00281009669180031
+"No, I have never needed to","7",0.00579193164485866
+"No, I have never needed to","8",0.0122270130928943
+"No, I have never needed to","9",0.0127653811891134
+"No, I have never needed to","10",0.0200124446121676
+"No, I have never needed to","11",0.0315815109012745
+"No, I have never needed to","12",0.0864160193440996
+"No, I have never needed to","13",0.0674510922537582
+"No, I have never needed to","14",0.100140874435098
+"No, I have never needed to","15",0.144444768524881
+"No, I have never needed to","16",0.186892468560166
+"No, I have never needed to","17",0.107707075355925
+"No, I have never needed to","18",0.0979901790040327
+"No, I have never needed to","19",0.0266074425641053
+"No, I have never needed to","20",0.0943799594501789
+"No, but I have considered it","4",0.0122610503480445
+"No, but I have considered it","5",0.0120287359281883
+"No, but I have considered it","7",0.0237692204625495
+"No, but I have considered it","8",0.0463355385083089
+"No, but I have considered it","9",0.0438667314263304
+"No, but I have considered it","10",0.0615809302138228
+"No, but I have considered it","11",0.083758197448561
+"No, but I have considered it","12",0.17495040326038
+"No, but I have considered it","13",0.101377745848279
+"No, but I have considered it","14",0.115181654585638
+"No, but I have considered it","15",0.118427627359272
+"No, but I have considered it","16",0.102492413249673
+"No, but I have considered it","17",0.0423378889702505
+"No, but I have considered it","18",0.0310054365006681
+"No, but I have considered it","19",0.00739401302165174
+"No, but I have considered it","20",0.0232324128683816
+"Yes, occasionally","4",0.00567374702444861
+"Yes, occasionally","5",0.00567985082543928
+"Yes, occasionally","7",0.0115500145925942
+"Yes, occasionally","8",0.0237404218224685
+"Yes, occasionally","9",0.0239481762005535
+"Yes, occasionally","10",0.0360395275499598
+"Yes, occasionally","11",0.053695138047533
+"Yes, occasionally","12",0.131542252665357
+"Yes, occasionally","13",0.0905454322802524
+"Yes, occasionally","14",0.119205479906677
+"Yes, occasionally","15",0.1463925951454
+"Yes, occasionally","16",0.154317320142286
+"Yes, occasionally","17",0.0742310226050013
+"Yes, occasionally","18",0.0594892556505392
+"Yes, occasionally","19",0.0149293621536715
+"Yes, occasionally","20",0.0490204033878189
+"Yes, frequently","4",0.00236407868577491
+"Yes, frequently","5",0.00239132966484244
+"Yes, frequently","7",0.00493866377472481
+"Yes, frequently","8",0.0104682488049575
+"Yes, frequently","9",0.0109886256156423
+"Yes, frequently","10",0.0173435964704481
+"Yes, frequently","11",0.0276428477675472
+"Yes, frequently","12",0.077192791911627
+"Yes, frequently","13",0.061708854752022
+"Yes, frequently","14",0.0938530785054437
+"Yes, frequently","15",0.140075296180858
+"Yes, frequently","16",0.189956043276838
+"Yes, frequently","17",0.114454795999611
+"Yes, frequently","18",0.107796474508658
+"Yes, frequently","19",0.0299461547245104
+"Yes, frequently","20",0.108879119356494

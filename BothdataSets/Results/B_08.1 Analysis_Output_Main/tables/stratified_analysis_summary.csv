@@ -1,0 +1,30 @@
+"Stratify_By","Stratum","N_Obs","R_Squared"
+"Location.of.Leaving","Location.of.Leaving_East Europ",15,0.153348761389499
+"Location.of.Leaving","Location.of.Leaving_GCC",366,0.241090204348037
+"Location.of.Leaving","Location.of.Leaving_Mediterranean",142,0.212312388609607
+"Location.of.Leaving","Location.of.Leaving_North America",15,0.807703762759341
+"Location.of.Leaving","Location.of.Leaving_Oceania",12,0.265930376088465
+"Location.of.Leaving","Location.of.Leaving_Sweden",19,0.441579450143471
+"Occupation","Occupation_office-work",34,0.0587814807488375
+"Occupation","Occupation_Active-work",54,0.122019937913546
+"Occupation","Occupation_Office-work",325,0.181125132326126
+"Occupation","Occupation_outdoor-work",9,0.855627327658883
+"Occupation","Occupation_House Wife",16,0.337468793368874
+"Occupation","Occupation_More-Movement",127,0.275281110002764
+"age","age_30 - 45",285,0.234823911745398
+"age","age_18 - 30",119,0.377383037545095
+"age","age_45 - 60",150,0.135837983200941
+"age","age_Above 60",18,0.578546118836224
+"Length","Length_150 - 160",134,0.265287146625284
+"Length","Length_170 - 180",190,0.232040259544018
+"Length","Length_160 - 170",170,0.24037409092128
+"Length","Length_180 - 190",67,0.171458618844754
+"Weight","Weight_56-70 kg",144,0.258022272100022
+"Weight","Weight_<=55 kg",51,0.294525818297402
+"Weight","Weight_101-115 kg",45,0.164852986270589
+"Weight","Weight_86-100 kg",131,0.270421522768383
+"Weight","Weight_71-85 kg",177,0.209879914488863
+"Weight","Weight_>=131 kg",9,0.526912476764432
+"Weight","Weight_116-130 kg",15,0.549759898715878
+"Gender","Gender_Female",224,0.302257761023329
+"Gender","Gender_Male",348,0.202248120967109

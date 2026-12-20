@@ -1,0 +1,63 @@
+R version 4.5.2 (2025-10-31)
+Platform: x86_64-pc-linux-gnu
+Running under: Ubuntu 26.04.1 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
+LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C               LC_TIME=en_US.UTF-8       
+ [4] LC_COLLATE=en_US.UTF-8     LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                  LC_ADDRESS=C              
+[10] LC_TELEPHONE=C             LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: Asia/Riyadh
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices datasets  utils     methods   base     
+
+other attached packages:
+ [1] DescTools_0.99.60    rsm_2.10.6           kSamples_1.2-12      SuppDists_1.1-9.9   
+ [5] plyr_1.8.9           corrplot_0.95        multcomp_1.4-30      TH.data_1.1-5       
+ [9] survival_3.8-6       mvtnorm_1.3-7        car_3.1-5            carData_3.0-6       
+[13] semPlot_1.1.8        tidyr_1.3.2          lavaan_0.6-21        scales_1.4.0        
+[17] patchwork_1.3.2      ggtext_0.2.0         dplyr_1.2.1          gridExtra_2.3       
+[21] reshape2_1.4.5       splithalf_0.8.2      ltm_1.2-0            polycor_0.8-2       
+[25] msm_1.8.2            MASS_7.3-65          ggplot2_4.0.3        R6_2.6.1            
+[29] GPArotation_2026.4-1 psych_2.6.5          readxl_1.5.0        
+
+loaded via a namespace (and not attached):
+  [1] splines_4.5.2         tibble_3.3.1          cellranger_1.1.0      XML_3.99-0.23        
+  [5] rpart_4.1.24          factoextra_2.0.0      lifecycle_1.0.5       rstatix_0.7.3        
+  [9] Rdpack_2.6.6          ordinal_2026.7-26     lattice_0.22-9        rockchalk_1.8.164    
+ [13] backports_1.5.1       magrittr_2.0.5        openxlsx_4.2.8.1      Hmisc_5.2-5          
+ [17] rmarkdown_2.31        otel_0.2.0            qgraph_1.9.8          zip_2.3.3            
+ [21] gld_2.6.8             pbapply_1.7-4         minqa_1.2.8           RColorBrewer_1.1-3   
+ [25] abind_1.4-8           expm_1.0-0            quadprog_1.5-8        purrr_1.2.2          
+ [29] nnet_7.3-20           sandwich_3.1-1        ggrepel_0.9.8         arm_1.15-3           
+ [33] codetools_0.2-20      xml2_1.5.2            tidyselect_1.2.1      farver_2.1.2         
+ [37] lme4_2.0-1            stats4_4.5.2          base64enc_0.1-6       e1071_1.7-17         
+ [41] Formula_1.2-5         emmeans_2.0.3         systemfonts_1.3.3     tools_4.5.2          
+ [45] ragg_1.5.2            Rcpp_1.1.1-1.1        glue_1.8.1            mnormt_2.1.2         
+ [49] xfun_0.62             mgcv_1.9-4            admisc_0.40           withr_3.0.2          
+ [53] numDeriv_2016.8-1.1   fastmap_1.2.0         boot_1.3-32           digest_0.6.39        
+ [57] mi_1.2                estimability_1.5.1    textshaping_1.1.0     colorspace_2.1-2     
+ [61] gtools_3.9.5          jpeg_0.1-11           generics_0.1.4        renv_1.1.7           
+ [65] data.table_1.18.4     corpcor_1.6.10        robustbase_0.99-7     class_7.3-23         
+ [69] httr_1.4.8            htmlwidgets_1.6.4     pkgconfig_2.0.3       sem_3.1-16           
+ [73] gtable_0.3.6          Exact_3.3             lmtest_0.9-40         S7_0.2.2             
+ [77] htmltools_0.5.9       brant_0.3-0           lmom_3.3              png_0.1-9            
+ [81] reformulas_0.4.4      knitr_1.51            rstudioapi_0.18.0     tzdb_0.5.0           
+ [85] coda_0.19-4.1         checkmate_2.3.4       nlme_3.1-168          nloptr_2.2.1         
+ [89] proxy_0.4-29          zoo_1.8-15            stringr_1.6.0         rootSolve_1.8.2.4    
+ [93] parallel_4.5.2        foreign_0.8-91        pillar_1.11.1         grid_4.5.2           
+ [97] vctrs_0.7.3           ggpubr_0.6.3          OpenMx_2.22.11        ucminf_1.2.3         
+[101] xtable_1.8-8          cluster_2.1.8.2       htmlTable_2.5.0       evaluate_1.0.5       
+[105] pbivnorm_0.6.0        readr_2.2.0           cli_3.6.6             kutils_1.73          
+[109] compiler_4.5.2        rlang_1.2.0           ggsignif_0.6.4        labeling_0.4.3       
+[113] fdrtool_1.2.18        forcats_1.0.1         fs_2.1.0              stringi_1.8.7        
+[117] viridisLite_0.4.3     lisrelToR_0.3         Matrix_1.7-4          hms_1.1.4            
+[121] glasso_1.11           haven_2.5.5           rbibutils_2.4.1       gridtext_0.1.6       
+[125] broom_1.0.13          igraph_2.3.1          RcppParallel_5.1.11-2 DEoptimR_1.1-4       

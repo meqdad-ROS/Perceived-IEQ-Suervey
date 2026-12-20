@@ -1,0 +1,16 @@
+Mediation models: 24 | bootstrap draws each: 1000 
+
+*** ERROR in T19: numbers of columns of arguments do not match
+Call stack (innermost last):
+   tryCatch(withCallingHandlers(fn(ctx), warning = function(w) {
+   tryCatchList(expr, classes, parentenv, handlers)
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   do.call(rbind, run_jobs(nrow(jobs), worker))
+   (function (..., deparse.level = 1) 
+   rbind(deparse.level, ...)
+   stop("numbers of columns of arguments do not match")
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))

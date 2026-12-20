@@ -1,0 +1,55 @@
+"Var1","Var2","Freq"
+"Australia","150 - 160",1
+"East Europ","150 - 160",2
+"GCC","150 - 160",92
+"Mediterranean","150 - 160",35
+"North America","150 - 160",2
+"Oceania","150 - 160",2
+"Sudan","150 - 160",0
+"Sweden","150 - 160",0
+"Yemen","150 - 160",0
+"Australia","160 - 170",0
+"East Europ","160 - 170",3
+"GCC","160 - 170",97
+"Mediterranean","160 - 170",55
+"North America","160 - 170",2
+"Oceania","160 - 170",3
+"Sudan","160 - 170",0
+"Sweden","160 - 170",9
+"Yemen","160 - 170",1
+"Australia","170 - 180",0
+"East Europ","170 - 180",8
+"GCC","170 - 180",125
+"Mediterranean","170 - 180",36
+"North America","170 - 180",8
+"Oceania","170 - 180",5
+"Sudan","170 - 180",1
+"Sweden","170 - 180",7
+"Yemen","170 - 180",0
+"Australia","180 - 190",0
+"East Europ","180 - 190",2
+"GCC","180 - 190",47
+"Mediterranean","180 - 190",13
+"North America","180 - 190",1
+"Oceania","180 - 190",2
+"Sudan","180 - 190",0
+"Sweden","180 - 190",2
+"Yemen","180 - 190",0
+"Australia","more than 190",0
+"East Europ","more than 190",0
+"GCC","more than 190",3
+"Mediterranean","more than 190",0
+"North America","more than 190",2
+"Oceania","more than 190",0
+"Sudan","more than 190",0
+"Sweden","more than 190",0
+"Yemen","more than 190",0
+"Australia","Under 150",0
+"East Europ","Under 150",0
+"GCC","Under 150",2
+"Mediterranean","Under 150",3
+"North America","Under 150",0
+"Oceania","Under 150",0
+"Sudan","Under 150",0
+"Sweden","Under 150",1
+"Yemen","Under 150",0

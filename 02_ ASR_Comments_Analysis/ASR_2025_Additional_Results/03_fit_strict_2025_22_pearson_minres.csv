@@ -1,0 +1,2 @@
+"label","n","items","factors","correlation","extraction","rotation","KMO","Bartlett_chisq","Bartlett_df","Bartlett_p","min_eigen_before_smoothing","smoothed","RMSEA","RMSR","TLI"
+"strict_2025_22_pearson_minres",206,22,6,"pearson","minres","oblimin",0.849954710635958,2570.43481344555,231,0,0.156871274576096,FALSE,0.0706745576900779,0.0198607478150484,0.895586782247852

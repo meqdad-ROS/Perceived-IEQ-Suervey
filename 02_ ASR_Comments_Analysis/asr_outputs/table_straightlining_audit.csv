@@ -1,0 +1,4 @@
+Dataset,Total_Submitted,Complete_On_Battery,Incomplete_Rows,Uniform_StraightLined,Uniform_Row_Indices
+Wave 1 (13 shared items),364,364,0,0,
+Wave 2 (22 items),219,216,3,5,"4, 5, 6, 7, 8"
+Wave 2 (13 shared items),219,216,3,5,"4, 5, 6, 7, 8"

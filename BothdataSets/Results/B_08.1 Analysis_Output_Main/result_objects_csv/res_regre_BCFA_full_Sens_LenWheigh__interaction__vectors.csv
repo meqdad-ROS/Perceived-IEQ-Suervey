@@ -1,0 +1,37 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.100516005638534
+"coefficients",2,"Th_AQ_Effect",0.281037951449651
+"coefficients",3,"Li_So_Effect",-0.0243002749262629
+"coefficients",4,"Length160 - 170",-0.0240003158747473
+"coefficients",5,"Length170 - 180",-0.043283091338541
+"coefficients",6,"Length180 - 190",-0.116083856949198
+"coefficients",7,"Lengthmore than 190",0.161243173267767
+"coefficients",8,"LengthUnder 150",0.0144206071823998
+"coefficients",9,"Weight>=131 kg",-0.383845741174915
+"coefficients",10,"Weight101-115 kg",-0.105792732461803
+"coefficients",11,"Weight116-130 kg",0.147069909159994
+"coefficients",12,"Weight56-70 kg",-0.0927416293334984
+"coefficients",13,"Weight71-85 kg",-0.0665871860896274
+"coefficients",14,"Weight86-100 kg",-0.0185907397424898
+"coefficients",15,"Th_AQ_Effect:Length160 - 170",-0.0533858059596528
+"coefficients",16,"Th_AQ_Effect:Length170 - 180",-0.04009779100124
+"coefficients",17,"Th_AQ_Effect:Length180 - 190",-0.342501999912961
+"coefficients",18,"Th_AQ_Effect:Lengthmore than 190",1.02962066366642
+"coefficients",19,"Th_AQ_Effect:LengthUnder 150",-0.403140010683812
+"coefficients",20,"Th_AQ_Effect:Weight>=131 kg",0.348471765715611
+"coefficients",21,"Th_AQ_Effect:Weight101-115 kg",0.468412637148043
+"coefficients",22,"Th_AQ_Effect:Weight116-130 kg",0.151905585972913
+"coefficients",23,"Th_AQ_Effect:Weight56-70 kg",0.265330691278172
+"coefficients",24,"Th_AQ_Effect:Weight71-85 kg",0.158639857627925
+"coefficients",25,"Th_AQ_Effect:Weight86-100 kg",0.0828027140569911
+"coefficients",26,"Li_So_Effect:Length160 - 170",-0.164824159951782
+"coefficients",27,"Li_So_Effect:Length170 - 180",-0.0649780276666207
+"coefficients",28,"Li_So_Effect:Length180 - 190",0.391286542841516
+"coefficients",29,"Li_So_Effect:Lengthmore than 190",0.937042113176044
+"coefficients",30,"Li_So_Effect:LengthUnder 150",0.801980970579893
+"coefficients",31,"Li_So_Effect:Weight>=131 kg",-0.441397317288483
+"coefficients",32,"Li_So_Effect:Weight101-115 kg",-0.461763538080534
+"coefficients",33,"Li_So_Effect:Weight116-130 kg",-0.599805542298517
+"coefficients",34,"Li_So_Effect:Weight56-70 kg",-0.0802279401932425
+"coefficients",35,"Li_So_Effect:Weight71-85 kg",-0.16686204809222
+"coefficients",36,"Li_So_Effect:Weight86-100 kg",0.0165779780986669

@@ -1,0 +1,8 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",1.45639357599823e-16
+"coefficients",2,"Sensitivity",0.197844124037857
+"coefficients",3,"Li_So_Effect",0.889745596649212
+"coefficients",4,"Performance",-0.237784261186031
+"vif",1,"Sensitivity",1.07273177075584
+"vif",2,"Li_So_Effect",1.12242490233619
+"vif",3,"Performance",1.04840761146416

@@ -1,0 +1,268 @@
+Data file: ../SecondDataSet/Source_DataSets_/BothDataSets0.csv 
+Rows: 569  Columns: 21 
+
+Sample used after removing rows with missing values: 555 
+
+  Timestamp           Language         Location.of.Leaving  Occupation       
+ Length:555         Length:555         Length:555          Length:555        
+ Class :character   Class :character   Class :character    Class :character  
+ Mode  :character   Mode  :character   Mode  :character    Mode  :character  
+                                                                             
+                                                                             
+                                                                             
+     age               Length              Weight          Gender         
+ Length:555         Length:555         Min.   : 30.00   Length:555        
+ Class :character   Class :character   1st Qu.: 65.00   Class :character  
+ Mode  :character   Mode  :character   Median : 80.00   Mode  :character  
+                                       Mean   : 80.76                     
+                                       3rd Qu.: 91.00                     
+                                       Max.   :191.00                     
+ AQ.sensitivity  TC.sensitivity  SQ.sensitivity  LQ.sensitivity 
+ Min.   :1.000   Min.   :1.000   Min.   :1.000   Min.   :1.000  
+ 1st Qu.:3.000   1st Qu.:3.000   1st Qu.:3.000   1st Qu.:3.000  
+ Median :4.000   Median :4.000   Median :4.000   Median :4.000  
+ Mean   :3.757   Mean   :3.984   Mean   :4.004   Mean   :3.894  
+ 3rd Qu.:5.000   3rd Qu.:5.000   3rd Qu.:5.000   3rd Qu.:5.000  
+ Max.   :5.000   Max.   :5.000   Max.   :5.000   Max.   :5.000  
+ Performance.under.AQ Performance.under.TC Performance.under.LQ
+ Min.   :1.000        Min.   :1.000        Length:555          
+ 1st Qu.:2.000        1st Qu.:1.000        Class :character    
+ Median :3.000        Median :2.000        Mode  :character    
+ Mean   :2.786        Mean   :2.495                            
+ 3rd Qu.:4.000        3rd Qu.:3.000                            
+ Max.   :5.000        Max.   :5.000                            
+ Performance.under.SQ  Effect...LQ     Effect...SQ     Effect...AQ   
+ Min.   :1.000        Min.   :1.000   Min.   :1.000   Min.   :1.000  
+ 1st Qu.:2.000        1st Qu.:3.000   1st Qu.:3.000   1st Qu.:3.000  
+ Median :3.000        Median :3.000   Median :4.000   Median :4.000  
+ Mean   :2.645        Mean   :3.267   Mean   :3.604   Mean   :3.805  
+ 3rd Qu.:4.000        3rd Qu.:4.000   3rd Qu.:5.000   3rd Qu.:5.000  
+ Max.   :5.000        Max.   :5.000   Max.   :5.000   Max.   :5.000  
+  Effect...TC   Other.AQ...conditions
+ Min.   :1.00   Min.   :1.000        
+ 1st Qu.:3.00   1st Qu.:3.000        
+ Median :4.00   Median :4.000        
+ Mean   :3.82   Mean   :3.822        
+ 3rd Qu.:5.00   3rd Qu.:5.000        
+ Max.   :5.00   Max.   :5.000        
+[1] "Mean value of all numeric data ============================"
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+             3.754513              3.981949              4.001805 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+             3.891697              2.787004              2.496390 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+             2.828520              2.642599              3.265343 
+          Effect...SQ           Effect...AQ           Effect...TC 
+             3.606498              3.808664              3.817690 
+Other.AQ...conditions 
+             3.821300 
+[1] "Median value of all numeric data ============================"
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+                    4                     4                     4 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+                    4                     3                     2 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+                    3                     3                     3 
+          Effect...SQ           Effect...AQ           Effect...TC 
+                    4                     4                     4 
+Other.AQ...conditions 
+                    4 
+[1] "Variance value of all numeric data ============================"
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+             1.118650              1.070198              1.108496 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+             1.116640              1.578420              1.776660 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+             1.520270              1.608019              1.247730 
+          Effect...SQ           Effect...AQ           Effect...TC 
+             1.291531              1.160431              1.122218 
+Other.AQ...conditions 
+             1.832385 
+[1] "Standard deviation value of all numeric data ============================"
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+             1.057663              1.034504              1.052851 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+             1.056712              1.256352              1.332914 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+             1.232992              1.268077              1.117018 
+          Effect...SQ           Effect...AQ           Effect...TC 
+             1.136455              1.077233              1.059348 
+Other.AQ...conditions 
+             1.353656 
+[1] "The quartiles of all numeric data ============================"
+                      0% 25% 50% 75% 100%
+AQ.sensitivity         1   3   4   5    5
+TC.sensitivity         1   3   4   5    5
+SQ.sensitivity         1   3   4   5    5
+LQ.sensitivity         1   3   4   5    5
+Performance.under.AQ   1   2   3   4    5
+Performance.under.TC   1   1   2   3    5
+Performance.under.LQ   1   2   3   4    5
+Performance.under.SQ   1   2   3   4    5
+Effect...LQ            1   3   3   4    5
+Effect...SQ            1   3   4   5    5
+Effect...AQ            1   3   4   5    5
+Effect...TC            1   3   4   5    5
+Other.AQ...conditions  1   3   4   5    5
+
+Qualitative variable: Language 
+
+ Arabic English 
+    450     105 
+
+   Arabic   English 
+0.8108108 0.1891892 
+
+Qualitative variable: Location.of.Leaving 
+
+            Australia     Canada      Egypt     Jordan     Kuwait    moldova 
+         7          1         24          1        140          5          1 
+   Moldova New Zeland       Oman      Qatar     Russia      Saudi      Sudan 
+        13         12          1         39          1        276          1 
+    Sweden        USA      Yemen 
+        19         13          1 
+
+              Australia      Canada       Egypt      Jordan      Kuwait 
+0.012612613 0.001801802 0.043243243 0.001801802 0.252252252 0.009009009 
+    moldova     Moldova  New Zeland        Oman       Qatar      Russia 
+0.001801802 0.023423423 0.021621622 0.001801802 0.070270270 0.001801802 
+      Saudi       Sudan      Sweden         USA       Yemen 
+0.497297297 0.001801802 0.034234234 0.023423423 0.001801802 
+
+Qualitative variable: Occupation 
+
+                                     academic             accountant 
+                     5                      1                      1 
+        administrative  Agricultural engineer              Architect 
+                     1                      2                      1 
+        Business w/man               Chemical       Chemical Analyst 
+                     3                      1                      1 
+         Computer tech       Database manager               Dispatch 
+                     1                      1                      1 
+                Doctor               Employee              Employee  
+                     1                      2                      1 
+              Engineer           Entrepreneur  Health Care Assistant 
+                    47                      1                      3 
+             Housewife  Humanitarian Employee   Industrial Hygienist 
+                    16                      2                      1 
+Infrastructure officer Infrastructure Officer      Interior designer 
+                     1                      1                      1 
+                Lawyer     Logistic Assistant                Manager 
+                     1                      1                     10 
+      Medical Director                  Nurse          office worker 
+                     1                     28                    313 
+               Officer              Paramedic         Pharmaceutical 
+                     1                      8                      3 
+                 Pilot  Production Supervisor             Researcher 
+                     1                      1                      2 
+Senior Project Officer            site worker                Student 
+                     1                      6                     38 
+               teacher                Teacher             Technician 
+                    21                     10                      1 
+       University Prof 
+                    12 
+
+                                     academic             accountant 
+           0.009009009            0.001801802            0.001801802 
+        administrative  Agricultural engineer              Architect 
+           0.001801802            0.003603604            0.001801802 
+        Business w/man               Chemical       Chemical Analyst 
+           0.005405405            0.001801802            0.001801802 
+         Computer tech       Database manager               Dispatch 
+           0.001801802            0.001801802            0.001801802 
+                Doctor               Employee              Employee  
+           0.001801802            0.003603604            0.001801802 
+              Engineer           Entrepreneur  Health Care Assistant 
+           0.084684685            0.001801802            0.005405405 
+             Housewife  Humanitarian Employee   Industrial Hygienist 
+           0.028828829            0.003603604            0.001801802 
+Infrastructure officer Infrastructure Officer      Interior designer 
+           0.001801802            0.001801802            0.001801802 
+                Lawyer     Logistic Assistant                Manager 
+           0.001801802            0.001801802            0.018018018 
+      Medical Director                  Nurse          office worker 
+           0.001801802            0.050450450            0.563963964 
+               Officer              Paramedic         Pharmaceutical 
+           0.001801802            0.014414414            0.005405405 
+                 Pilot  Production Supervisor             Researcher 
+           0.001801802            0.001801802            0.003603604 
+Senior Project Officer            site worker                Student 
+           0.001801802            0.010810811            0.068468468 
+               teacher                Teacher             Technician 
+           0.037837838            0.018018018            0.001801802 
+       University Prof 
+           0.021621622 
+
+Qualitative variable: age 
+
+ 18 - 30  30 - 45  45 - 60 Above 60 
+     111      280      146       18 
+
+   18 - 30    30 - 45    45 - 60   Above 60 
+0.20000000 0.50450450 0.26306306 0.03243243 
+
+Qualitative variable: Length 
+
+150 - 160 160 - 170 170 - 180 180 - 190 above 190 Above 190 Under 150 
+      126       157       192        69         2         3         6 
+
+  150 - 160   160 - 170   170 - 180   180 - 190   above 190   Above 190 
+0.227027027 0.282882883 0.345945946 0.124324324 0.003603604 0.005405405 
+  Under 150 
+0.010810811 
+
+Qualitative variable: Weight 
+
+  30   33   40   42   43   45   47   48   49   50   51   52   53   54   55   56 
+   1    1    2    1    2    2    2    4    1    7    3    3    4    3    7    5 
+  57   58   59   60   61   62 62.5   63   64   65   66   67   68 68.7   69   70 
+   7    5    5   24    2    9    1    6    7   26    6   11    9    1    4   33 
+  71   72   73   74   75 75.7   76   77   78   79   80   81   82   83 83.5   84 
+   3    9    8    5   13    1    3    5   13    8   37    1    9   12    1   11 
+  85   86 86.5   87   88   89   90   91   92   93   94   95   96   97   98   99 
+  13    7    2   10    8    3   29    4   10    1    9   14    3    1    6    5 
+ 100  101  102  103  105  106  108  110  112  114  115  116  117  120  122  125 
+  20    1    1    3    5    2    2   12    3    2    4    1    1    7    1    7 
+ 130  135  140  143  144  157  160  178  179  191 
+   6    1    1    1    1    1    1    1    1    1 
+
+         30          33          40          42          43          45 
+0.001801802 0.001801802 0.003603604 0.001801802 0.003603604 0.003603604 
+         47          48          49          50          51          52 
+0.003603604 0.007207207 0.001801802 0.012612613 0.005405405 0.005405405 
+         53          54          55          56          57          58 
+0.007207207 0.005405405 0.012612613 0.009009009 0.012612613 0.009009009 
+         59          60          61          62        62.5          63 
+0.009009009 0.043243243 0.003603604 0.016216216 0.001801802 0.010810811 
+         64          65          66          67          68        68.7 
+0.012612613 0.046846847 0.010810811 0.019819820 0.016216216 0.001801802 
+         69          70          71          72          73          74 
+0.007207207 0.059459459 0.005405405 0.016216216 0.014414414 0.009009009 
+         75        75.7          76          77          78          79 
+0.023423423 0.001801802 0.005405405 0.009009009 0.023423423 0.014414414 
+         80          81          82          83        83.5          84 
+0.066666667 0.001801802 0.016216216 0.021621622 0.001801802 0.019819820 
+         85          86        86.5          87          88          89 
+0.023423423 0.012612613 0.003603604 0.018018018 0.014414414 0.005405405 
+         90          91          92          93          94          95 
+0.052252252 0.007207207 0.018018018 0.001801802 0.016216216 0.025225225 
+         96          97          98          99         100         101 
+0.005405405 0.001801802 0.010810811 0.009009009 0.036036036 0.001801802 
+        102         103         105         106         108         110 
+0.001801802 0.005405405 0.009009009 0.003603604 0.003603604 0.021621622 
+        112         114         115         116         117         120 
+0.005405405 0.003603604 0.007207207 0.001801802 0.001801802 0.012612613 
+        122         125         130         135         140         143 
+0.001801802 0.012612613 0.010810811 0.001801802 0.001801802 0.001801802 
+        144         157         160         178         179         191 
+0.001801802 0.001801802 0.001801802 0.001801802 0.001801802 0.001801802 
+
+Qualitative variable: Gender 
+
+Female   Male 
+   206    349 
+
+   Female      Male 
+0.3711712 0.6288288 
+
+Analysis completed. Results saved to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/All-Dataandother R code/result/discrivptiveAnalysis 

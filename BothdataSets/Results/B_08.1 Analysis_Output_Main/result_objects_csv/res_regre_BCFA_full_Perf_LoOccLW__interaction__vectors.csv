@@ -1,0 +1,79 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.229611272452994
+"coefficients",2,"Th_AQ_Effect",-0.731139090019316
+"coefficients",3,"Li_So_Effect",0.428422550572875
+"coefficients",4,"Location.of.LeavingEast Europ",1.04665106421381
+"coefficients",5,"Location.of.LeavingGCC",0.486821856371923
+"coefficients",6,"Location.of.LeavingMediterranean",0.457549897663825
+"coefficients",7,"Location.of.LeavingNorth America",0.375968368379028
+"coefficients",8,"Location.of.LeavingOceania",0.430383214085346
+"coefficients",9,"Location.of.LeavingSudan",0.959579124359292
+"coefficients",10,"Location.of.LeavingSweden",0.285097440586073
+"coefficients",11,"Location.of.LeavingYemen",1.07041209768454
+"coefficients",12,"OccupationHouse Wife",-0.688220465165992
+"coefficients",13,"OccupationLab-Work",-0.701834582581381
+"coefficients",14,"OccupationMore-Movement",-0.456155919037967
+"coefficients",15,"Occupationoffice-work",0.0487516482275608
+"coefficients",16,"OccupationOffice-work",-0.919420253169711
+"coefficients",17,"Occupationoutdoor-work",-1.28792755571347
+"coefficients",18,"Length160 - 170",0.0915310120811439
+"coefficients",19,"Length170 - 180",0.0114088886828118
+"coefficients",20,"Length180 - 190",0.140985471799241
+"coefficients",21,"Lengthmore than 190",0.617745753885093
+"coefficients",22,"LengthUnder 150",0.144194304725759
+"coefficients",23,"Weight>=131 kg",-0.503692055288663
+"coefficients",24,"Weight101-115 kg",-0.0174287557545692
+"coefficients",25,"Weight116-130 kg",-0.0965831042461701
+"coefficients",26,"Weight56-70 kg",-0.124975079943379
+"coefficients",27,"Weight71-85 kg",-0.0388665314945482
+"coefficients",28,"Weight86-100 kg",-0.0648662377298432
+"coefficients",29,"Th_AQ_Effect:Location.of.LeavingEast Europ",1.23630450758125
+"coefficients",30,"Th_AQ_Effect:Location.of.LeavingGCC",0.826111008930207
+"coefficients",31,"Th_AQ_Effect:Location.of.LeavingMediterranean",0.760595756574133
+"coefficients",32,"Th_AQ_Effect:Location.of.LeavingNorth America",0.304738006053904
+"coefficients",33,"Th_AQ_Effect:Location.of.LeavingOceania",0.317190612141675
+"coefficients",34,"Th_AQ_Effect:Location.of.LeavingSudan",NA
+"coefficients",35,"Th_AQ_Effect:Location.of.LeavingSweden",NA
+"coefficients",36,"Th_AQ_Effect:Location.of.LeavingYemen",NA
+"coefficients",37,"Th_AQ_Effect:OccupationHouse Wife",-0.537593182596998
+"coefficients",38,"Th_AQ_Effect:OccupationLab-Work",-1.30938606012844
+"coefficients",39,"Th_AQ_Effect:OccupationMore-Movement",-0.636418565347296
+"coefficients",40,"Th_AQ_Effect:Occupationoffice-work",0.366258623838824
+"coefficients",41,"Th_AQ_Effect:OccupationOffice-work",-0.476061673324777
+"coefficients",42,"Th_AQ_Effect:Occupationoutdoor-work",0.315639709398088
+"coefficients",43,"Th_AQ_Effect:Length160 - 170",0.0205902072700778
+"coefficients",44,"Th_AQ_Effect:Length170 - 180",-0.054499373654832
+"coefficients",45,"Th_AQ_Effect:Length180 - 190",0.208031780691474
+"coefficients",46,"Th_AQ_Effect:Lengthmore than 190",-0.0114644058116055
+"coefficients",47,"Th_AQ_Effect:LengthUnder 150",-0.149425615715835
+"coefficients",48,"Th_AQ_Effect:Weight>=131 kg",0.0322280535492845
+"coefficients",49,"Th_AQ_Effect:Weight101-115 kg",-0.257545240059836
+"coefficients",50,"Th_AQ_Effect:Weight116-130 kg",-0.379217921975161
+"coefficients",51,"Th_AQ_Effect:Weight56-70 kg",-0.0956910668718231
+"coefficients",52,"Th_AQ_Effect:Weight71-85 kg",-0.139735950706625
+"coefficients",53,"Th_AQ_Effect:Weight86-100 kg",-0.378836367581634
+"coefficients",54,"Li_So_Effect:Location.of.LeavingEast Europ",-0.900310462247152
+"coefficients",55,"Li_So_Effect:Location.of.LeavingGCC",-0.566942557710607
+"coefficients",56,"Li_So_Effect:Location.of.LeavingMediterranean",-0.423027671287584
+"coefficients",57,"Li_So_Effect:Location.of.LeavingNorth America",-0.216715702636677
+"coefficients",58,"Li_So_Effect:Location.of.LeavingOceania",0.2741367479859
+"coefficients",59,"Li_So_Effect:Location.of.LeavingSudan",NA
+"coefficients",60,"Li_So_Effect:Location.of.LeavingSweden",NA
+"coefficients",61,"Li_So_Effect:Location.of.LeavingYemen",NA
+"coefficients",62,"Li_So_Effect:OccupationHouse Wife",0.277744135644262
+"coefficients",63,"Li_So_Effect:OccupationLab-Work",1.31538817621309
+"coefficients",64,"Li_So_Effect:OccupationMore-Movement",0.548479040488133
+"coefficients",65,"Li_So_Effect:Occupationoffice-work",-0.419067461432391
+"coefficients",66,"Li_So_Effect:OccupationOffice-work",0.160985571511201
+"coefficients",67,"Li_So_Effect:Occupationoutdoor-work",-0.63153912728101
+"coefficients",68,"Li_So_Effect:Length160 - 170",0.00912921080005187
+"coefficients",69,"Li_So_Effect:Length170 - 180",0.203689715445014
+"coefficients",70,"Li_So_Effect:Length180 - 190",-0.174643317947969
+"coefficients",71,"Li_So_Effect:Lengthmore than 190",1.57475395610367
+"coefficients",72,"Li_So_Effect:LengthUnder 150",0.237868551906827
+"coefficients",73,"Li_So_Effect:Weight>=131 kg",-0.433006395568412
+"coefficients",74,"Li_So_Effect:Weight101-115 kg",0.353527635292294
+"coefficients",75,"Li_So_Effect:Weight116-130 kg",-0.239148553612442
+"coefficients",76,"Li_So_Effect:Weight56-70 kg",0.0613614682382373
+"coefficients",77,"Li_So_Effect:Weight71-85 kg",0.181526692691556
+"coefficients",78,"Li_So_Effect:Weight86-100 kg",0.248655634750488

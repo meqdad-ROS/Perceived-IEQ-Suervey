@@ -1,0 +1,81 @@
+"variable","category","count","proportion","percentage"
+"Language","Arabic",176,0.80365296803653,80.37
+"Language","English",43,0.19634703196347,19.63
+"Gender","Female",67,0.305936073059361,30.59
+"Gender","Male",152,0.694063926940639,69.41
+"height","150 - 160",38,0.17351598173516,17.35
+"height","160 - 170",56,0.255707762557078,25.57
+"height","170 - 180",84,0.383561643835616,38.36
+"height","180 - 190",39,0.178082191780822,17.81
+"height","more than 190",1,0.0045662100456621,0.46
+"height","Under 150",1,0.0045662100456621,0.46
+"Age","18 - 30",53,0.242009132420091,24.2
+"Age","30 - 45",102,0.465753424657534,46.58
+"Age","45 - 60",55,0.251141552511416,25.11
+"Age","Above 60",9,0.0410958904109589,4.11
+"Weight","<=55 kg",18,0.0821917808219178,8.22
+"Weight",">=131 kg",3,0.0136986301369863,1.37
+"Weight","101-115 kg",30,0.136986301369863,13.7
+"Weight","56-70 kg",59,0.269406392694064,26.94
+"Weight","71-85 kg",48,0.219178082191781,21.92
+"Weight","86-100 kg",61,0.278538812785388,27.85
+"How_long_in_this_role_environment","",5,0.0228310502283105,2.28
+"How_long_in_this_role_environment","1-3 years",46,0.210045662100457,21
+"How_long_in_this_role_environment","3-5 years",45,0.205479452054795,20.55
+"How_long_in_this_role_environment","Less than 1 year",17,0.0776255707762557,7.76
+"How_long_in_this_role_environment","More than 5 years",106,0.484018264840183,48.4
+"Typical_daily_work_schedule","",2,0.0091324200913242,0.91
+"Typical_daily_work_schedule","4 - 6 hours",38,0.17351598173516,17.35
+"Typical_daily_work_schedule","6 - 8 hours",112,0.511415525114155,51.14
+"Typical_daily_work_schedule","Less than 4 hours",5,0.0228310502283105,2.28
+"Typical_daily_work_schedule","More than 8 hours",62,0.28310502283105,28.31
+"Does_your_work_involve_high_cognitive_load","",3,0.0136986301369863,1.37
+"Does_your_work_involve_high_cognitive_load","No, my work is mostly physical",6,0.0273972602739726,2.74
+"Does_your_work_involve_high_cognitive_load","No, my work is mostly routine",25,0.114155251141553,11.42
+"Does_your_work_involve_high_cognitive_load","Yes, heavily",93,0.424657534246575,42.47
+"Does_your_work_involve_high_cognitive_load","Yes, moderately",92,0.420091324200913,42.01
+"Actively_adjust_environment_during_IEQ_fluctuations","",2,0.0091324200913242,0.91
+"Actively_adjust_environment_during_IEQ_fluctuations","Always",91,0.415525114155251,41.55
+"Actively_adjust_environment_during_IEQ_fluctuations","Never",5,0.0228310502283105,2.28
+"Actively_adjust_environment_during_IEQ_fluctuations","Rarely",13,0.0593607305936073,5.94
+"Actively_adjust_environment_during_IEQ_fluctuations","Sometimes",108,0.493150684931507,49.32
+"More_sensitive_to_IEQ_changes_due_to_health_conditions","",2,0.0091324200913242,0.91
+"More_sensitive_to_IEQ_changes_due_to_health_conditions","No",39,0.178082191780822,17.81
+"More_sensitive_to_IEQ_changes_due_to_health_conditions","Prefer not to say",11,0.0502283105022831,5.02
+"More_sensitive_to_IEQ_changes_due_to_health_conditions","Yes",167,0.762557077625571,76.26
+"How_quickly_notice_IEQ_parameter_change","",2,0.0091324200913242,0.91
+"How_quickly_notice_IEQ_parameter_change","After a short while",105,0.479452054794521,47.95
+"How_quickly_notice_IEQ_parameter_change","After an extended period",12,0.0547945205479452,5.48
+"How_quickly_notice_IEQ_parameter_change","I dont notice at all",4,0.0182648401826484,1.83
+"How_quickly_notice_IEQ_parameter_change","Instantly",96,0.438356164383562,43.84
+"Typical_response_to_IEQ_discomfort","I attempt to adjust my environment",135,0.616438356164384,61.64
+"Typical_response_to_IEQ_discomfort","I continue working but feel less productive",43,0.19634703196347,19.63
+"Typical_response_to_IEQ_discomfort","I take a break",37,0.168949771689498,16.89
+"Typical_response_to_IEQ_discomfort","It does not affect me",4,0.0182648401826484,1.83
+"Ever_requested_workplace_modifications","No, but I have considered it",23,0.105022831050228,10.5
+"Ever_requested_workplace_modifications","No, I have never needed to",22,0.100456621004566,10.05
+"Ever_requested_workplace_modifications","Yes, frequently",74,0.337899543378995,33.79
+"Ever_requested_workplace_modifications","Yes, occasionally",100,0.45662100456621,45.66
+"Headache_sleepy_at_work_enough_sleep_due_to_light_air","I do not remember if it happened.",35,0.159817351598174,15.98
+"Headache_sleepy_at_work_enough_sleep_due_to_light_air","No, I do not",58,0.264840182648402,26.48
+"Headache_sleepy_at_work_enough_sleep_due_to_light_air","Yes, I do experienced such case",126,0.575342465753425,57.53
+"IEQ_training_receivedWilling_to_join_IEQ_programs","",3,0.0136986301369863,1.37
+"IEQ_training_receivedWilling_to_join_IEQ_programs","No, I have not received training, and I am not interested in participating in workplace programs.",55,0.251141552511416,25.11
+"IEQ_training_receivedWilling_to_join_IEQ_programs","No, I have not received training, but I am willing to participate in workplace programs to improve IEQ.",109,0.497716894977169,49.77
+"IEQ_training_receivedWilling_to_join_IEQ_programs","Yes, I have received training on this topic, and it has greatly benefited my work.",31,0.141552511415525,14.16
+"IEQ_training_receivedWilling_to_join_IEQ_programs","Yes, I have received training on this topic; however, it has had no impact on my work performance.",21,0.0958904109589041,9.59
+"Country","",8,0.0365296803652968,3.65
+"Country","Australia",1,0.0045662100456621,0.46
+"Country","East Europ",14,0.0639269406392694,6.39
+"Country","GCC",152,0.694063926940639,69.41
+"Country","Mediterranean",36,0.164383561643836,16.44
+"Country","North America",6,0.0273972602739726,2.74
+"Country","Sudan",1,0.0045662100456621,0.46
+"Country","Yemen",1,0.0045662100456621,0.46
+"profession","",5,0.0228310502283105,2.28
+"profession","Active-work",54,0.246575342465753,24.66
+"profession","House Wife",7,0.0319634703196347,3.2
+"profession","Lab-Work",7,0.0319634703196347,3.2
+"profession","More-Movement",96,0.438356164383562,43.84
+"profession","Office-work",47,0.214611872146119,21.46
+"profession","outdoor-work",3,0.0136986301369863,1.37

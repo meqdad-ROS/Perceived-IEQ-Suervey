@@ -1,0 +1,270 @@
+Data file: ../BothdataSets/Source_DataSets_/BothDataSets.csv 
+Rows: 555  Columns: 21 
+
+[1] "correlation of the two halves"
+[1] 0.6173603 0.6064377 0.5794168 0.5794918 0.4257041 0.4003953
+[1] "adjustment correlation"
+[1] 0.7634171 0.7550093 0.7337098 0.7337699 0.5971844 0.5718318
+Call: guttman(r = numeric_data, key = NULL)
+
+Alternative estimates of reliability
+
+Guttman bounds 
+L1 =  0.61 
+L2 =  0.71 
+L3 (alpha) =  0.66 
+L4 (max) =  0.87 
+L5 =  0.67 
+L6 (smc) =  0.76 
+TenBerge bounds 
+mu0 =  0.66 mu1 =  0.71 mu2 =  0.71 mu3 =  0.71 
+
+alpha of first PC =  0.73 
+estimated greatest lower bound based upon communalities=  0.8 
+
+beta found by splitHalf  =  0.32 
+$mu0
+[1] 0.6623092
+
+$mu1
+[1] 0.7072349
+
+$mu2
+[1] 0.7103592
+
+$mu3
+[1] 0.7107516
+
+$glb
+[1] 0.8025402
+
+$communality
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+            0.5094613             0.6204634             0.5830077 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+            0.5360628             0.4953428             0.6452877 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+            0.6106505             0.5155081             0.3350192 
+          Effect...SQ           Effect...AQ           Effect...TC 
+            0.5349922             0.5013704             0.3428199 
+Other.AQ...conditions 
+            0.1649481 
+
+$numf
+[1] 4
+
+$Call
+glb.fa(r = numeric_data, key = NULL)
+
+Split half reliabilities  
+Call: splitHalf(r = numeric_data, raw = FALSE, brute = FALSE, n.sample = 15000, 
+    covar = FALSE, check.keys = TRUE, key = NULL, ci = 0.05, 
+    use = "pairwise")
+
+Maximum split half reliability (lambda 4) =  0.87
+Guttman lambda 6                          =  0.8
+Average split half reliability            =  0.72
+Guttman lambda 3 (alpha)                  =  0.72
+Guttman lambda 2                          =  0.75
+Minimum split half reliability  (beta)    =  0.32
+Average interitem r =  0.17  with median =  0.14
+Reliability analysis   
+Call: alpha(x = numeric_data, check.keys = TRUE)
+
+  raw_alpha std.alpha G6(smc) average_r S/N   ase mean   sd median_r
+      0.72      0.72     0.8      0.17 2.6 0.018  3.6 0.55     0.14
+
+    95% confidence boundaries 
+         lower alpha upper
+Feldt     0.68  0.72  0.75
+Duhachek  0.68  0.72  0.75
+
+ Reliability if an item is dropped:
+                      raw_alpha std.alpha G6(smc) average_r S/N alpha se var.r
+AQ.sensitivity             0.71      0.71    0.78      0.17 2.4    0.019 0.030
+TC.sensitivity             0.70      0.70    0.77      0.16 2.3    0.019 0.030
+SQ.sensitivity             0.69      0.70    0.77      0.16 2.3    0.019 0.032
+LQ.sensitivity             0.70      0.70    0.77      0.16 2.3    0.019 0.032
+Performance.under.AQ-      0.70      0.71    0.78      0.17 2.5    0.019 0.031
+Performance.under.TC-      0.70      0.71    0.78      0.17 2.4    0.019 0.031
+Performance.under.LQ-      0.70      0.71    0.78      0.17 2.4    0.019 0.031
+Performance.under.SQ-      0.70      0.71    0.78      0.17 2.5    0.019 0.032
+Effect...LQ                0.71      0.72    0.79      0.17 2.5    0.019 0.036
+Effect...SQ                0.71      0.71    0.78      0.17 2.5    0.019 0.036
+Effect...AQ                0.70      0.70    0.78      0.16 2.3    0.019 0.037
+Effect...TC                0.70      0.70    0.78      0.16 2.3    0.019 0.037
+Other.AQ...conditions      0.71      0.71    0.79      0.17 2.4    0.019 0.039
+                      med.r
+AQ.sensitivity         0.15
+TC.sensitivity         0.15
+SQ.sensitivity         0.14
+LQ.sensitivity         0.14
+Performance.under.AQ-  0.15
+Performance.under.TC-  0.15
+Performance.under.LQ-  0.15
+Performance.under.SQ-  0.15
+Effect...LQ            0.14
+Effect...SQ            0.14
+Effect...AQ            0.12
+Effect...TC            0.12
+Other.AQ...conditions  0.13
+
+ Item statistics 
+                        n raw.r std.r r.cor r.drop mean  sd
+AQ.sensitivity        554  0.42  0.46  0.42   0.29  3.8 1.1
+TC.sensitivity        554  0.49  0.53  0.50   0.36  4.0 1.0
+SQ.sensitivity        554  0.52  0.55  0.52   0.40  4.0 1.1
+LQ.sensitivity        554  0.50  0.54  0.50   0.38  3.9 1.1
+Performance.under.AQ- 554  0.47  0.43  0.37   0.32  3.2 1.3
+Performance.under.TC- 554  0.52  0.48  0.45   0.37  3.5 1.3
+Performance.under.LQ- 554  0.50  0.46  0.42   0.36  3.2 1.2
+Performance.under.SQ- 554  0.49  0.45  0.40   0.33  3.4 1.3
+Effect...LQ           554  0.40  0.41  0.34   0.26  3.3 1.1
+Effect...SQ           554  0.43  0.44  0.38   0.29  3.6 1.1
+Effect...AQ           554  0.51  0.53  0.47   0.39  3.8 1.1
+Effect...TC           554  0.50  0.52  0.46   0.38  3.8 1.1
+Other.AQ...conditions 554  0.48  0.46  0.36   0.32  3.8 1.4
+
+Non missing response frequency for each item
+                         1    2    3    4    5 miss
+AQ.sensitivity        0.03 0.09 0.26 0.34 0.28    0
+TC.sensitivity        0.02 0.08 0.16 0.36 0.38    0
+SQ.sensitivity        0.03 0.08 0.17 0.32 0.40    0
+LQ.sensitivity        0.03 0.08 0.22 0.32 0.35    0
+Performance.under.AQ  0.20 0.20 0.31 0.18 0.11    0
+Performance.under.TC  0.31 0.23 0.22 0.13 0.11    0
+Performance.under.LQ  0.18 0.21 0.29 0.22 0.10    0
+Performance.under.SQ  0.23 0.25 0.26 0.16 0.10    0
+Effect...LQ           0.08 0.16 0.31 0.32 0.13    0
+Effect...SQ           0.05 0.12 0.27 0.30 0.26    0
+Effect...AQ           0.03 0.09 0.23 0.34 0.31    0
+Effect...TC           0.04 0.08 0.21 0.38 0.29    0
+Other.AQ...conditions 0.12 0.04 0.16 0.25 0.43    0
+Kaiser-Meyer-Olkin factor adequacy
+Call: KMO(r = numeric_data)
+Overall MSA =  0.71
+MSA for each item = 
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity 
+                 0.77                  0.76                  0.72 
+       LQ.sensitivity  Performance.under.AQ  Performance.under.TC 
+                 0.78                  0.71                  0.70 
+ Performance.under.LQ  Performance.under.SQ           Effect...LQ 
+                 0.71                  0.70                  0.58 
+          Effect...SQ           Effect...AQ           Effect...TC 
+                 0.58                  0.71                  0.72 
+Other.AQ...conditions 
+                 0.83 
+                      AQ.sensitivity TC.sensitivity SQ.sensitivity
+AQ.sensitivity           1.000000000    0.617360257     0.44210082
+TC.sensitivity           0.617360257    1.000000000     0.51969095
+SQ.sensitivity           0.442100818    0.519690947     1.00000000
+LQ.sensitivity           0.445380491    0.486195471     0.60643771
+Performance.under.AQ     0.002765954    0.008167182    -0.01611387
+Performance.under.TC     0.030155058   -0.080043757    -0.08697336
+Performance.under.LQ     0.142379558    0.067035929    -0.02483492
+Performance.under.SQ     0.089517431    0.012993444    -0.06317496
+Effect...LQ              0.065949277    0.043274447     0.04110761
+Effect...SQ              0.045861020    0.026248001     0.19706585
+Effect...AQ              0.217405173    0.167276723     0.14061255
+Effect...TC              0.223056667    0.298955789     0.16080643
+Other.AQ...conditions    0.084241100    0.135863838     0.13979678
+                      LQ.sensitivity Performance.under.AQ Performance.under.TC
+AQ.sensitivity           0.445380491          0.002765954           0.03015506
+TC.sensitivity           0.486195471          0.008167182          -0.08004376
+SQ.sensitivity           0.606437712         -0.016113873          -0.08697336
+LQ.sensitivity           1.000000000          0.011196705          -0.00669737
+Performance.under.AQ     0.011196705          1.000000000           0.57941676
+Performance.under.TC    -0.006697370          0.579416759           1.00000000
+Performance.under.LQ     0.006538659          0.439819119           0.48760710
+Performance.under.SQ    -0.022191227          0.410694176           0.45499581
+Effect...LQ              0.165334050          0.028748287           0.03404444
+Effect...SQ              0.152672414          0.055178090           0.05636142
+Effect...AQ              0.153329351         -0.151756258          -0.11130898
+Effect...TC              0.219793335         -0.012924857          -0.19448706
+Other.AQ...conditions    0.128033916         -0.153207120          -0.12112609
+                      Performance.under.LQ Performance.under.SQ Effect...LQ
+AQ.sensitivity                 0.142379558           0.08951743  0.06594928
+TC.sensitivity                 0.067035929           0.01299344  0.04327445
+SQ.sensitivity                -0.024834919          -0.06317496  0.04110761
+LQ.sensitivity                 0.006538659          -0.02219123  0.16533405
+Performance.under.AQ           0.439819119           0.41069418  0.02874829
+Performance.under.TC           0.487607100           0.45499581  0.03404444
+Performance.under.LQ           1.000000000           0.57949176 -0.20323752
+Performance.under.SQ           0.579491764           1.00000000 -0.02101619
+Effect...LQ                   -0.203237525          -0.02101619  1.00000000
+Effect...SQ                   -0.107606346          -0.18685748  0.42570411
+Effect...AQ                   -0.022024192          -0.03426565  0.24665120
+Effect...TC                   -0.050282358          -0.02301561  0.23961886
+Other.AQ...conditions         -0.161407623          -0.08784089  0.18569102
+                      Effect...SQ Effect...AQ Effect...TC Other.AQ...conditions
+AQ.sensitivity         0.04586102  0.21740517  0.22305667            0.08424110
+TC.sensitivity         0.02624800  0.16727672  0.29895579            0.13586384
+SQ.sensitivity         0.19706585  0.14061255  0.16080643            0.13979678
+LQ.sensitivity         0.15267241  0.15332935  0.21979333            0.12803392
+Performance.under.AQ   0.05517809 -0.15175626 -0.01292486           -0.15320712
+Performance.under.TC   0.05636142 -0.11130898 -0.19448706           -0.12112609
+Performance.under.LQ  -0.10760635 -0.02202419 -0.05028236           -0.16140762
+Performance.under.SQ  -0.18685748 -0.03426565 -0.02301561           -0.08784089
+Effect...LQ            0.42570411  0.24665120  0.23961886            0.18569102
+Effect...SQ            1.00000000  0.35197873  0.21667992            0.17519700
+Effect...AQ            0.35197873  1.00000000  0.40039530            0.28777494
+Effect...TC            0.21667992  0.40039530  1.00000000            0.21683695
+Other.AQ...conditions  0.17519700  0.28777494  0.21683695            1.00000000
+$chisq
+[1] 2109.156
+
+$p.value
+[1] 0
+
+$df
+[1] 78
+
+Factor Analysis using method =  minres
+Call: fa(r = numeric_data, nfactors = 3, rotate = "varimax", use = "pairwise", 
+    cor = "cor")
+Standardized loadings (pattern matrix) based upon correlation matrix
+                        MR1   MR2   MR3   h2   u2 com
+AQ.sensitivity         0.71  0.09  0.08 0.51 0.49 1.1
+TC.sensitivity         0.80  0.00  0.06 0.64 0.36 1.0
+SQ.sensitivity         0.67 -0.06  0.14 0.48 0.52 1.1
+LQ.sensitivity         0.65  0.01  0.20 0.46 0.54 1.2
+Performance.under.AQ  -0.02  0.69  0.02 0.47 0.53 1.0
+Performance.under.TC  -0.09  0.76  0.01 0.59 0.41 1.0
+Performance.under.LQ   0.11  0.70 -0.19 0.54 0.46 1.2
+Performance.under.SQ   0.04  0.65 -0.12 0.44 0.56 1.1
+Effect...LQ            0.00  0.01  0.60 0.36 0.64 1.0
+Effect...SQ            0.02  0.01  0.67 0.45 0.55 1.0
+Effect...AQ            0.19 -0.08  0.51 0.30 0.70 1.3
+Effect...TC            0.28 -0.08  0.41 0.25 0.75 1.9
+Other.AQ...conditions  0.13 -0.16  0.33 0.15 0.85 1.8
+
+                       MR1  MR2  MR3
+SS loadings           2.17 2.02 1.46
+Proportion Var        0.17 0.16 0.11
+Cumulative Var        0.17 0.32 0.43
+Proportion Explained  0.38 0.36 0.26
+Cumulative Proportion 0.38 0.74 1.00
+
+Mean item complexity =  1.2
+Test of the hypothesis that 3 factors are sufficient.
+
+df null model =  78  with the objective function =  3.85 with Chi Square =  2109.16
+df of  the model are 42  and the objective function was  0.61 
+
+The root mean square of the residuals (RMSR) is  0.05 
+The df corrected root mean square of the residuals is  0.07 
+
+The harmonic n.obs is  554 with the empirical chi square  237.38  with prob <  4.3e-29 
+The total n.obs was  554  with Likelihood Chi Square =  334.98  with prob <  2.6e-47 
+
+Tucker Lewis Index of factoring reliability =  0.731
+RMSEA index =  0.112  and the 90 % confidence intervals are  0.101 0.124
+BIC =  69.65
+Fit based upon off diagonal values = 0.95
+Measures of factor score adequacy             
+                                                   MR1  MR2  MR3
+Correlation of (regression) scores with factors   0.90 0.90 0.82
+Multiple R square of scores with factors          0.81 0.81 0.68
+Minimum correlation of possible factor scores     0.63 0.61 0.36
+
+Analysis completed. Results saved to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/All-Dataandother R code/result/Reliapility_compinedDataset 

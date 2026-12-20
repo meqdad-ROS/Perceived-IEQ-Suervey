@@ -1,0 +1,2 @@
+"label","n","items","factors","correlation","extraction","rotation","KMO","Bartlett_chisq","Bartlett_df","Bartlett_p","min_eigen_before_smoothing","smoothed","RMSEA","RMSR","TLI"
+"primary_21_no_conditional_symptom",206,21,6,"polychoric","minres","oblimin",0.796405052706947,3433.49251079115,210,0,0.0675093396782645,FALSE,0.134444776336835,0.0211004799079729,0.751741644787102

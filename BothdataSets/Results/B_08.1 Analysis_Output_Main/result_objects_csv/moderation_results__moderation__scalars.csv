@@ -1,0 +1,7 @@
+"item","value"
+"x_main_effects","-0.0407467927742323"
+"m_main_effects","0.190403675022786"
+"interaction_effects","0.0688315223631829"
+"interaction_ps","0.510488871632426"
+"simple_slopes","Categorical moderator detected. Use emmeans::emtrends() for detailed simple slopes."
+"moderation_significant","FALSE"

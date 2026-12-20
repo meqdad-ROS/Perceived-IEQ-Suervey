@@ -1,0 +1,549 @@
+=== S_01 Descriptive Analysis ===
+Run timestamp: 2026-12-19 22:38:56 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Plots directory : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_descriptive 
+
+Total rows: 219 | Columns: 41 
+Complete rows: 211 | Columns: 41 
+
+Numeric complete cases: 211 x 22 
+Categorical complete cases: 219 x 17 
+
+--- summary(numaric_data) ---
+ Do_cultur_personal_preferences_affect_your_comfort Sensitive_to_air_quality_changes
+ Min.   :1.000                                      Min.   :1.000                   
+ 1st Qu.:3.000                                      1st Qu.:3.000                   
+ Median :4.000                                      Median :4.000                   
+ Mean   :3.754                                      Mean   :3.697                   
+ 3rd Qu.:5.000                                      3rd Qu.:5.000                   
+ Max.   :5.000                                      Max.   :5.000                   
+ Sensitive_to_thermal_condition_changes Sensitive_to_noise_sound_changes Sensitive_to_light_level_changes
+ Min.   :1.000                          Min.   :1.000                    Min.   :1.000                   
+ 1st Qu.:3.000                          1st Qu.:3.000                    1st Qu.:3.000                   
+ Median :4.000                          Median :4.000                    Median :4.000                   
+ Mean   :3.853                          Mean   :3.839                    Mean   :3.744                   
+ 3rd Qu.:5.000                          3rd Qu.:5.000                    3rd Qu.:5.000                   
+ Max.   :5.000                          Max.   :5.000                    Max.   :5.000                   
+ Work_effectively_if_only_air_quality_is_not.optimal
+ Min.   :1.000                                      
+ 1st Qu.:2.000                                      
+ Median :3.000                                      
+ Mean   :3.133                                      
+ 3rd Qu.:4.000                                      
+ Max.   :5.000                                      
+ Work_effectively_if_only_thermal_comfort_is_not.optimal
+ Min.   :1.000                                          
+ 1st Qu.:2.000                                          
+ Median :3.000                                          
+ Mean   :2.991                                          
+ 3rd Qu.:4.000                                          
+ Max.   :5.000                                          
+ Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences
+ Min.   :1.000                                                                    
+ 1st Qu.:2.000                                                                    
+ Median :3.000                                                                    
+ Mean   :3.062                                                                    
+ 3rd Qu.:4.000                                                                    
+ Max.   :5.000                                                                    
+ Work_Effective_even_if_noise_sound_isnt_ideal
+ Min.   :1.000                                
+ 1st Qu.:2.000                                
+ Median :3.000                                
+ Mean   :3.005                                
+ 3rd Qu.:4.000                                
+ Max.   :5.000                                
+ How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor
+ Min.   :1.000                                                          
+ 1st Qu.:3.000                                                          
+ Median :4.000                                                          
+ Mean   :3.754                                                          
+ 3rd Qu.:5.000                                                          
+ Max.   :5.000                                                          
+ When_thermal_lighting_discomfort_combined_how_does_this_impact_work
+ Min.   :1.000                                                      
+ 1st Qu.:3.000                                                      
+ Median :4.000                                                      
+ Mean   :3.915                                                      
+ 3rd Qu.:5.000                                                      
+ Max.   :5.000                                                      
+ Performance_decrease_if_lighting_not_in_comfort_range
+ Min.   :1.000                                        
+ 1st Qu.:3.000                                        
+ Median :3.000                                        
+ Mean   :3.403                                        
+ 3rd Qu.:4.000                                        
+ Max.   :5.000                                        
+ Performance_decrease_if_thermal_conditions_not_in_comfort_range
+ Min.   :1.000                                                  
+ 1st Qu.:3.000                                                  
+ Median :4.000                                                  
+ Mean   :3.768                                                  
+ 3rd Qu.:5.000                                                  
+ Max.   :5.000                                                  
+ Performance_decrease_if_air_quality_is_poor Performance_decrease_if_excessive_noise_or_complete_silence
+ Min.   :1.000                               Min.   :1.000                                              
+ 1st Qu.:3.000                               1st Qu.:3.000                                              
+ Median :4.000                               Median :4.000                                              
+ Mean   :3.697                               Mean   :3.716                                              
+ 3rd Qu.:4.000                               3rd Qu.:5.000                                              
+ Max.   :5.000                               Max.   :5.000                                              
+ Do_air_quality_changes_directly_impact_productivity Do_thermal_changes_directly_impact_productivity
+ Min.   :1.000                                       Min.   :1.000                                  
+ 1st Qu.:3.000                                       1st Qu.:3.000                                  
+ Median :4.000                                       Median :4.000                                  
+ Mean   :3.882                                       Mean   :3.991                                  
+ 3rd Qu.:5.000                                       3rd Qu.:5.000                                  
+ Max.   :5.000                                       Max.   :5.000                                  
+ Do_noise_changes_directly_impact_productivity Do_lighting_changes_directly_impact_productivity
+ Min.   :1.000                                 Min.   :1.000                                   
+ 1st Qu.:3.000                                 1st Qu.:3.000                                   
+ Median :4.000                                 Median :4.000                                   
+ Mean   :3.825                                 Mean   :3.739                                   
+ 3rd Qu.:5.000                                 3rd Qu.:5.000                                   
+ Max.   :5.000                                 Max.   :5.000                                   
+ IEQ_improvement_boosts_performance Informed_about_IEQ_parameters If_yes_how_much_does_it_affect_work
+ Min.   :1.000                      Min.   :1.000                 Min.   :1.000                      
+ 1st Qu.:4.000                      1st Qu.:3.000                 1st Qu.:3.000                      
+ Median :5.000                      Median :4.000                 Median :4.000                      
+ Mean   :4.398                      Mean   :3.611                 Mean   :3.479                      
+ 3rd Qu.:5.000                      3rd Qu.:4.000                 3rd Qu.:4.000                      
+ Max.   :5.000                      Max.   :5.000                 Max.   :5.000                      
+
+--- psych::describe(numaric_data) ---
+                                                                                  vars   n     mean
+Do_cultur_personal_preferences_affect_your_comfort                                   1 211 3.753555
+Sensitive_to_air_quality_changes                                                     2 211 3.696682
+Sensitive_to_thermal_condition_changes                                               3 211 3.853081
+Sensitive_to_noise_sound_changes                                                     4 211 3.838863
+Sensitive_to_light_level_changes                                                     5 211 3.744076
+Work_effectively_if_only_air_quality_is_not.optimal                                  6 211 3.132701
+Work_effectively_if_only_thermal_comfort_is_not.optimal                              7 211 2.990521
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences    8 211 3.061611
+Work_Effective_even_if_noise_sound_isnt_ideal                                        9 211 3.004739
+How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor             10 211 3.753555
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work                 11 211 3.914692
+Performance_decrease_if_lighting_not_in_comfort_range                               12 211 3.402844
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                     13 211 3.767773
+Performance_decrease_if_air_quality_is_poor                                         14 211 3.696682
+Performance_decrease_if_excessive_noise_or_complete_silence                         15 211 3.715640
+Do_air_quality_changes_directly_impact_productivity                                 16 211 3.881517
+Do_thermal_changes_directly_impact_productivity                                     17 211 3.990521
+Do_noise_changes_directly_impact_productivity                                       18 211 3.824645
+Do_lighting_changes_directly_impact_productivity                                    19 211 3.739336
+IEQ_improvement_boosts_performance                                                  20 211 4.398104
+Informed_about_IEQ_parameters                                                       21 211 3.611374
+If_yes_how_much_does_it_affect_work                                                 22 211 3.478673
+                                                                                         sd median  trimmed
+Do_cultur_personal_preferences_affect_your_comfort                                1.2133873      4 3.899408
+Sensitive_to_air_quality_changes                                                  1.0967217      4 3.798817
+Sensitive_to_thermal_condition_changes                                            1.1348285      4 3.994083
+Sensitive_to_noise_sound_changes                                                  1.1391754      4 3.970414
+Sensitive_to_light_level_changes                                                  1.0605032      4 3.852071
+Work_effectively_if_only_air_quality_is_not.optimal                               1.2878264      3 3.165680
+Work_effectively_if_only_thermal_comfort_is_not.optimal                           1.3522134      3 2.988166
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences 1.2950438      3 3.076923
+Work_Effective_even_if_noise_sound_isnt_ideal                                     1.3610137      3 3.005917
+How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor           1.0805308      4 3.869822
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work               1.0745197      4 4.059172
+Performance_decrease_if_lighting_not_in_comfort_range                             1.0065459      3 3.431953
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                   0.9798466      4 3.846154
+Performance_decrease_if_air_quality_is_poor                                       1.0387439      4 3.786982
+Performance_decrease_if_excessive_noise_or_complete_silence                       1.0163857      4 3.786982
+Do_air_quality_changes_directly_impact_productivity                               1.0095683      4 3.982249
+Do_thermal_changes_directly_impact_productivity                                   1.0464931      4 4.130178
+Do_noise_changes_directly_impact_productivity                                     1.0657254      4 3.934911
+Do_lighting_changes_directly_impact_productivity                                  1.0705217      4 3.852071
+IEQ_improvement_boosts_performance                                                0.8852206      5 4.562130
+Informed_about_IEQ_parameters                                                     1.1299657      4 3.715976
+If_yes_how_much_does_it_affect_work                                               1.1098134      4 3.568047
+                                                                                     mad min max range
+Do_cultur_personal_preferences_affect_your_comfort                                1.4826   1   5     4
+Sensitive_to_air_quality_changes                                                  1.4826   1   5     4
+Sensitive_to_thermal_condition_changes                                            1.4826   1   5     4
+Sensitive_to_noise_sound_changes                                                  1.4826   1   5     4
+Sensitive_to_light_level_changes                                                  1.4826   1   5     4
+Work_effectively_if_only_air_quality_is_not.optimal                               1.4826   1   5     4
+Work_effectively_if_only_thermal_comfort_is_not.optimal                           1.4826   1   5     4
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences 1.4826   1   5     4
+Work_Effective_even_if_noise_sound_isnt_ideal                                     1.4826   1   5     4
+How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor           1.4826   1   5     4
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work               1.4826   1   5     4
+Performance_decrease_if_lighting_not_in_comfort_range                             1.4826   1   5     4
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                   1.4826   1   5     4
+Performance_decrease_if_air_quality_is_poor                                       1.4826   1   5     4
+Performance_decrease_if_excessive_noise_or_complete_silence                       1.4826   1   5     4
+Do_air_quality_changes_directly_impact_productivity                               1.4826   1   5     4
+Do_thermal_changes_directly_impact_productivity                                   1.4826   1   5     4
+Do_noise_changes_directly_impact_productivity                                     1.4826   1   5     4
+Do_lighting_changes_directly_impact_productivity                                  1.4826   1   5     4
+IEQ_improvement_boosts_performance                                                0.0000   1   5     4
+Informed_about_IEQ_parameters                                                     1.4826   1   5     4
+If_yes_how_much_does_it_affect_work                                               1.4826   1   5     4
+                                                                                          skew     kurtosis
+Do_cultur_personal_preferences_affect_your_comfort                                -0.701026476 -0.437470751
+Sensitive_to_air_quality_changes                                                  -0.611736019 -0.299992866
+Sensitive_to_thermal_condition_changes                                            -0.840318925 -0.143600459
+Sensitive_to_noise_sound_changes                                                  -0.722529133 -0.382414380
+Sensitive_to_light_level_changes                                                  -0.648211744 -0.117587358
+Work_effectively_if_only_air_quality_is_not.optimal                               -0.140118418 -0.993287549
+Work_effectively_if_only_thermal_comfort_is_not.optimal                            0.005595342 -1.145988904
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences -0.126881157 -1.039920937
+Work_Effective_even_if_noise_sound_isnt_ideal                                      0.002761993 -1.186549580
+How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor           -0.697121351 -0.090185219
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work               -0.816799690  0.002127087
+Performance_decrease_if_lighting_not_in_comfort_range                             -0.306356697 -0.245807056
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                   -0.462934741 -0.276128081
+Performance_decrease_if_air_quality_is_poor                                       -0.540950056 -0.215855773
+Performance_decrease_if_excessive_noise_or_complete_silence                       -0.307310175 -0.699859904
+Do_air_quality_changes_directly_impact_productivity                               -0.647441656 -0.097025992
+Do_thermal_changes_directly_impact_productivity                                   -0.824829921 -0.035067236
+Do_noise_changes_directly_impact_productivity                                     -0.612333944 -0.416824661
+Do_lighting_changes_directly_impact_productivity                                  -0.699469908 -0.044129073
+IEQ_improvement_boosts_performance                                                -1.474725990  1.692133515
+Informed_about_IEQ_parameters                                                     -0.581446100 -0.299165956
+If_yes_how_much_does_it_affect_work                                               -0.560194822 -0.195548689
+                                                                                          se
+Do_cultur_personal_preferences_affect_your_comfort                                0.08353303
+Sensitive_to_air_quality_changes                                                  0.07550143
+Sensitive_to_thermal_condition_changes                                            0.07812482
+Sensitive_to_noise_sound_changes                                                  0.07842407
+Sensitive_to_light_level_changes                                                  0.07300805
+Work_effectively_if_only_air_quality_is_not.optimal                               0.08865763
+Work_effectively_if_only_thermal_comfort_is_not.optimal                           0.09309021
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences 0.08915449
+Work_Effective_even_if_noise_sound_isnt_ideal                                     0.09369605
+How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor           0.07438681
+When_thermal_lighting_discomfort_combined_how_does_this_impact_work               0.07397299
+Performance_decrease_if_lighting_not_in_comfort_range                             0.06929348
+Performance_decrease_if_thermal_conditions_not_in_comfort_range                   0.06745542
+Performance_decrease_if_air_quality_is_poor                                       0.07151008
+Performance_decrease_if_excessive_noise_or_complete_silence                       0.06997088
+Do_air_quality_changes_directly_impact_productivity                               0.06950155
+Do_thermal_changes_directly_impact_productivity                                   0.07204356
+Do_noise_changes_directly_impact_productivity                                     0.07336756
+Do_lighting_changes_directly_impact_productivity                                  0.07369775
+IEQ_improvement_boosts_performance                                                0.06094110
+Informed_about_IEQ_parameters                                                     0.07779004
+If_yes_how_much_does_it_affect_work                                               0.07640271
+
+Mean value of all numeric data:
+                               Do_cultur_personal_preferences_affect_your_comfort 
+                                                                         3.753555 
+                                                 Sensitive_to_air_quality_changes 
+                                                                         3.696682 
+                                           Sensitive_to_thermal_condition_changes 
+                                                                         3.853081 
+                                                 Sensitive_to_noise_sound_changes 
+                                                                         3.838863 
+                                                 Sensitive_to_light_level_changes 
+                                                                         3.744076 
+                              Work_effectively_if_only_air_quality_is_not.optimal 
+                                                                         3.132701 
+                          Work_effectively_if_only_thermal_comfort_is_not.optimal 
+                                                                         2.990521 
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences 
+                                                                         3.061611 
+                                    Work_Effective_even_if_noise_sound_isnt_ideal 
+                                                                         3.004739 
+          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor 
+                                                                         3.753555 
+              When_thermal_lighting_discomfort_combined_how_does_this_impact_work 
+                                                                         3.914692 
+                            Performance_decrease_if_lighting_not_in_comfort_range 
+                                                                         3.402844 
+                  Performance_decrease_if_thermal_conditions_not_in_comfort_range 
+                                                                         3.767773 
+                                      Performance_decrease_if_air_quality_is_poor 
+                                                                         3.696682 
+                      Performance_decrease_if_excessive_noise_or_complete_silence 
+                                                                         3.715640 
+                              Do_air_quality_changes_directly_impact_productivity 
+                                                                         3.881517 
+                                  Do_thermal_changes_directly_impact_productivity 
+                                                                         3.990521 
+                                    Do_noise_changes_directly_impact_productivity 
+                                                                         3.824645 
+                                 Do_lighting_changes_directly_impact_productivity 
+                                                                         3.739336 
+                                               IEQ_improvement_boosts_performance 
+                                                                         4.398104 
+                                                    Informed_about_IEQ_parameters 
+                                                                         3.611374 
+                                              If_yes_how_much_does_it_affect_work 
+                                                                         3.478673 
+
+Standard Deviation of all numeric data:
+                               Do_cultur_personal_preferences_affect_your_comfort 
+                                                                        1.2133873 
+                                                 Sensitive_to_air_quality_changes 
+                                                                        1.0967217 
+                                           Sensitive_to_thermal_condition_changes 
+                                                                        1.1348285 
+                                                 Sensitive_to_noise_sound_changes 
+                                                                        1.1391754 
+                                                 Sensitive_to_light_level_changes 
+                                                                        1.0605032 
+                              Work_effectively_if_only_air_quality_is_not.optimal 
+                                                                        1.2878264 
+                          Work_effectively_if_only_thermal_comfort_is_not.optimal 
+                                                                        1.3522134 
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences 
+                                                                        1.2950438 
+                                    Work_Effective_even_if_noise_sound_isnt_ideal 
+                                                                        1.3610137 
+          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor 
+                                                                        1.0805308 
+              When_thermal_lighting_discomfort_combined_how_does_this_impact_work 
+                                                                        1.0745197 
+                            Performance_decrease_if_lighting_not_in_comfort_range 
+                                                                        1.0065459 
+                  Performance_decrease_if_thermal_conditions_not_in_comfort_range 
+                                                                        0.9798466 
+                                      Performance_decrease_if_air_quality_is_poor 
+                                                                        1.0387439 
+                      Performance_decrease_if_excessive_noise_or_complete_silence 
+                                                                        1.0163857 
+                              Do_air_quality_changes_directly_impact_productivity 
+                                                                        1.0095683 
+                                  Do_thermal_changes_directly_impact_productivity 
+                                                                        1.0464931 
+                                    Do_noise_changes_directly_impact_productivity 
+                                                                        1.0657254 
+                                 Do_lighting_changes_directly_impact_productivity 
+                                                                        1.0705217 
+                                               IEQ_improvement_boosts_performance 
+                                                                        0.8852206 
+                                                    Informed_about_IEQ_parameters 
+                                                                        1.1299657 
+                                              If_yes_how_much_does_it_affect_work 
+                                                                        1.1098134 
+
+Variance of all numeric data:
+                               Do_cultur_personal_preferences_affect_your_comfort 
+                                                                        1.4723087 
+                                                 Sensitive_to_air_quality_changes 
+                                                                        1.2027985 
+                                           Sensitive_to_thermal_condition_changes 
+                                                                        1.2878357 
+                                                 Sensitive_to_noise_sound_changes 
+                                                                        1.2977206 
+                                                 Sensitive_to_light_level_changes 
+                                                                        1.1246671 
+                              Work_effectively_if_only_air_quality_is_not.optimal 
+                                                                        1.6584970 
+                          Work_effectively_if_only_thermal_comfort_is_not.optimal 
+                                                                        1.8284812 
+Work_Effictive_if_high_low_lighting_levels.not..optimal_despite_other_differences 
+                                                                        1.6771383 
+                                    Work_Effective_even_if_noise_sound_isnt_ideal 
+                                                                        1.8523584 
+          How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor 
+                                                                        1.1675468 
+              When_thermal_lighting_discomfort_combined_how_does_this_impact_work 
+                                                                        1.1545926 
+                            Performance_decrease_if_lighting_not_in_comfort_range 
+                                                                        1.0131347 
+                  Performance_decrease_if_thermal_conditions_not_in_comfort_range 
+                                                                        0.9600993 
+                                      Performance_decrease_if_air_quality_is_poor 
+                                                                        1.0789889 
+                      Performance_decrease_if_excessive_noise_or_complete_silence 
+                                                                        1.0330399 
+                              Do_air_quality_changes_directly_impact_productivity 
+                                                                        1.0192282 
+                                  Do_thermal_changes_directly_impact_productivity 
+                                                                        1.0951478 
+                                    Do_noise_changes_directly_impact_productivity 
+                                                                        1.1357707 
+                                 Do_lighting_changes_directly_impact_productivity 
+                                                                        1.1460167 
+                                               IEQ_improvement_boosts_performance 
+                                                                        0.7836154 
+                                                    Informed_about_IEQ_parameters 
+                                                                        1.2768224 
+                                              If_yes_how_much_does_it_affect_work 
+                                                                        1.2316858 
+
+--- Qualitative Frequency & Proportion Tables ---
+
+[1] Language
+
+ Arabic English 
+    176      43 
+
+ Arabic English 
+ 0.8037  0.1963 
+
+[2] Gender
+
+Female   Male 
+    67    152 
+
+Female   Male 
+0.3059 0.6941 
+
+[3] height
+
+    150 - 160     160 - 170     170 - 180     180 - 190 more than 190     Under 150 
+           38            56            84            39             1             1 
+
+    150 - 160     160 - 170     170 - 180     180 - 190 more than 190     Under 150 
+       0.1735        0.2557        0.3836        0.1781        0.0046        0.0046 
+
+[4] Age
+
+ 18 - 30  30 - 45  45 - 60 Above 60 
+      53      102       55        9 
+
+ 18 - 30  30 - 45  45 - 60 Above 60 
+  0.2420   0.4658   0.2511   0.0411 
+
+[5] Weight
+
+   <=55 kg   >=131 kg 101-115 kg   56-70 kg   71-85 kg  86-100 kg 
+        18          3         30         59         48         61 
+
+   <=55 kg   >=131 kg 101-115 kg   56-70 kg   71-85 kg  86-100 kg 
+    0.0822     0.0137     0.1370     0.2694     0.2192     0.2785 
+
+[6] How_long_in_this_role_environment
+
+                          1-3 years         3-5 years  Less than 1 year More than 5 years 
+                5                46                45                17               106 
+
+                          1-3 years         3-5 years  Less than 1 year More than 5 years 
+           0.0228            0.2100            0.2055            0.0776            0.4840 
+
+[7] Typical_daily_work_schedule
+
+                        4 - 6 hours       6 - 8 hours Less than 4 hours More than 8 hours 
+                2                38               112                 5                62 
+
+                        4 - 6 hours       6 - 8 hours Less than 4 hours More than 8 hours 
+           0.0091            0.1735            0.5114            0.0228            0.2831 
+
+[8] Does_your_work_involve_high_cognitive_load
+
+                               No, my work is mostly physical  No, my work is mostly routine 
+                             3                              6                             25 
+                  Yes, heavily                Yes, moderately 
+                            93                             92 
+
+                               No, my work is mostly physical  No, my work is mostly routine 
+                        0.0137                         0.0274                         0.1142 
+                  Yes, heavily                Yes, moderately 
+                        0.4247                         0.4201 
+
+[9] Actively_adjust_environment_during_IEQ_fluctuations
+
+             Always     Never    Rarely Sometimes 
+        2        91         5        13       108 
+
+             Always     Never    Rarely Sometimes 
+   0.0091    0.4155    0.0228    0.0594    0.4932 
+
+[10] More_sensitive_to_IEQ_changes_due_to_health_conditions
+
+                                 No Prefer not to say               Yes 
+                2                39                11               167 
+
+                                 No Prefer not to say               Yes 
+           0.0091            0.1781            0.0502            0.7626 
+
+[11] How_quickly_notice_IEQ_parameter_change
+
+                              After a short while After an extended period     I dont notice at all 
+                       2                      105                       12                        4 
+               Instantly 
+                      96 
+
+                              After a short while After an extended period     I dont notice at all 
+                  0.0091                   0.4795                   0.0548                   0.0183 
+               Instantly 
+                  0.4384 
+
+[12] Typical_response_to_IEQ_discomfort
+
+         I attempt to adjust my environment I continue working but feel less productive 
+                                        135                                          43 
+                             I take a break                       It does not affect me 
+                                         37                                           4 
+
+         I attempt to adjust my environment I continue working but feel less productive 
+                                     0.6164                                      0.1963 
+                             I take a break                       It does not affect me 
+                                     0.1689                                      0.0183 
+
+[13] Ever_requested_workplace_modifications
+
+No, but I have considered it   No, I have never needed to              Yes, frequently 
+                          23                           22                           74 
+           Yes, occasionally 
+                         100 
+
+No, but I have considered it   No, I have never needed to              Yes, frequently 
+                      0.1050                       0.1005                       0.3379 
+           Yes, occasionally 
+                      0.4566 
+
+[14] Headache_sleepy_at_work_enough_sleep_due_to_light_air
+
+I do not remember if it happened.                      No, I do not   Yes, I do experienced such case 
+                               35                                58                               126 
+
+I do not remember if it happened.                      No, I do not   Yes, I do experienced such case 
+                           0.1598                            0.2648                            0.5753 
+
+[15] IEQ_training_receivedWilling_to_join_IEQ_programs
+
+                                                                                                        
+                                                                                                      3 
+      No, I have not received training, and I am not interested in participating in workplace programs. 
+                                                                                                     55 
+No, I have not received training, but I am willing to participate in workplace programs to improve IEQ. 
+                                                                                                    109 
+                     Yes, I have received training on this topic, and it has greatly benefited my work. 
+                                                                                                     31 
+     Yes, I have received training on this topic; however, it has had no impact on my work performance. 
+                                                                                                     21 
+
+                                                                                                        
+                                                                                                 0.0137 
+      No, I have not received training, and I am not interested in participating in workplace programs. 
+                                                                                                 0.2511 
+No, I have not received training, but I am willing to participate in workplace programs to improve IEQ. 
+                                                                                                 0.4977 
+                     Yes, I have received training on this topic, and it has greatly benefited my work. 
+                                                                                                 0.1416 
+     Yes, I have received training on this topic; however, it has had no impact on my work performance. 
+                                                                                                 0.0959 
+
+[16] Country
+
+                  Australia    East Europ           GCC Mediterranean North America         Sudan 
+            8             1            14           152            36             6             1 
+        Yemen 
+            1 
+
+                  Australia    East Europ           GCC Mediterranean North America         Sudan 
+       0.0365        0.0046        0.0639        0.6941        0.1644        0.0274        0.0046 
+        Yemen 
+       0.0046 
+
+[17] profession
+
+                Active-work    House Wife      Lab-Work More-Movement   Office-work  outdoor-work 
+            5            54             7             7            96            47             3 
+
+                Active-work    House Wife      Lab-Work More-Movement   Office-work  outdoor-work 
+       0.0228        0.2466        0.0320        0.0320        0.4384        0.2146        0.0137 
+
+Saved PDF : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_01_descriptive_plots.pdf 
+Saved PNGs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/plots_descriptive 
+Saved TXT : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result/S_01_descriptive_summary.txt 
+Saved CSVs in: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result 
+Files written (S_01 + plots):
+[1] "S_01 Discriptive Analysis"        "S_01_descriptive_plots.pdf"       "S_01_descriptive_summary.txt"    
+[4] "S_01_missingness.csv"             "S_01_numeric_summary.csv"         "S_01_psych_describe.csv"         
+[7] "S_01_qualitative_frequencies.csv"
+

@@ -1,0 +1,17 @@
+
+T11 Chi-square with Fisher fallback - SUMMARY
+=============================================
+ Dataset    What_It_Tests                                           N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                       Significant_Means            
+ Continuous Association between every pair of categorical variables   136          4             0                    2.9               0                    Cramer's V           0.5                 1          Strong                  Gender x height (V = 1.00, p = 0.0105) Variables are not independent
+
+Headline metrics
+================
+ Metric                                                                Value                                                                                                                                     
+ Variable pairs                                                        136                                                                                                                                       
+ Pairs violating the chi-square expected-count rule (any expected < 5) 136                                                                                                                                       
+ Pairs decided by Fisher (Monte-Carlo)                                 136                                                                                                                                       
+ Fisher Monte-Carlo replicates                                         10000                                                                                                                                     
+ Smallest attainable Monte-Carlo p                                     0.0001                                                                                                                                    
+ Note                                                                  Most pairs have sparse cells (small groups). Prefer Cramer's V (corrected) and the Holm column; treat sparse-cell associations cautiously.
+
+Figure pages written: 6 

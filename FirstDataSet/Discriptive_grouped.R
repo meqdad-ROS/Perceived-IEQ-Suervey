@@ -2,10 +2,20 @@ cat("\014")  #clear consol from code
 while (dev.cur() > 1) dev.off()  # clear all plot device 
 rm(list = ls()) # clear all environment variables
 
-
 #descriptive analysis Using R 
 # this code explore median, mean, standard daviation, histogram, quarters of the data 
 # and plot the data according to the qualitative data. 
+
+# ==============================================================================
+# OUTPUT SETUP: all printed text, plots and tables are saved to ./result/
+# ==============================================================================
+result_dir <- file.path(getwd(), "result", "Discriptive_grouped")
+dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
+log_con <- file(file.path(result_dir, "console_log.txt"), open = "wt")
+sink(log_con, type = "output", split = TRUE)
+pdf(file.path(result_dir, "plots.pdf"), width = 11, height = 8.5)
+
+tryCatch({
 
 ## Understanding the data...... 
 #[1]  Timestamp
@@ -48,6 +58,7 @@ library(ggtext) # Load the ggtext package
 library(psych)
 library(patchwork)
 library(dplyr)
+# NOTE: kept as it is (file is not in this folder)
 source("SecondDataSet/plotpdf.R")
 
 
@@ -67,18 +78,18 @@ qual_col = c(2, 3, 4, 5, 6, 7, 8)
 # write_xlsx(data, "data_modified.xlsx")
 no_entry = ncol(data)
 
+# Export overall descriptive statistics and frequency tables to CSV
+utils::write.csv(as.data.frame(summary(data[, numaric_col, drop = FALSE])),
+                 file.path(result_dir, "numeric_summary.csv"), row.names = TRUE)
+for (j in qual_col) {
+  freq <- table(data[[j]])
+  utils::write.csv(data.frame(category = names(freq),
+                              count = as.numeric(freq),
+                              proportion = as.numeric(prop.table(freq))),
+                   file.path(result_dir, paste0("frequency_", make.names(colnames(data)[j]), ".csv")),
+                   row.names = FALSE)
+}
 
-
-# Sens_age <- data %>%
-#   select(numaric_col)  %>%
-#   sapply(as.numeric)  %>%
-#   na.omit()
-# 
-# qualit_data <- data %>%
-#   select(qual_col) %>%
-#   na.omit()
-# 
-# senst <- data 
 n <- length(qual_col)
 plots_per_page <- 4
 
@@ -155,3 +166,13 @@ for (j in qual_col){
   print(grid_plot_Others)
 }
 
+cat("\nAnalysis completed. Results saved to:", result_dir, "\n")
+"completed"
+}, error = function(e) {
+  cat("\n*** SCRIPT STOPPED WITH AN ERROR:", conditionMessage(e), "***\n")
+  paste("failed -", conditionMessage(e))
+}, finally = {
+  while (dev.cur() > 1) dev.off()
+  while (sink.number() > 0) sink()
+  close(log_con)
+})

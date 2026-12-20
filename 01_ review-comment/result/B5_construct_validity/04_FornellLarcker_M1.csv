@@ -1,0 +1,16 @@
+"f1","f2","r","sqrtAVE_min","violates"
+"Belief_Impact","Work_Resilience",0.133,0.868,FALSE
+"Belief_Impact","Sensitivity",0.643,0.807,FALSE
+"Work_Resilience","Sensitivity",0.191,0.807,FALSE
+"Belief_Impact","Decr_ThermalAir",0.652,0.791,FALSE
+"Work_Resilience","Decr_ThermalAir",0.063,0.791,FALSE
+"Sensitivity","Decr_ThermalAir",0.497,0.791,FALSE
+"Belief_Impact","Decr_NoiseLight",0.65,0.778,FALSE
+"Work_Resilience","Decr_NoiseLight",-0.055,0.778,FALSE
+"Sensitivity","Decr_NoiseLight",0.297,0.778,FALSE
+"Decr_ThermalAir","Decr_NoiseLight",0.796,0.778,TRUE
+"Belief_Impact","Combined_Impact",0.642,0.868,FALSE
+"Work_Resilience","Combined_Impact",-0.051,0.875,FALSE
+"Sensitivity","Combined_Impact",0.532,0.807,FALSE
+"Decr_ThermalAir","Combined_Impact",0.766,0.791,FALSE
+"Decr_NoiseLight","Combined_Impact",0.725,0.778,FALSE

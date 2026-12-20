@@ -1,0 +1,8 @@
+"item","value"
+"statistic","6.42543327625248"
+"p.value","1.31494434771834e-10"
+"estimate","0.223774640174178"
+"null.value","0"
+"alternative","two.sided"
+"method","Kendall's rank correlation tau"
+"data.name","var1_num[complete_idx] and var2_num[complete_idx]"

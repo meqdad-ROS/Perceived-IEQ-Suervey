@@ -1,0 +1,21 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-0.00552352808410198
+"coefficients",2,"Sensitivity",0.274085678479588
+"coefficients",3,"Li_So_Effect",0.786700953407539
+"coefficients",4,"Performance",-0.3537687366122
+"coefficients",5,"GenderMale",-0.0544361938492538
+"coefficients",6,"age30 - 45",0.0395976151154059
+"coefficients",7,"age45 - 60",0.0416266452939325
+"coefficients",8,"ageAbove 60",0.18614767682491
+"coefficients",9,"Sensitivity:GenderMale",-0.0819433164761696
+"coefficients",10,"Sensitivity:age30 - 45",-0.0446726445379579
+"coefficients",11,"Sensitivity:age45 - 60",-0.0238134245701637
+"coefficients",12,"Sensitivity:ageAbove 60",0.00505400989785091
+"coefficients",13,"Li_So_Effect:GenderMale",0.0905059286086186
+"coefficients",14,"Li_So_Effect:age30 - 45",0.0360810831020752
+"coefficients",15,"Li_So_Effect:age45 - 60",0.0345673227723957
+"coefficients",16,"Li_So_Effect:ageAbove 60",0.247551385601771
+"coefficients",17,"Performance:GenderMale",0.0911133938522093
+"coefficients",18,"Performance:age30 - 45",0.0518469790407031
+"coefficients",19,"Performance:age45 - 60",0.135874180551352
+"coefficients",20,"Performance:ageAbove 60",-0.0195794157715998

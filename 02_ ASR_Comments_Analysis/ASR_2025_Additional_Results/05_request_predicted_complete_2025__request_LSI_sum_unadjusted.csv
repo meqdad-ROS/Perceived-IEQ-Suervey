@@ -1,0 +1,37 @@
+"request","outcome_level","average_predicted_probability"
+"No, I have never needed to","2",0.00658607558924917
+"No, I have never needed to","3",0.0101604431238153
+"No, I have never needed to","4",0.0355396869962783
+"No, I have never needed to","5",0.0791669049663063
+"No, I have never needed to","6",0.170512202960607
+"No, I have never needed to","7",0.217636294467541
+"No, I have never needed to","8",0.204716912751646
+"No, I have never needed to","9",0.145094496902403
+"No, I have never needed to","10",0.130586982242154
+"No, but I have considered it","2",0.0242930701898156
+"No, but I have considered it","3",0.0358242015277718
+"No, but I have considered it","4",0.111515226973911
+"No, but I have considered it","5",0.190769770753481
+"No, but I have considered it","6",0.256587374436508
+"No, but I have considered it","7",0.183458363806382
+"No, but I have considered it","8",0.105530933057692
+"No, but I have considered it","9",0.0535640160170772
+"No, but I have considered it","10",0.0384570432373612
+"Yes, occasionally","2",0.00941665078432977
+"Yes, occasionally","3",0.0144224263113223
+"Yes, occasionally","4",0.0494693830181114
+"Yes, occasionally","5",0.105007907246024
+"Yes, occasionally","6",0.204507034911188
+"Yes, occasionally","7",0.225154867028734
+"Yes, occasionally","8",0.182259684544424
+"Yes, occasionally","9",0.114942091159125
+"Yes, occasionally","10",0.0948199549967413
+"Yes, frequently","2",0.00564725441862669
+"Yes, frequently","3",0.00873307443898982
+"Yes, frequently","4",0.0307486044308795
+"Yes, frequently","5",0.0696424116657515
+"Yes, frequently","6",0.155609849899847
+"Yes, frequently","7",0.21055651382647
+"Yes, frequently","8",0.211438594610844
+"Yes, frequently","9",0.158443572300739
+"Yes, frequently","10",0.149180124407852

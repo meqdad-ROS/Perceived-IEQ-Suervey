@@ -1,0 +1,16 @@
+"predictor_level","outcome_level","n"
+"Rarely/Never","1",1
+"Sometimes","1",0
+"Always","1",0
+"Rarely/Never","2",1
+"Sometimes","2",3
+"Always","2",2
+"Rarely/Never","3",2
+"Sometimes","3",16
+"Always","3",12
+"Rarely/Never","4",3
+"Sometimes","4",32
+"Always","4",16
+"Rarely/Never","5",0
+"Sometimes","5",7
+"Always","5",19

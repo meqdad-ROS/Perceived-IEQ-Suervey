@@ -1,0 +1,4 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",1.74380756910531e-18
+"coefficients",2,"FO(Sensitivity, Th_AQ_Effect)Sensitivity",0.177624184724676
+"coefficients",3,"FO(Sensitivity, Th_AQ_Effect)Th_AQ_Effect",-0.441276219027269

@@ -1,0 +1,68 @@
+source("~/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/ASR_Comments_Analysis/ASR_2025_More_Deep_Analysis.R")
+[TEST MODE] Using synthetic demo data (N1=364, N2=219).                   Dataset Total_Submitted Complete_On_Battery Incomplete_Rows Uniform_StraightLined                  
+1 Wave 1 (13 shared items)             364                 364               0                     0
+2        Wave 2 (22 items)             219                 216               3                     5
+3 Wave 2 (13 shared items)             219                 216               3                     5
+  Uniform_Row_Indices
+1                    
+2       4, 5, 6, 7, 8
+3       4, 5, 6, 7, 8
+Some items ( SEN_AQ SEN_LQ ) were negatively correlated with the first principal component and                        
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( SEN_AQ SEN_LQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( IMP_TC ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( IMP_TC ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( IMP_SQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( IMP_SQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( SEN_AQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( SEN_AQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( RES_LQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( RES_LQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( IMP_SQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( IMP_SQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( CMB_AN ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( CMB_AN ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( ATT_SQ ATT_LQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' optionSome items ( ATT_SQ ATT_LQ ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+               Dataset Construct n_items                          Items Raw_Alpha Std_Alpha McDonald_Omega_t          
+1  Pooled (N=572/demo)       SEN       4 SEN_AQ, SEN_TC, SEN_SQ, SEN_LQ    -0.044    -0.042            0.098
+2  Pooled (N=572/demo)       RES       4 RES_AQ, RES_TC, RES_SQ, RES_LQ     0.151     0.154            0.166
+3  Pooled (N=572/demo)       TAI       3        IMP_AQ, IMP_TC, SYM_IMP    -0.063    -0.064            0.160
+4  Pooled (N=572/demo)       LSI       2                 IMP_SQ, IMP_LQ    -0.079    -0.079               NA
+5               Wave 2       SEN       4 SEN_AQ, SEN_TC, SEN_SQ, SEN_LQ    -0.071    -0.063            0.160
+6               Wave 2       RES       4 RES_AQ, RES_TC, RES_SQ, RES_LQ    -0.026    -0.024            0.095
+7               Wave 2     TAI_2       3       IMP_AQ, IMP_TC, IEQ_INFO     0.121     0.120            0.161
+8               Wave 2     LSI_2       2                 IMP_SQ, IMP_LQ    -0.037    -0.037               NA
+9               Wave 2       CMB       3      CMB_TL, CMB_AN, CULT_PREF    -0.035    -0.028            0.206
+10              Wave 2       ATT       4 ATT_AQ, ATT_TC, ATT_SQ, ATT_LQ    -0.192    -0.189            0.213
+   Spearman_Brown_2item
+1                    NA
+2                    NA
+3                    NA
+4                -0.079
+5                    NA
+6                    NA
+7                    NA
+8                -0.037
+9                    NA
+10                   NA
+                           Model   n  ChiSq  df      p  CFI    TLI RMSEA     RMSEA_90CI  SRMR                         
+1 Pooled 4-Factor CFA (13 items) 580  68.27  59 0.1913 0.71  0.617 0.016 [0.000, 0.032] 0.035
+2 Wave 2 6-Factor CFA (22 items) 216 115.68 155 0.9922 1.00 -1.051 0.000 [0.000, 0.000] 0.051
+DONE. All tables and fig_correlations_spearman.pdf saved to: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/asr_outputs
+There were 49 warnings (use warnings() to see them)

@@ -1,0 +1,11 @@
+"item","value"
+"test_type","Chi-square Test of Independence"
+"variable1","age"
+"variable2","Gender"
+"chi_square_statistic","15.5931850511933"
+"degrees_of_freedom","3"
+"p_value","0.00137389679727727"
+"sample_size","572"
+"significant","TRUE"
+"interpretation","Significant association between variables (p < 0.05)"
+"fisher_p_value",NA

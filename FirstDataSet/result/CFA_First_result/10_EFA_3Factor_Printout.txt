@@ -1,0 +1,52 @@
+Factor Analysis using method =  pa
+Call: psych::fa(r = items, nfactors = 3, rotate = "oblimin", fm = "pa")
+Standardized loadings (pattern matrix) based upon correlation matrix
+          item    PA1    PA2    PA3    h2    u2  com
+SEN_TC       2  0.768               0.582 0.418 1.01
+SEN_AQ       1  0.655               0.422 0.578 1.02
+SEN_SQ       3  0.650               0.456 0.544 1.04
+SEN_LQ       4  0.569               0.367 0.633 1.11
+PER_TC       6         0.650        0.440 0.560 1.14
+PER_LQ       7         0.600        0.425 0.575 1.34
+PER_AQ       5         0.563        0.313 0.687 1.05
+PER_SQ       8         0.478        0.248 0.752 1.08
+EFF_SQ      10                0.620 0.374 0.626 1.01
+EFF_OTHER   13                0.545 0.343 0.657 1.13
+EFF_LQ       9                0.520 0.269 0.731 1.07
+EFF_AQ      11                0.442 0.259 0.741 1.29
+EFF_TC      12                      0.162 0.838 2.23
+
+                        PA1   PA2   PA3
+SS loadings           1.959 1.365 1.336
+Proportion Var        0.151 0.105 0.103
+Cumulative Var        0.151 0.256 0.358
+Proportion Explained  0.420 0.293 0.287
+Cumulative Proportion 0.420 0.713 1.000
+
+ With factor correlations of 
+       PA1    PA2    PA3
+PA1  1.000 -0.098  0.157
+PA2 -0.098  1.000 -0.186
+PA3  0.157 -0.186  1.000
+
+Mean item complexity =  1.2
+Test of the hypothesis that 3 factors are sufficient.
+
+df null model =  78  with the objective function =  2.991 with Chi Square =  1070.373
+df of  the model are 42  and the objective function was  0.771 
+
+The root mean square of the residuals (RMSR) is  0.069 
+The df corrected root mean square of the residuals is  0.094 
+
+The harmonic n.obs is  364 with the empirical chi square  271.136  with prob <  2.81e-35 
+The total n.obs was  364  with Likelihood Chi Square =  274.523  with prob <  6.62e-36 
+
+Tucker Lewis Index of factoring reliability =  0.5622
+RMSEA index =  0.1233  and the 90 % confidence intervals are  0.1098 0.1376
+BIC =  26.842
+Fit based upon off diagonal values = 0.895
+Measures of factor score adequacy             
+                                                    PA1   PA2   PA3
+Correlation of (regression) scores with factors   0.888 0.830 0.814
+Multiple R square of scores with factors          0.788 0.690 0.663
+Minimum correlation of possible factor scores     0.576 0.379 0.326

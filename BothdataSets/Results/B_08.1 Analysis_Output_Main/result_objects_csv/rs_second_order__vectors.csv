@@ -1,0 +1,9 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",-0.0459814184972799
+"coefficients",2,"FO(Sensitivity, Th_AQ_Effect)Sensitivity",0.146010995820368
+"coefficients",3,"FO(Sensitivity, Th_AQ_Effect)Th_AQ_Effect",-0.387662674418621
+"coefficients",4,"TWI(Sensitivity, Th_AQ_Effect)",-0.101649503886913
+"coefficients",5,"PQ(Sensitivity, Th_AQ_Effect)Sensitivity^2",0.0282926807053448
+"coefficients",6,"PQ(Sensitivity, Th_AQ_Effect)Th_AQ_Effect^2",0.081462472181965
+"stationary_point",1,"Sensitivity",-14.0256123811917
+"stationary_point",2,"Th_AQ_Effect",-6.37123965205096

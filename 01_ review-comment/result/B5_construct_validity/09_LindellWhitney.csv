@@ -1,0 +1,11 @@
+"pair","r_raw","r_adj","p_raw","p_adj"
+"Belief_Impact ~ Work_Resilience",0.121,0.117,0.0775,0.0875
+"Belief_Impact ~ Sensitivity",0.544,0.542,6.73e-18,1.09e-17
+"Work_Resilience ~ Sensitivity",0.163,0.159,0.0172,0.02
+"Belief_Impact ~ Combined_Impact",0.53,0.528,7.11e-17,1.14e-16
+"Work_Resilience ~ Combined_Impact",-0.051,-0.056,0.454,0.418
+"Sensitivity ~ Combined_Impact",0.429,0.427,5.37e-11,7.75e-11
+"Belief_Impact ~ Perceived_Decrement",0.561,0.559,4.03e-19,6.66e-19
+"Work_Resilience ~ Perceived_Decrement",0.004,0,0.953,1
+"Sensitivity ~ Perceived_Decrement",0.322,0.32,1.46e-06,1.92e-06
+"Combined_Impact ~ Perceived_Decrement",0.622,0.62,2.91e-24,5.19e-24

@@ -1,0 +1,7 @@
+"Odd_Column","Even_Column","Pearson_r","Spearman_Brown_Adjusted"
+"AQ.sensitivity","TC.sensitivity",0.608516259751086,0.756618102008185
+"SQ.sensitivity","LQ.sensitivity",0.605510701694769,0.754290458550784
+"Performance.under.AQ","Performance.under.TC",0.576294872467124,0.731201861445049
+"Performance.under.LQ","Performance.under.SQ",0.537863822019598,0.699494733302522
+"Effect...LQ","Effect...SQ",0.513367945281438,0.678444322654089
+"Effect...AQ","Effect...TC",0.566934586009451,0.723622531624982

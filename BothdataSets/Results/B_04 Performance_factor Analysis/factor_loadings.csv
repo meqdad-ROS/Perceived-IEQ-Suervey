@@ -1,0 +1,13 @@
+"Factor","Item","Loading","Uniqueness"
+"Sensitivity_IEQ_Change","AQ.sensitivity",0.686008585189712,0.529391224168234
+"Sensitivity_IEQ_Change","TC.sensitivity",0.75842335014586,0.424794049176994
+"Sensitivity_IEQ_Change","SQ.sensitivity",0.722248692639789,0.478355764265451
+"Sensitivity_IEQ_Change","LQ.sensitivity",0.704583676785891,0.503562444185577
+"High_Performance","Performance.under.AQ",0.698056735871215,0.512716743829737
+"High_Performance","Performance.under.TC",0.736295572937215,0.457868779899063
+"High_Performance","Performance.under.LQ",0.646033335028249,0.582640911241066
+"High_Performance","Performance.under.SQ",0.684936824459987,0.530861400029022
+"Effect_IEQ_Performance","Effect...LQ",0.58424621771002,0.658656365326801
+"Effect_IEQ_Performance","Effect...SQ",0.656839859622446,0.568561400015259
+"Effect_IEQ_Performance","Effect...AQ",0.717005205975566,0.485903513724259
+"Effect_IEQ_Performance","Effect...TC",0.69876324231177,0.511729973994779

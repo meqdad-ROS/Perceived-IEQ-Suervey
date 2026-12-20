@@ -1,0 +1,16 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.0679814515758148
+"coefficients",2,"Th_AQ_Effect",0.387800004950799
+"coefficients",3,"Li_So_Effect",-0.196518332862584
+"coefficients",4,"GenderMale",-0.102510336048363
+"coefficients",5,"age30 - 45",0.0148765268299303
+"coefficients",6,"age45 - 60",-0.0399746888696542
+"coefficients",7,"ageAbove 60",-0.284832688120863
+"coefficients",8,"Th_AQ_Effect:GenderMale",-0.0605466328086235
+"coefficients",9,"Th_AQ_Effect:age30 - 45",0.00371288882026671
+"coefficients",10,"Th_AQ_Effect:age45 - 60",0.0935252950511129
+"coefficients",11,"Th_AQ_Effect:ageAbove 60",0.36250936996995
+"coefficients",12,"Li_So_Effect:GenderMale",0.102219071895211
+"coefficients",13,"Li_So_Effect:age30 - 45",-0.0261707334356183
+"coefficients",14,"Li_So_Effect:age45 - 60",0.081432294862261
+"coefficients",15,"Li_So_Effect:ageAbove 60",-0.85507222032188

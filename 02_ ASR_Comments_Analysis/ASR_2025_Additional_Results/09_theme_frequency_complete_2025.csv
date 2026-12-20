@@ -1,0 +1,14 @@
+"theme","n","n_substantive","n_nonblank","n_dataset","status","pct_substantive","pct_all_nonblank"
+"thermal",55,107,115,211,"provisional_single_coder",51.4018691588785,47.8260869565217
+"air",28,107,115,211,"provisional_single_coder",26.1682242990654,24.3478260869565
+"acoustic",32,107,115,211,"provisional_single_coder",29.9065420560748,27.8260869565217
+"lighting",35,107,115,211,"provisional_single_coder",32.7102803738318,30.4347826086957
+"multiple_explicit",45,107,115,211,"provisional_single_coder",42.0560747663551,39.1304347826087
+"all_general",9,107,115,211,"provisional_single_coder",8.41121495327103,7.82608695652174
+"personal_adjustment",14,107,115,211,"provisional_single_coder",13.0841121495327,12.1739130434783
+"relocation_or_break",11,107,115,211,"provisional_single_coder",10.2803738317757,9.56521739130435
+"request_or_escalation",12,107,115,211,"provisional_single_coder",11.214953271028,10.4347826086957
+"control_barrier",7,107,115,211,"provisional_single_coder",6.54205607476636,6.08695652173913
+"work_impairment",24,107,115,211,"provisional_single_coder",22.4299065420561,20.8695652173913
+"no_or_little_impact",4,107,115,211,"provisional_single_coder",3.73831775700935,3.47826086956522
+"other_context",9,107,115,211,"provisional_single_coder",8.41121495327103,7.82608695652174

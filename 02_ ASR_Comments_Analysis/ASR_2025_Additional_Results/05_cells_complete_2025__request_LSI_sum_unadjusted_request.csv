@@ -1,0 +1,37 @@
+"predictor_level","outcome_level","n"
+"No, I have never needed to","2",0
+"No, but I have considered it","2",1
+"Yes, occasionally","2",0
+"Yes, frequently","2",1
+"No, I have never needed to","3",0
+"No, but I have considered it","3",2
+"Yes, occasionally","3",1
+"Yes, frequently","3",0
+"No, I have never needed to","4",1
+"No, but I have considered it","4",3
+"Yes, occasionally","4",2
+"Yes, frequently","4",4
+"No, I have never needed to","5",2
+"No, but I have considered it","5",2
+"Yes, occasionally","5",11
+"Yes, frequently","5",6
+"No, I have never needed to","6",4
+"No, but I have considered it","6",5
+"Yes, occasionally","6",21
+"Yes, frequently","6",11
+"No, I have never needed to","7",3
+"No, but I have considered it","7",5
+"Yes, occasionally","7",25
+"Yes, frequently","7",13
+"No, I have never needed to","8",4
+"No, but I have considered it","8",2
+"Yes, occasionally","8",22
+"Yes, frequently","8",11
+"No, I have never needed to","9",3
+"No, but I have considered it","9",3
+"Yes, occasionally","9",9
+"Yes, frequently","9",11
+"No, I have never needed to","10",3
+"No, but I have considered it","10",0
+"Yes, occasionally","10",6
+"Yes, frequently","10",14

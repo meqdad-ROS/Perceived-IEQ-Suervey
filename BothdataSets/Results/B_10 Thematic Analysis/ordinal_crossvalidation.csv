@@ -1,0 +1,14 @@
+"Variable","Dominant_Theme","Cluster","Cluster_Aligned","Agrees"
+"AQ.sensitivity","Theme_1","Cluster_1","Theme_1",TRUE
+"Effect...AQ","Theme_3","Cluster_3","Theme_3",TRUE
+"Effect...LQ","Theme_4","Cluster_3","Theme_3",FALSE
+"Effect...SQ","Theme_4","Cluster_3","Theme_3",FALSE
+"Effect...TC","Theme_3","Cluster_3","Theme_3",TRUE
+"LQ.sensitivity","Theme_1","Cluster_1","Theme_1",TRUE
+"Other.AQ...conditions","Theme_3","Cluster_4","Theme_4",FALSE
+"Performance.under.AQ","Theme_2","Cluster_2","Theme_2",TRUE
+"Performance.under.LQ","Theme_2","Cluster_2","Theme_2",TRUE
+"Performance.under.SQ","Theme_2","Cluster_2","Theme_2",TRUE
+"Performance.under.TC","Theme_2","Cluster_2","Theme_2",TRUE
+"SQ.sensitivity","Theme_1","Cluster_1","Theme_1",TRUE
+"TC.sensitivity","Theme_1","Cluster_1","Theme_1",TRUE

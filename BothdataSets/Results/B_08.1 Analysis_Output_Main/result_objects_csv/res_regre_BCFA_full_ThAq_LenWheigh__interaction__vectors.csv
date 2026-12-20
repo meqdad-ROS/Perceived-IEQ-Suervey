@@ -1,0 +1,49 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.0895544026727761
+"coefficients",2,"Sensitivity",0.284380924662586
+"coefficients",3,"Li_So_Effect",0.72679747219385
+"coefficients",4,"Performance",-0.277328569067663
+"coefficients",5,"Length160 - 170",-0.0609359359542833
+"coefficients",6,"Length170 - 180",-0.0977645389527594
+"coefficients",7,"Length180 - 190",-0.106336248799773
+"coefficients",8,"Lengthmore than 190",-0.113959140525953
+"coefficients",9,"LengthUnder 150",-0.112797725943826
+"coefficients",10,"Weight>=131 kg",0.0147716799582357
+"coefficients",11,"Weight101-115 kg",0.0439380308374709
+"coefficients",12,"Weight116-130 kg",0.0738678424044532
+"coefficients",13,"Weight56-70 kg",-0.0757400485661741
+"coefficients",14,"Weight71-85 kg",-0.0193882218221249
+"coefficients",15,"Weight86-100 kg",-0.0672046824454818
+"coefficients",16,"Sensitivity:Length160 - 170",-0.0726443625267019
+"coefficients",17,"Sensitivity:Length170 - 180",-0.0723339363212745
+"coefficients",18,"Sensitivity:Length180 - 190",-0.18399893452483
+"coefficients",19,"Sensitivity:Lengthmore than 190",0.00923389822855479
+"coefficients",20,"Sensitivity:LengthUnder 150",0.141551021152223
+"coefficients",21,"Sensitivity:Weight>=131 kg",-0.0234120834047878
+"coefficients",22,"Sensitivity:Weight101-115 kg",-0.017460204937485
+"coefficients",23,"Sensitivity:Weight116-130 kg",-0.104475407634788
+"coefficients",24,"Sensitivity:Weight56-70 kg",-0.0163959854249708
+"coefficients",25,"Sensitivity:Weight71-85 kg",-0.00826113887868001
+"coefficients",26,"Sensitivity:Weight86-100 kg",-0.0581158977485795
+"coefficients",27,"Li_So_Effect:Length160 - 170",-0.002070214169657
+"coefficients",28,"Li_So_Effect:Length170 - 180",0.115849112693244
+"coefficients",29,"Li_So_Effect:Length180 - 190",0.0924886901196549
+"coefficients",30,"Li_So_Effect:Lengthmore than 190",0.292674935340487
+"coefficients",31,"Li_So_Effect:LengthUnder 150",-0.508954782670314
+"coefficients",32,"Li_So_Effect:Weight>=131 kg",0.0983367503581899
+"coefficients",33,"Li_So_Effect:Weight101-115 kg",0.141446956223113
+"coefficients",34,"Li_So_Effect:Weight116-130 kg",-0.417236048996597
+"coefficients",35,"Li_So_Effect:Weight56-70 kg",0.106939482921466
+"coefficients",36,"Li_So_Effect:Weight71-85 kg",0.137721526439284
+"coefficients",37,"Li_So_Effect:Weight86-100 kg",0.130830654412449
+"coefficients",38,"Performance:Length160 - 170",-0.0320089119290851
+"coefficients",39,"Performance:Length170 - 180",0.0244306272771351
+"coefficients",40,"Performance:Length180 - 190",-0.00800190134225069
+"coefficients",41,"Performance:Lengthmore than 190",-0.609008933164288
+"coefficients",42,"Performance:LengthUnder 150",-0.853532148649089
+"coefficients",43,"Performance:Weight>=131 kg",-0.00723027028598022
+"coefficients",44,"Performance:Weight101-115 kg",0.114555146381355
+"coefficients",45,"Performance:Weight116-130 kg",-0.159363321516658
+"coefficients",46,"Performance:Weight56-70 kg",0.0623834144964736
+"coefficients",47,"Performance:Weight71-85 kg",0.0497587392163963
+"coefficients",48,"Performance:Weight86-100 kg",0.0596672217649592

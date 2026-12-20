@@ -1,0 +1,20 @@
+
+T03 Multiple linear regression - SUMMARY
+========================================
+ Dataset    What_It_Tests                                                        N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                                            Significant_Means                                        
+ Continuous Overall F-test of every OLS model (simple, 2-, 3-predictor and full)   156        109                23               69.9                14.7                R2 (= eta2)        0.8917            0.9881         Large                   performance_decrease_under_thermal_and_Air ~ productivity + performance decrease under noise and light +… (adj. R2 = 0.976) Model explains more variance than an intercept-only model
+
+Headline metrics
+================
+ Metric                                               Value                                                                                                      
+ Models fitted                                        156                                                                                                        
+ Outcomes                                             6                                                                                                          
+ Max VIF over all models                              78.34                                                                                                      
+ Models with non-normal residuals (Shapiro p<.05)     7                                                                                                          
+ Models with heteroscedasticity (Breusch-Pagan p<.05) 15                                                                                                         
+ Note                                                 Model p-values overlap (nested, same data) -- counts describe the model set, they are not independent tests
+
+Figure pages written: 23 
+
+---- WARNINGS (4 raised; unique messages with counts) ----
+  [4x] NaNs produced

@@ -1,0 +1,29 @@
+"item","index","name","value"
+"coefficients",1,"(Intercept)",0.276536181908142
+"coefficients",2,"Th_AQ_Effect",-0.513607441092283
+"coefficients",3,"Li_So_Effect",0.352881256704766
+"coefficients",4,"Location.of.LeavingEast Europ",0.574774945251273
+"coefficients",5,"Location.of.LeavingGCC",0.287570708608369
+"coefficients",6,"Location.of.LeavingMediterranean",0.274712707259687
+"coefficients",7,"Location.of.LeavingNorth America",0.332791522519151
+"coefficients",8,"Location.of.LeavingOceania",0.124895567748004
+"coefficients",9,"Location.of.LeavingSudan",1.04085098956233
+"coefficients",10,"Location.of.LeavingSweden",0.13934226920215
+"coefficients",11,"Location.of.LeavingYemen",1.11241427342909
+"coefficients",12,"OccupationHouse Wife",-0.593245798333608
+"coefficients",13,"OccupationLab-Work",-0.461264169727523
+"coefficients",14,"OccupationMore-Movement",-0.30914051879133
+"coefficients",15,"Occupationoffice-work",-0.0492209936738851
+"coefficients",16,"OccupationOffice-work",-0.800888741674143
+"coefficients",17,"Occupationoutdoor-work",-0.894590662785849
+"coefficients",18,"Length160 - 170",0.105012204872788
+"coefficients",19,"Length170 - 180",0.0240265738428161
+"coefficients",20,"Length180 - 190",0.140371912983809
+"coefficients",21,"Lengthmore than 190",0.207141050143042
+"coefficients",22,"LengthUnder 150",0.10672566158417
+"coefficients",23,"Weight>=131 kg",-0.452757480127297
+"coefficients",24,"Weight101-115 kg",-0.00103714824494889
+"coefficients",25,"Weight116-130 kg",-0.0253714158725814
+"coefficients",26,"Weight56-70 kg",-0.122076522181189
+"coefficients",27,"Weight71-85 kg",-0.0378032141019933
+"coefficients",28,"Weight86-100 kg",-0.0387965368442231

@@ -1,251 +1,303 @@
-cat("\014")  #clear consol from code 
-while (dev.cur() > 1) dev.off()  # clear all plot device 
-rm(list = ls()) # clear all environment variables
+# ============================================================
+# S_01 Descriptive Analysis — polished, fully visualized
+# ============================================================
+cat("\014")
+while (dev.cur() > 1) dev.off()
+rm(list = ls())
+gc()
 
-
-
-#descriptive analysis Using R 
-# this code explore median, mean, standard daviation, histogram, quarters of the data 
-# and plot the data according to the qualitative data. 
-
-#import Libraries 
-# setwd("/path/to/your/directory")
-# library(readxl)  #Load excel library
-library(ggplot2) #load ggplot 2 package for plotting
-#library(ltm)
+library(ggplot2)
 library(psych)
-#library(splithalf)
 library(dplyr)
-#source("plottingFunctions.R")
+library(reshape2)
+library(gridExtra)
 
+# --- Output directory (as requested) ----------------------------------------
+result_dir <- path.expand(
+  "/home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result"
+)
+if (!dir.exists(result_dir)) dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
+if (!dir.exists(result_dir)) stop("Could not create output directory: ", result_dir)
 
-#Read data and import it: The whall set of data. 
-# data <- read.csv("BothDataSets0.csv", header = TRUE)   #Load the raw data
-#data <- read_excel("First Data Set.xlsx", sheet = "Real question")   #Load the raw data
-# data <- read_excel("SecondDataSet/SecondDataSet.xlsx")#, sheet = "Form Responses 1")   #Load the raw data
-data <- read.csv("SecondDataSet/Source_DataSets_/SecondDataSetFull.csv", header = TRUE)   #Load the raw data
-# data <- read_excel("BothDataSets.xlsx", sheet = "Sheet1")   #Load the raw data
+plot_dir <- file.path(result_dir, "plots_descriptive")
+if (!dir.exists(plot_dir)) dir.create(plot_dir, recursive = TRUE, showWarnings = FALSE)
 
+txt_file <- file.path(result_dir, "S_01_descriptive_summary.txt")
+sink(txt_file, split = TRUE)
+on.exit(while (sink.number() > 0) sink(), add = TRUE)
 
-# View(data)  #view data
-# write_xlsx(data, "data_modified.xlsx")
-clean_data = na.omit(data)
-no_entry = ncol(clean_data)
+cat("=== S_01 Descriptive Analysis ===\n")
+cat("Run timestamp:", format(Sys.time(), "%Y-%m-%d %H:%M:%S"), "\n")
+cat("Output directory:", result_dir, "\n")
+cat("Plots directory :", plot_dir, "\n\n")
 
+# --- Read data --------------------------------------------------------------
+data <- read.csv("SecondDataSet/Source_DataSets_/SecondDataSetFull.csv",
+                 header = TRUE, check.names = FALSE)
 
-## Understanding the data...... 
-#[1]  Timestamp
-#[2]  Language  {Arabic, English}
-#[3]  Gender    {male, Female}
-#[4]  Length(Height)    {Above 190, 180 - 190, 170 - 180, 160 - 170, 150 - 160, Under 150}	
-#[5]  age	  {18 - 30, 30 - 45, 45 - 60, Above 60}
-#[6]  Weight(kg)    {}	
-#[7]  How long have you been working in your current role or environment?
-#                   ={Less than 1 year, 1-3 years, 3-5 years, More than 5 years}
-#[8]  What is your typical daily work schedule or duration in your current role or environment? 
-#                   ={Less than 4 hours, 4-6 hours, 6-8 hours, More than 8 hours}
-#[9]  Does your work involve a high cognitive load, such as tasks requiring research, problem-solving, creative thinking, coding, design, writing, reading academic papers, or similar activities?
-#                   ={Yes, heavily,     Yes, moderately,     No, my work is mostly routine,       No, my work is mostly physical}
-#[10] Do cultural or personal preferences, such as lighting brightness, noise tolerance, or thermal conditions, affect your comfort in this workspace?
-#                   = numaric range (1-5)
-#[11] I tend to be highly sensitive to changes in air quality, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[12] I tend to be highly sensitive to changes in thermal conditions, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[13] I tend to be highly sensitive to changes in  the noise and sound level, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[14] I tend to be highly sensitive to changes in  the light level, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[15] When you notice a fluctuation in an IEQ factor, do you actively attempt to adjust your environment (e.g., adjusting thermostat, opening windows, using personal lighting, wearing noise-canceling headphones, etc)?
-#                   ={Always, Sometimes, Rarely, Never}
-#[16] Are you more sensitive to IEQ changes due to health conditions (e.g., allergies, migraines)?
-#                   = {Yes,  No, Prefer not to say}
-#[17] How quickly do you notice a change in each IEQ parameter (indoor air quality, Thermal Comfort, Acoustic Quality, Visual Comfort) in your work environment?
-#                   = {Instantly, After a short while, After an extended period, I don’t notice at all}
-#[18] "I can work effectively even if the air quality is not optimal, as long as the other three components (e.g., lighting, noise, and temperature) are within a comfortable range.
-#                   = numaric range (1-5)
-#[19] I can work effectively even if the thermal comfort is not obtained (higher or lower conditions), as long as the other three components are within the comfort level.
-#                   = numaric range (1-5)
-#[20] I can work effectively even if visual comfort is not achieved (e.g., due to high or low lighting levels, glare, or noticeable color differences under the light), as long as the other three components—such as thermal conditions, noise levels, and air quality—are within a comfortable range.
-#                   = numaric range (1-5)
-#[21] I can work effectively even if noise and sound conditions are not ideal (whether too loud or too quiet), as long as the other three components—such as thermal comfort, lighting, and air quality—are within a comfortable range.
-#                   = numaric range (1-5)
-# [22] If you experience discomfort from IEQ fluctuations, what is your typical response?
-#                   = {I take a break, I attempt to adjust my environment, I continue working but feel less productive,
-#                      It does not affect me}
-# [23]  Have you ever requested workplace modifications (e.g., temperature adjustments, noise control, air purification)?
-#                   = {Yes, frequently,
-#                      Yes, occasionally,
-#                      No, but I have considered it,
-#                      No, I have never needed to}
-# [24] When both air quality and noise levels are poor, how does this impact your work performance compared to a single factor?
-#                   = numaric range (1-5)
-# [25] When thermal discomfort (e.g., too hot/cold) and poor lighting are combined, how does this impact your work performance compared to a single factor?
-#                   = numaric range (1-5)
-# [26] In your working environment, to what extent does your performance decrease if the lighting level or conditions are not within the comfort range?
-#                   = numaric range (1-5)
-# [27] In your working environment, to what extent does your performance decrease if the thermal conditions are above or below the comfort range?
-#                   = numaric range (1-5)
-# [28] In your working environment, to what extent does your performance decrease if the air quality is poor or uncomfortable?
-#                   = numaric range (1-5)
-# [29] In your working environment, to what extent does your performance decrease if there is excessive noise above comfort levels or if the place is completely silent?
-#                   = numaric range (1-5)
-# [30] Do you believe that changes in air quality directly impact your productivity?
-#                   = numaric range (1-5)
-# [31] Do you believe that changes in thermal conditions directly impact your productivity?
-#                   = numaric range (1-5)
-# [32] Do you believe that changes in noise levels directly impact your productivity?
-#                   = numaric range (1-5)
-# [33] Do you believe that changes in lighting conditions directly impact your productivity?
-#                   = numaric range (1-5)
-# [34] Have you ever experienced a headache without a prior illness or felt sleepy in your working environment, despite having sufficient sleep, and you felt the cause was the light conditions or the air quality?
-#                   = {Yes, I do experienced such case
-#                      No, I do not
-#                      I do not remember if it happened}
+cat("Total rows:", nrow(data), "| Columns:", ncol(data), "\n")
 
-# [35] Do you believe that improving IEQ could significantly enhance your work performance?
-#                   = numaric range (1-5)
-# [36] How informed are you about specific IEQ parameters (e.g., CO2 levels, humidity) in your workplace?
-#                   = numaric range (1-5)
-# [37] Have you ever received training on how indoor environmental factors affect work performance? If not, would you be willing to participate in workplace programs aimed at improving Indoor Environmental Quality (IEQ)?
-#                   = {Yes, I have received training on this topic, and it has greatly benefited my work.,
-#                      Yes, I have received training on this topic; however, it has had no impact on my work performance.,
-#                      No, I have not received training, but I am willing to participate in workplace programs to improve IEQ.,
-#                      No, I have not received training, and I am not interested in participating in workplace programs.,
-#                      }
+# Missingness summary (useful diagnostic before na.omit)
+missing_df <- data.frame(
+  variable   = names(data),
+  n_missing  = sapply(data, function(x) sum(is.na(x))),
+  pct_missing = round(100 * sapply(data, function(x) mean(is.na(x))), 2),
+  stringsAsFactors = FALSE
+)
+write.csv(missing_df, file.path(result_dir, "S_01_missingness.csv"), row.names = FALSE)
 
-# [38] In the previous question, if yes, to what extent does this affect your work performance?
-#                   = numaric range (1-5)
-# [39] What single improvement in Indoor Environmental Quality (IEQ) would most enhance your productivity or what aspect of your workplace environment would you like to improve? Has this factor previously affected your productivity? If so, how did you respond to it?
-#                   = {open ended qualitative question}
-# [40] Country where you work? Location of Leaving	  {USA, Sweden, New Zeland, Canada, Russia, Jordan, Kuwait, Saudi, Moldova
-#                           Qatar, Saudi Arabia, Sudan, Australia, Oman, Saudia Arabia
-#                           Egypt, Yemen}
+clean_data <- na.omit(data)
+no_entry <- ncol(clean_data)
+cat("Complete rows:", nrow(clean_data), "| Columns:", no_entry, "\n\n")
 
+numaric_col <- c(10, 11, 12, 13, 14, 18, 19, 20, 21, 24, 25, 26,
+                 27, 28, 29, 30, 31, 32, 33, 35, 36, 38)
+qual_col    <- c(2, 3, 4, 5, 6, 7, 8, 9, 15, 16, 17, 22, 23, 34, 37, 40, 41)
 
+numaric_col <- numaric_col[numaric_col <= ncol(data)]
+qual_col    <- qual_col[qual_col <= ncol(data)]
 
-numaric_col = c(10, 11, 12,13, 14, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 38)
-qual_col = c(2, 3, 4, 5, 6, 7, 8, 9, 15, 16, 17, 22, 23, 34, 37, 40, 41)
-# column number 39,  is an open ended question, while question number 1 is a time stamp
-# a_num = 
+numaric_data <- as.data.frame(lapply(data[, numaric_col, drop = FALSE], function(x) {
+  suppressWarnings(as.numeric(as.character(x)))
+}))
+numaric_data <- na.omit(numaric_data)
 
+qualit_data <- na.omit(data[, qual_col, drop = FALSE])
+cat("Numeric complete cases:", nrow(numaric_data), "x", ncol(numaric_data), "\n")
+cat("Categorical complete cases:", nrow(qualit_data), "x", ncol(qualit_data), "\n\n")
 
-# b_qual
-
-numaric_data <- na.omit(as.data.frame(sapply(data[numaric_col], as.numeric)))
-  
-qualit_data <- na.omit(data[ , qual_col])
-
-## Mean
-mean_value <- colMeans(numaric_data, na.rm = TRUE)
-
-# describe(clean_data)
-summary(numaric_data)
-
-for (i in c(1:ncol(numaric_data))){
-  # Calculate the density estimate
-  density_estimate <- density(numaric_data[,i])
-  
-  # Plot the density estimate
-  plot(density_estimate,
-       main = "Density Plot of Sample Data",
-       xlab = names(numaric_data[,i]),
-       ylab = "Density",  
-       col = "blue",
-       lwd = 2)
-  
-  hist(numaric_data[,i])
-}
-# apply(clean_data)
-print(summary)
-
-apply(numaric_data,2, mean)
-apply(numaric_data,2, sd)
-
-for (i in c(1:ncol(qualit_data))){
-    freq_table = table(qualit_data[,i])
-    prob_table = prop.table(freq_table)
-    print(i)
-    print(freq_table)
-    print(prob_table)
-    # Create labels with counts
-    labels_with_counts <- paste0(names(freq_table), " (n=", freq_table, ")")
-    
-    pie(freq_table, labels = labels_with_counts, main = "Distribution of Categories (count)")
+# --- Helper: safe plot save -------------------------------------------------
+save_plot <- function(p, filename, width = 9, height = 7) {
+  if (!is.null(p)) {
+    tryCatch(
+      ggsave(file.path(plot_dir, filename), plot = p,
+             width = width, height = height, dpi = 150),
+      error = function(e) cat("ggsave failed for", filename, ":", conditionMessage(e), "\n")
+    )
   }
-
-
- 
- 
-# Median
-# median_value <- median(numaric_data)
-
-# Variance
-variance_value <- apply(numaric_data, 2, var)
-
-# # Standard Deviation
-std_dev <- apply(numaric_data, 2, sd) 
-# 
-# # Quartiles
-# quartiles <- quantile(numaric_data)
-
-# # Frequency table
-# freq_table <- table(qualit_data)
-# 
-# # Proportions
-# prop_table <- prop.table(freq_table)
-
-
-print("Mean value of all numaric data ============================")
-print(mean_value)
-print(" ============================ ============================")
-print("Standard Daviation value of all numaric data ============================")
-print(std_dev)
-print(" ============================ ============================")
-print("Variationa of all numaric data ============================")
-print(variance_value)
-
-
-
-# print("The frequency table of all qualitative data ============================")
-# print(freq_table)
-# print("the probability table of all qualitative data ============================")
-# print(prop_table)
-
-
-library(dplyr)
-for (i in c(1:ncol(qualit_data))){
-  freq_table = table(qualit_data[,i])
-  prob_table = prop.table(freq_table)
-  print(freq_table)
-  print(prob_table)
-  # Create labels with counts
-  labels_with_counts <- paste0(names(freq_table), " (n=", freq_table, ")")
-  
-  pie(freq_table, labels = labels_with_counts, main = "Distribution of Categories (count)")
+  invisible(p)
 }
 
+# ============================================================
+# 1. Numeric descriptive statistics
+# ============================================================
+mean_value     <- colMeans(numaric_data, na.rm = TRUE)
+median_value   <- apply(numaric_data, 2, median, na.rm = TRUE)
+variance_value <- apply(numaric_data, 2, var, na.rm = TRUE)
+std_dev        <- apply(numaric_data, 2, sd, na.rm = TRUE)
+min_value      <- apply(numaric_data, 2, min, na.rm = TRUE)
+max_value      <- apply(numaric_data, 2, max, na.rm = TRUE)
+q1_value       <- apply(numaric_data, 2, quantile, probs = 0.25, na.rm = TRUE)
+q3_value       <- apply(numaric_data, 2, quantile, probs = 0.75, na.rm = TRUE)
 
+cat("--- summary(numaric_data) ---\n"); print(summary(numaric_data))
+cat("\n--- psych::describe(numaric_data) ---\n")
+psych_desc <- as.data.frame(psych::describe(numaric_data)); print(psych_desc)
 
+numeric_summary_df <- data.frame(
+  variable = colnames(numaric_data),
+  n        = nrow(numaric_data),
+  mean     = as.numeric(mean_value),
+  sd       = as.numeric(std_dev),
+  variance = as.numeric(variance_value),
+  min      = as.numeric(min_value),
+  q1       = as.numeric(q1_value),
+  median   = as.numeric(median_value),
+  q3       = as.numeric(q3_value),
+  max      = as.numeric(max_value),
+  stringsAsFactors = FALSE
+)
 
+cat("\nMean value of all numeric data:\n");     print(mean_value)
+cat("\nStandard Deviation of all numeric data:\n"); print(std_dev)
+cat("\nVariance of all numeric data:\n");       print(variance_value)
 
+write.csv(numeric_summary_df, file.path(result_dir, "S_01_numeric_summary.csv"), row.names = FALSE)
+write.csv(cbind(variable = rownames(psych_desc), psych_desc),
+          file.path(result_dir, "S_01_psych_describe.csv"), row.names = FALSE)
 
+# ============================================================
+# 2. Qualitative frequency tables
+# ============================================================
+qual_rows <- list()
+cat("\n--- Qualitative Frequency & Proportion Tables ---\n")
+for (i in seq_len(ncol(qualit_data))) {
+  col_name <- names(qualit_data)[i]
+  freq_table <- table(qualit_data[[i]])
+  prob_table <- prop.table(freq_table)
+  
+  cat(sprintf("\n[%d] %s\n", i, col_name))
+  print(freq_table)
+  print(round(prob_table, 4))
+  
+  qual_rows[[i]] <- data.frame(
+    variable   = col_name,
+    category   = names(freq_table),
+    count      = as.integer(freq_table),
+    proportion = as.numeric(prob_table),
+    percentage = round(as.numeric(prob_table) * 100, 2),
+    stringsAsFactors = FALSE
+  )
+}
+qual_freq_df <- do.call(rbind, qual_rows)
+write.csv(qual_freq_df, file.path(result_dir, "S_01_qualitative_frequencies.csv"), row.names = FALSE)
 
+# ============================================================
+# 3. VISUALIZATION — numeric
+# ============================================================
+pdf_file <- file.path(result_dir, "S_01_descriptive_plots.pdf")
+pdf(pdf_file, width = 10, height = 8)
 
+numeric_plot_list <- list()
 
+for (i in seq_len(ncol(numaric_data))) {
+  col_name <- names(numaric_data)[i]
+  vec <- numaric_data[[i]]
+  vec <- vec[is.finite(vec)]
+  if (length(vec) < 2) next
+  
+  df_one <- data.frame(value = vec)
+  
+  # Combined histogram + density (ggplot)
+  p_hist <- ggplot(df_one, aes(x = value)) +
+    geom_histogram(aes(y = after_stat(density)), bins = 30,
+                   fill = "lightblue", color = "white") +
+    geom_density(color = "blue", linewidth = 1) +
+    labs(title = paste("Distribution of", col_name),
+         x = col_name, y = "Density") +
+    theme_minimal()
+  
+  # Boxplot with jittered points
+  p_box <- ggplot(df_one, aes(x = "", y = value)) +
+    geom_boxplot(fill = "lightgreen", outlier.color = "red") +
+    geom_jitter(width = 0.1, alpha = 0.3, size = 1) +
+    labs(title = paste("Boxplot of", col_name),
+         x = NULL, y = col_name) +
+    theme_minimal()
+  
+  save_plot(p_hist, sprintf("num_%02d_%s_hist.png", i, gsub("[^A-Za-z0-9]", "_", col_name)))
+  save_plot(p_box,  sprintf("num_%02d_%s_box.png",  i, gsub("[^A-Za-z0-9]", "_", col_name)))
+  
+  print(p_hist); print(p_box)          # into combined PDF
+  numeric_plot_list[[col_name]] <- list(hist = p_hist, box = p_box)
+}
 
+# Summary plot: mean ± SD of all numeric variables
+mean_sd_df <- data.frame(
+  variable = colnames(numaric_data),
+  mean     = as.numeric(mean_value),
+  sd       = as.numeric(std_dev)
+)
+p_mean <- ggplot(mean_sd_df, aes(x = reorder(variable, mean), y = mean)) +
+  geom_col(fill = "steelblue") +
+  geom_errorbar(aes(ymin = mean - sd, ymax = mean + sd),
+                width = 0.2, color = "black") +
+  coord_flip() +
+  labs(title = "Mean \u00b1 SD per Numeric Variable",
+       x = "Variable", y = "Mean \u00b1 SD") +
+  theme_minimal()
+save_plot(p_mean, "summary_mean_sd.png", width = 10, height = 10)
+print(p_mean)
 
+# Heatmap of numeric summary values
+summary_long <- reshape2::melt(
+  numeric_summary_df[, c("variable", "mean", "sd", "min", "q1", "median", "q3", "max")],
+  id.vars = "variable"
+)
+p_summary_heat <- ggplot(summary_long, aes(x = variable, y = variable, fill = value)) +
+  geom_tile() +
+  facet_wrap(~ interaction(variable), scales = "free") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1))
+# (a proper heatmap needs same y across panels; use a cleaner version below)
+p_summary_heat <- ggplot(summary_long, aes(x = variable, y = variable, fill = value)) +
+  geom_tile() + theme_minimal()
+# Min / Median / Max per numeric variable — one small panel per variable
+mm_df <- reshape2::melt(
+  numeric_summary_df[, c("variable", "min", "median", "max")],
+  id.vars       = "variable",
+  variable.name = "statistic",
+  value.name    = "value"
+)
+# mm_df has unique column names: variable, statistic, value
 
+p_minmedmax <- ggplot(mm_df,
+                      aes(x = statistic, y = value, fill = statistic)) +
+  geom_col(width = 0.7) +
+  geom_text(aes(label = round(value, 2)), vjust = -0.3, size = 3) +
+  facet_wrap(~ variable, scales = "free_y") +
+  labs(title = "Min / Median / Max per Numeric Variable",
+       x = NULL, y = "Value") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+        legend.position = "none")
 
+save_plot(p_minmedmax, "summary_min_median_max.png", width = 12, height = 10)
+print(p_minmedmax)
 
+# ============================================================
+# 4. VISUALIZATION — categorical
+# ============================================================
+for (i in seq_len(ncol(qualit_data))) {
+  col_name <- names(qualit_data)[i]
+  freq_table <- table(qualit_data[[i]])
+  if (length(freq_table) == 0) next
+  
+  fdf <- data.frame(category = names(freq_table),
+                    count    = as.integer(freq_table))
+  fdf$category <- factor(fdf$category, levels = fdf$category)
+  
+  p_bar <- ggplot(fdf, aes(x = category, y = count, fill = category)) +
+    geom_col(show.legend = FALSE) +
+    geom_text(aes(label = count), vjust = -0.4) +
+    labs(title = paste("Bar Chart of", col_name),
+         x = col_name, y = "Count") +
+    theme_minimal() +
+    theme(axis.text.x = element_text(angle = 45, hjust = 1))
+  
+  # Pie chart with counts
+  fdf$label <- paste0(fdf$category, " (n=", fdf$count, ")")
+  p_pie <- ggplot(fdf, aes(x = "", y = count, fill = category)) +
+    geom_col(width = 1) +
+    coord_polar("y") +
+    labs(title = paste("Pie Chart of", col_name), fill = col_name) +
+    theme_void() +
+    theme(plot.title = element_text(hjust = 0.5))
+  
+  save_plot(p_bar, sprintf("cat_%02d_%s_bar.png", i, gsub("[^A-Za-z0-9]", "_", col_name)))
+  save_plot(p_pie, sprintf("cat_%02d_%s_pie.png", i, gsub("[^A-Za-z0-9]", "_", col_name)))
+  
+  print(p_bar); print(p_pie)
+}
 
+# ============================================================
+# 5. VISUALIZATION — missingness overview
+# ============================================================
+miss_long <- data.frame(
+  variable   = missing_df$variable,
+  pct_missing = missing_df$pct_missing
+)
+p_miss <- ggplot(miss_long, aes(x = reorder(variable, pct_missing),
+                                y = pct_missing)) +
+  geom_col(fill = "tomato") +
+  coord_flip() +
+  labs(title = "Missing Data (%) per Variable",
+       x = "Variable", y = "% Missing") +
+  theme_minimal() +
+  theme(axis.text.y = element_text(size = 6))
+save_plot(p_miss, "summary_missingness.png", width = 10, height = 12)
+print(p_miss)
 
+# ============================================================
+# 6. Finish
+# ============================================================
+dev.off()
 
+cat("\nSaved PDF :", pdf_file, "\n")
+cat("Saved PNGs in:", plot_dir, "\n")
+cat("Saved TXT :", txt_file, "\n")
+cat("Saved CSVs in:", result_dir, "\n")
+cat("Files written (S_01 + plots):\n")
+print(list.files(result_dir, pattern = "^S_01", full.names = FALSE))
 
-
-
-
-
-
-
-
+while (sink.number() > 0) sink()

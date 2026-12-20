@@ -1,0 +1,7 @@
+ASR run started:  2026-12-17 00:23:10 
+2025 delivered: 219 complete 22: 211 strict: 206 straight-line row IDs: 73,95,106,144,147 complete 13: 219 
+WARNING primary_18_pure parallel An ultra-Heywood case was detected.  Examine the results carefully 
+WARNING strict_2025__severity_TAI scale test (-2) Model failed to converge: degenerate Hessian with 1 negative eigenvalues 
+In addition: maximum number of consecutive Newton modifications reached 
+Coding not completed: 09_coder_B.csv missing cells: 1624 
+COMPLETE 2026-12-17 00:30:08 Results: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/ASR_2025_Additional_Results 

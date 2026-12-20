@@ -1,0 +1,7 @@
+"sample","construct","n","items","raw_alpha","standardized_alpha","ordinal_alpha","inter_item_r","spearman_brown_2item","note"
+"primary_pooled","SEN",570,4,0.808453069922571,0.808666176209139,0.844048446944765,0.513764561797999,,"Theory-defined non-overlapping items"
+"primary_pooled","RES",570,4,0.791831135463236,0.791899106342642,0.827712240816657,0.487531736307131,,"Theory-defined non-overlapping items"
+"primary_pooled","IMP",570,4,0.625110717219853,0.624748182990823,0.658456956803602,0.293894663513075,,"Theory-defined non-overlapping items"
+"primary_pooled","TAI",570,2,0.557767297685384,0.557853537700612,0.593889098104795,0.386821694109458,0.557853537700612,"Theory-defined non-overlapping items"
+"primary_pooled","LSI",570,2,0.586471350357337,0.58654592536438,0.635465903753656,0.414973458204214,0.58654592536438,"Theory-defined non-overlapping items"
+"primary_pooled","ALL_13",570,13,0.665698046896988,0.676582244898095,0.69617670540755,0.138615126903305,,"Omnibus only; not evidence of unidimensionality"

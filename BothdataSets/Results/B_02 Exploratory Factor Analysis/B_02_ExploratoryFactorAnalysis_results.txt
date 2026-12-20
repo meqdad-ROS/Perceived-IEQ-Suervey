@@ -1,0 +1,181 @@
+Run started: 2026-12-20 16:22:32.74321 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 21 cols
+Rows loaded: 572 | Complete rows used for EFA: 572 
+Numeric columns used: 13 
+
+=== KMO Measure of Sampling Adequacy ===
+Kaiser-Meyer-Olkin factor adequacy
+Call: KMO(r = efa_data)
+Overall MSA =  0.73
+MSA for each item = 
+       AQ.sensitivity        TC.sensitivity        SQ.sensitivity        LQ.sensitivity 
+                 0.77                  0.76                  0.71                  0.77 
+ Performance.under.AQ  Performance.under.TC  Performance.under.LQ  Performance.under.SQ 
+                 0.73                  0.72                  0.72                  0.70 
+          Effect...LQ           Effect...SQ           Effect...AQ           Effect...TC 
+                 0.64                  0.66                  0.76                  0.74 
+Other.AQ...conditions 
+                 0.89 
+
+=== Correlation Matrix ===
+                      AQ.sensitivity TC.sensitivity SQ.sensitivity LQ.sensitivity Performance.under.AQ
+AQ.sensitivity                 1.000          0.609          0.433          0.438                0.038
+TC.sensitivity                 0.609          1.000          0.517          0.486                0.005
+SQ.sensitivity                 0.433          0.517          1.000          0.606               -0.033
+LQ.sensitivity                 0.438          0.486          0.606          1.000               -0.015
+Performance.under.AQ           0.038          0.005         -0.033         -0.015                1.000
+Performance.under.TC           0.054         -0.033         -0.082         -0.010                0.576
+Performance.under.LQ           0.105          0.041          0.019          0.042                0.399
+Performance.under.SQ          -0.004         -0.034         -0.052         -0.032                0.445
+Effect...LQ                    0.105          0.062         -0.017          0.116                0.007
+Effect...SQ                    0.134          0.087          0.174          0.152               -0.017
+Effect...AQ                    0.157          0.159          0.134          0.169               -0.224
+Effect...TC                    0.161          0.207          0.123          0.186               -0.118
+Other.AQ...conditions          0.105          0.155          0.183          0.167               -0.162
+                      Performance.under.TC Performance.under.LQ Performance.under.SQ Effect...LQ
+AQ.sensitivity                       0.054                0.105               -0.004       0.105
+TC.sensitivity                      -0.033                0.041               -0.034       0.062
+SQ.sensitivity                      -0.082                0.019               -0.052      -0.017
+LQ.sensitivity                      -0.010                0.042               -0.032       0.116
+Performance.under.AQ                 0.576                0.399                0.445       0.007
+Performance.under.TC                 1.000                0.443                0.466       0.000
+Performance.under.LQ                 0.443                1.000                0.538      -0.204
+Performance.under.SQ                 0.466                0.538                1.000      -0.076
+Effect...LQ                          0.000               -0.204               -0.076       1.000
+Effect...SQ                         -0.039               -0.123               -0.261       0.513
+Effect...AQ                         -0.202               -0.071               -0.140       0.354
+Effect...TC                         -0.296               -0.118               -0.145       0.369
+Other.AQ...conditions               -0.213               -0.101               -0.128       0.080
+                      Effect...SQ Effect...AQ Effect...TC Other.AQ...conditions
+AQ.sensitivity              0.134       0.157       0.161                 0.105
+TC.sensitivity              0.087       0.159       0.207                 0.155
+SQ.sensitivity              0.174       0.134       0.123                 0.183
+LQ.sensitivity              0.152       0.169       0.186                 0.167
+Performance.under.AQ       -0.017      -0.224      -0.118                -0.162
+Performance.under.TC       -0.039      -0.202      -0.296                -0.213
+Performance.under.LQ       -0.123      -0.071      -0.118                -0.101
+Performance.under.SQ       -0.261      -0.140      -0.145                -0.128
+Effect...LQ                 0.513       0.354       0.369                 0.080
+Effect...SQ                 1.000       0.443       0.405                 0.173
+Effect...AQ                 0.443       1.000       0.567                 0.278
+Effect...TC                 0.405       0.567       1.000                 0.241
+Other.AQ...conditions       0.173       0.278       0.241                 1.000
+
+=== Bartlett's Test of Sphericity ===
+$chisq
+[1] 2349.118
+
+$p.value
+[1] 0
+
+$df
+[1] 78
+
+
+=== Eigenvalues ===
+ [1] 3.3188998 2.4947157 1.7096800 1.0201450 0.7934475 0.6745591 0.6087397 0.5600633 0.4387716 0.4173501
+[11] 0.3634330 0.3177618 0.2824334
+
+=== Parallel Analysis ===
+Parallel analysis suggests that the number of factors =  4  and the number of components =  NA 
+Call: fa.parallel(x = efa_data, fa = "fa", main = "Parallel Analysis Scree Plot", 
+    n.iter = 100)
+Parallel analysis suggests that the number of factors =  4  and the number of components =  NA 
+
+ Eigen Values of 
+
+ eigen values of factors
+ [1]  2.55  1.65  0.92  0.22 -0.01 -0.14 -0.16 -0.23 -0.36 -0.39 -0.46 -0.50 -0.54
+
+ eigen values of simulated factors
+ [1]  0.40  0.20  0.16  0.12  0.08  0.05  0.01 -0.02 -0.05 -0.08 -0.12 -0.16 -0.21
+
+ eigen values of components 
+ [1] 3.32 2.49 1.71 1.02 0.79 0.67 0.61 0.56 0.44 0.42 0.36 0.32 0.28
+
+ eigen values of simulated components
+[1] NA
+
+Choosing k_factors = 4 
+
+=== EFA Results ===
+Factor Analysis using method =  minres
+Call: fa(r = efa_data, nfactors = k_factors, rotate = "oblimin", fm = "minres")
+Standardized loadings (pattern matrix) based upon correlation matrix
+                        MR4   MR3   MR1   MR2   h2   u2 com
+AQ.sensitivity         0.67  0.08  0.01  0.05 0.46 0.54 1.0
+TC.sensitivity         0.75  0.01  0.02 -0.04 0.57 0.43 1.0
+SQ.sensitivity         0.75 -0.06 -0.04 -0.04 0.55 0.45 1.0
+LQ.sensitivity         0.70  0.00  0.02  0.03 0.50 0.50 1.0
+Performance.under.AQ   0.02  0.61 -0.15  0.24 0.50 0.50 1.5
+Performance.under.TC   0.01  0.65 -0.26  0.31 0.66 0.34 1.8
+Performance.under.LQ   0.05  0.74  0.13 -0.19 0.53 0.47 1.2
+Performance.under.SQ  -0.06  0.75  0.08 -0.15 0.55 0.45 1.1
+Effect...LQ           -0.03 -0.04  0.30  0.56 0.48 0.52 1.5
+Effect...SQ            0.07 -0.09  0.34  0.56 0.56 0.44 1.7
+Effect...AQ            0.02  0.03  0.76  0.08 0.61 0.39 1.0
+Effect...TC            0.05 -0.02  0.68  0.10 0.53 0.47 1.1
+Other.AQ...conditions  0.15 -0.11  0.29 -0.07 0.15 0.85 1.9
+
+                       MR4  MR3  MR1  MR2
+SS loadings           2.13 1.99 1.59 0.95
+Proportion Var        0.16 0.15 0.12 0.07
+Cumulative Var        0.16 0.32 0.44 0.51
+Proportion Explained  0.32 0.30 0.24 0.14
+Cumulative Proportion 0.32 0.62 0.86 1.00
+
+ With factor correlations of 
+     MR4   MR3   MR1  MR2
+MR4 1.00  0.00  0.25 0.08
+MR3 0.00  1.00 -0.29 0.03
+MR1 0.25 -0.29  1.00 0.21
+MR2 0.08  0.03  0.21 1.00
+
+Mean item complexity =  1.3
+Test of the hypothesis that 4 factors are sufficient.
+
+df null model =  78  with the objective function =  4.15 with Chi Square =  2349.12
+df of  the model are 32  and the objective function was  0.34 
+
+The root mean square of the residuals (RMSR) is  0.03 
+The df corrected root mean square of the residuals is  0.05 
+
+The harmonic n.obs is  572 with the empirical chi square  41.35  with prob <  0.12 
+The total n.obs was  572  with Likelihood Chi Square =  188.8  with prob <  0.0000000000000000000000038 
+
+Tucker Lewis Index of factoring reliability =  0.831
+RMSEA index =  0.093  and the 90 % confidence intervals are  0.08 0.106
+BIC =  -14.38
+Fit based upon off diagonal values = 0.99
+Measures of factor score adequacy             
+                                                   MR4  MR3  MR1  MR2
+Correlation of (regression) scores with factors   0.89 0.88 0.81 0.77
+Multiple R square of scores with factors          0.79 0.78 0.66 0.60
+Minimum correlation of possible factor scores     0.58 0.56 0.31 0.19
+
+=== Factor Loadings ===
+
+Loadings:
+                      MR4    MR3    MR1    MR2   
+AQ.sensitivity         0.667                     
+TC.sensitivity         0.754                     
+SQ.sensitivity         0.749                     
+LQ.sensitivity         0.702                     
+Performance.under.AQ          0.607 -0.152  0.242
+Performance.under.TC          0.651 -0.257  0.309
+Performance.under.LQ          0.740  0.126 -0.195
+Performance.under.SQ          0.751        -0.151
+Effect...LQ                          0.298  0.564
+Effect...SQ                          0.339  0.564
+Effect...AQ                          0.760       
+Effect...TC                          0.682       
+Other.AQ...conditions  0.147 -0.111  0.292       
+
+                 MR4   MR3   MR1   MR2
+SS loadings    2.103 1.937 1.447 0.876
+Proportion Var 0.162 0.149 0.111 0.067
+Cumulative Var 0.162 0.311 0.422 0.490
+
+Run finished: 2026-12-20 16:22:44.649655 

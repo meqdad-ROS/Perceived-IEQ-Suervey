@@ -1,0 +1,14 @@
+"Factor","Item","StdLoading","SE","z","p_value"
+"Sensitivity","SEN_AQ",0.703,0.032,21.645,0
+"Sensitivity","SEN_TC",0.778,0.031,24.914,0
+"Sensitivity","SEN_SQ",0.789,0.034,23.34,0
+"Sensitivity","SEN_LQ",0.711,0.035,20.349,0
+"Performance","PER_AQ",0.587,0.052,11.326,0
+"Performance","PER_TC",0.656,0.044,15.067,0
+"Performance","PER_LQ",0.644,0.042,15.217,0
+"Performance","PER_SQ",0.599,0.046,13.068,0
+"Effect","EFF_LQ",0.426,0.053,8.077,6.661e-16
+"Effect","EFF_SQ",0.495,0.049,10.084,0
+"Effect","EFF_AQ",0.655,0.048,13.572,0
+"Effect","EFF_TC",0.466,0.052,8.935,0
+"Effect","EFF_OTHER",0.673,0.05,13.418,0

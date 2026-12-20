@@ -1,233 +1,299 @@
-cat("\014")  #clear consol from code 
-while (dev.cur() > 1) dev.off()  # clear all plot device 
-rm(list = ls()) # clear all environment variables
+# ============================================================
+# S_01.1 Grouped Descriptive Analysis — polished & visualized
+# ============================================================
+cat("\014")
+while (dev.cur() > 1) dev.off()
+rm(list = ls())
+gc()
 
-
-#descriptive analysis Using R 
-# this code explore median, mean, standard daviation, histogram, quarters of the data 
-# and plot the data according to the qualitative data. 
-
-## Understanding the data...... 
-#[1]  Timestamp
-#[2]  Language  {Arabic, English}
-#[3]  Gender    {male, Female}
-#[4]  Length(Height)    {Above 190, 180 - 190, 170 - 180, 160 - 170, 150 - 160, Under 150}	
-#[5]  age	  {18 - 30, 30 - 45, 45 - 60, Above 60}
-#[6]  Weight(kg)    {}	
-#[7]  How long have you been working in your current role or environment?
-#                   ={Less than 1 year, 1-3 years, 3-5 years, More than 5 years}
-#[8]  What is your typical daily work schedule or duration in your current role or environment? 
-#                   ={Less than 4 hours, 4-6 hours, 6-8 hours, More than 8 hours}
-#[9]  Does your work involve a high cognitive load, such as tasks requiring research, problem-solving, creative thinking, coding, design, writing, reading academic papers, or similar activities?
-#                   ={Yes, heavily,     Yes, moderately,     No, my work is mostly routine,       No, my work is mostly physical}
-#[10] Do cultural or personal preferences, such as lighting brightness, noise tolerance, or thermal conditions, affect your comfort in this workspace?
-#                   = numaric range (1-5)
-#[11] I tend to be highly sensitive to changes in air quality, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[12] I tend to be highly sensitive to changes in thermal conditions, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[13] I tend to be highly sensitive to changes in  the noise and sound level, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[14] I tend to be highly sensitive to changes in  the light level, no matter how small, in my workspace.
-#                   = numaric range (1-5)
-#[15] When you notice a fluctuation in an IEQ factor, do you actively attempt to adjust your environment (e.g., adjusting thermostat, opening windows, using personal lighting, wearing noise-canceling headphones, etc)?
-#                   ={Always, Sometimes, Rarely, Never}
-#[16] Are you more sensitive to IEQ changes due to health conditions (e.g., allergies, migraines)?
-#                   = {Yes,  No, Prefer not to say}
-#[17] How quickly do you notice a change in each IEQ parameter (indoor air quality, Thermal Comfort, Acoustic Quality, Visual Comfort) in your work environment?
-#                   = {Instantly, After a short while, After an extended period, I don’t notice at all}
-#[18] "I can work effectively even if the air quality is not optimal, as long as the other three components (e.g., lighting, noise, and temperature) are within a comfortable range.
-#                   = numaric range (1-5)
-#[19] I can work effectively even if the thermal comfort is not obtained (higher or lower conditions), as long as the other three components are within the comfort level.
-#                   = numaric range (1-5)
-#[20] I can work effectively even if visual comfort is not achieved (e.g., due to high or low lighting levels, glare, or noticeable color differences under the light), as long as the other three components—such as thermal conditions, noise levels, and air quality—are within a comfortable range.
-#                   = numaric range (1-5)
-#[21] I can work effectively even if noise and sound conditions are not ideal (whether too loud or too quiet), as long as the other three components—such as thermal comfort, lighting, and air quality—are within a comfortable range.
-#                   = numaric range (1-5)
-# [22] If you experience discomfort from IEQ fluctuations, what is your typical response?
-#                   = {I take a break, I attempt to adjust my environment, I continue working but feel less productive,
-#                      It does not affect me}
-# [23]  Have you ever requested workplace modifications (e.g., temperature adjustments, noise control, air purification)?
-#                   = {Yes, frequently,
-#                      Yes, occasionally,
-#                      No, but I have considered it,
-#                      No, I have never needed to}
-# [24] When both air quality and noise levels are poor, how does this impact your work performance compared to a single factor?
-#                   = numaric range (1-5)
-# [25] When thermal discomfort (e.g., too hot/cold) and poor lighting are combined, how does this impact your work performance compared to a single factor?
-#                   = numaric range (1-5)
-# [26] In your working environment, to what extent does your performance decrease if the lighting level or conditions are not within the comfort range?
-#                   = numaric range (1-5)
-# [27] In your working environment, to what extent does your performance decrease if the thermal conditions are above or below the comfort range?
-#                   = numaric range (1-5)
-# [28] In your working environment, to what extent does your performance decrease if the air quality is poor or uncomfortable?
-#                   = numaric range (1-5)
-# [29] In your working environment, to what extent does your performance decrease if there is excessive noise above comfort levels or if the place is completely silent?
-#                   = numaric range (1-5)
-# [30] Do you believe that changes in air quality directly impact your productivity?
-#                   = numaric range (1-5)
-# [31] Do you believe that changes in thermal conditions directly impact your productivity?
-#                   = numaric range (1-5)
-# [32] Do you believe that changes in noise levels directly impact your productivity?
-#                   = numaric range (1-5)
-# [33] Do you believe that changes in lighting conditions directly impact your productivity?
-#                   = numaric range (1-5)
-# [34] Have you ever experienced a headache without a prior illness or felt sleepy in your working environment, despite having sufficient sleep, and you felt the cause was the light conditions or the air quality?
-#                   = {Yes, I do experienced such case
-#                      No, I do not
-#                      I do not remember if it happened}
-
-# [35] Do you believe that improving IEQ could significantly enhance your work performance?
-#                   = numaric range (1-5)
-# [36] How informed are you about specific IEQ parameters (e.g., CO2 levels, humidity) in your workplace?
-#                   = numaric range (1-5)
-# [37] Have you ever received training on how indoor environmental factors affect work performance? If not, would you be willing to participate in workplace programs aimed at improving Indoor Environmental Quality (IEQ)?
-#                   = {Yes, I have received training on this topic, and it has greatly benefited my work.,
-#                      Yes, I have received training on this topic; however, it has had no impact on my work performance.,
-#                      No, I have not received training, but I am willing to participate in workplace programs to improve IEQ.,
-#                      No, I have not received training, and I am not interested in participating in workplace programs.,
-#                      }
-
-# [38] In the previous question, if yes, to what extent does this affect your work performance?
-#                   = numaric range (1-5)
-# [39] What single improvement in Indoor Environmental Quality (IEQ) would most enhance your productivity or what aspect of your workplace environment would you like to improve? Has this factor previously affected your productivity? If so, how did you respond to it?
-#                   = {open ended qualitative question}
-# [40] Country where you work? Location of Leaving	  {USA, Sweden, New Zeland, Canada, Russia, Jordan, Kuwait, Saudi, Moldova
-#                           Qatar, Saudi Arabia, Sudan, Australia, Oman, Saudia Arabia
-#                           Egypt, Yemen}
-
-############################################################################################################
-# 1- Sensitivity 
-# 2- Performance 
-# 3- Effect
-# compare them with the following data 
-# (1) gender, (2) age, (3) whight (group whight), (4) height,  (5) profession
-#import Libraries 
-# setwd("/path/to/your/directory")
-library(readxl)  #Load excel library
-library(ggplot2) #load ggplot 2 package for plotting
-library(ggtext) # Load the ggtext package
+library(readxl)
+library(ggplot2)
+library(ggtext)
 library(psych)
 library(patchwork)
 library(dplyr)
+library(reshape2)
 
-
-#Read data and import it: The whall set of data. 
-# data <- read.csv("BothDataSets0.csv", header = TRUE)   #Load the raw data
-#data <- read_excel("First Data Set.xlsx", sheet = "Real question")   #Load the raw data
-data <- read_excel("SecondDataSet/Source_DataSets_/SecondDataSet-Cleaned-Final-Analyzed.xlsx")#, sheet = "Form Responses 1")   #Load the raw data
-# data <- read.csv("SecondDataSet/SecondDataSetFull.csv", header = TRUE)   #Load the raw data
-# data <- read_excel("BothDataSets.xlsx", sheet = "Sheet1")   #Load the raw data
-
-numaric_col = c(10, 11, 12,13, 14, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 38)
-qual_col = c(3, 4, 5, 6, 7, 8, 9, 15, 16, 17, 22, 23, 34, 37, 40, 41)
-# column number 39,  is an open ended question, while question number 1 is a time stamp
-
-# View(data)  #view data
-# write_xlsx(data, "data_modified.xlsx")
-no_entry = ncol(data)
-
-Sens = c(11, 12,  13, 14)
-effictive_work = c(18, 19, 20, 21)
-performance_decre = c(26, 27, 28, 29)
-product_impat = c(30, 31, 32, 33)
-
-# Sens_age <- data %>%
-#   select(numaric_col)  %>%
-#   sapply(as.numeric)  %>%
-#   na.omit()
-# 
-# qualit_data <- data %>%
-#   select(qual_col) %>%
-#   na.omit()
-# 
-# senst <- data 
-n <- length(qual_col)
-plots_per_page <- 4
-
-for (j in qual_col){
-  plot_list_sens <- list()  # store plots temporarily for sensitivity plot
-  plot_list_effect <- list() # store plots temporarily for 
-  plot_list_perf <- list() # store plots temporarily for 
-  plot_list_impact <- list() # store plots temporarily for 
-  
-  for (i in c(1:4)){
-    #Sensetivity plot
-    plot_sens <- plot_density_by_group(data, 
-                          numeric_var = colnames(data[10+i]),   #"Sensitive_to_air_quality_changes"
-                          group_var = colnames(data[j]),
-                          caption_text = paste("Density plot of ", colnames(data[10+i])),
-                          plot_title = paste("Density by different ", colnames(data[j])),
-                          custom_colors = NULL)
-    plot_list_sens [[length(plot_list_sens ) + 1]] <- plot_sens
-    
-    
-    effictive_plot <- plot_density_by_group(data, 
-                                            numeric_var = colnames(data[17+i]),   #"Sensitive_to_air_quality_changes"
-                                            group_var = colnames(data[j]),
-                                            caption_text = paste("Density plot of ", colnames(data[17+i])),
-                                            plot_title = paste("Density by different ", colnames(data[j])),
-                                            custom_colors = NULL)
-    plot_list_effect [[length(plot_list_effect ) + 1]] <- effictive_plot
-      
-      
-    perf_plot <- plot_density_by_group(data, 
-                                       numeric_var = colnames(data[25+i]),   #"Sensitive_to_air_quality_changes"
-                                       group_var = colnames(data[j]),
-                                       caption_text = paste("Density plot of ", colnames(data[25+i])),
-                                       plot_title = paste("Density by different ", colnames(data[j])),
-                                       custom_colors = NULL)
-    plot_list_perf[[length(plot_list_perf) + 1]] <-  perf_plot 
-      
-    
-    impact_plot<- plot_density_by_group(data, 
-                                        numeric_var = colnames(data[29+i]),   #"Sensitive_to_air_quality_changes"
-                                        group_var = colnames(data[j]),
-                                        caption_text = paste("Density plot of ", colnames(data[29+i])),
-                                        plot_title = paste("Density by different ", colnames(data[j])),
-                                        custom_colors = NULL)
-    plot_list_impact [[length(plot_list_impact ) + 1]] <- impact_plot
-    
-  }
-  # Combine the plots into a 2x2 grid
-  grid_plot_sens <- wrap_plots(plot_list_sens, ncol=2)
-  # Display the grid
-  print(grid_plot_sens)
-  
-  grid_plot_effect <- wrap_plots(plot_list_effect, ncol=2)
-  # Display the grid
-  print(grid_plot_effect)
-  
-  grid_plot_perf <- wrap_plots(plot_list_perf, ncol=2)
-  # Display the grid
-  print(grid_plot_perf)
-  
-  grid_plot_imp <- wrap_plots(plot_list_impact, ncol=2)
-  # Display the grid
-  print(grid_plot_imp)
+# --- Source helper plotting script ------------------------------------------
+helper_candidates <- c(
+  "plotpdf.R",
+  "SecondDataSet/SRC_R_CodeSecondDataSets/plotpdf.R",
+  file.path(path.expand(
+    "/home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result"
+  ), "plotpdf.R")
+)
+helper_found <- helper_candidates[file.exists(helper_candidates)][1]
+if (!is.na(helper_found)) {
+  source(helper_found)
+  cat("Sourced plotting helper:", helper_found, "\n")
+} else {
+  stop("plotpdf.R not found; cannot load plot_density_by_group().")
 }
 
+# --- Output directory (as requested) ----------------------------------------
+result_dir <- path.expand(
+  "/home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result"
+)
+if (!dir.exists(result_dir)) dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
+if (!dir.exists(result_dir)) stop("Could not create output directory: ", result_dir)
 
-otherVar = c(10, 24, 25, 35, 36, 38)
+plot_dir <- file.path(result_dir, "plots_grouped")
+if (!dir.exists(plot_dir)) dir.create(plot_dir, recursive = TRUE, showWarnings = FALSE)
 
-for (j in qual_col){
-  plot_list_others <- list()  # store plots temporarily for sensitivity plot
+txt_file <- file.path(result_dir, "S_01.1_descriptive_grouped_summary.txt")
+sink(txt_file, split = TRUE)
+on.exit(while (sink.number() > 0) sink(), add = TRUE)
 
-  
-  for (i in otherVar){
-    #Sensetivity plot
-    plot_other <- plot_density_by_group(data, 
-                                       numeric_var = colnames(data[i]),   #"Sensitive_to_air_quality_changes"
-                                       group_var = colnames(data[j]),
-                                       caption_text = paste("Density plot of ", colnames(data[i])),
-                                       plot_title = paste("Density by different ", colnames(data[j])),
-                                       custom_colors = NULL)
-    plot_list_others [[length(plot_list_others ) + 1]] <- plot_other
-    
-  }
-  # Combine the plots into a 2x2 grid
-  grid_plot_Others <- wrap_plots(plot_list_others, ncol=2)
-  # Display the grid
-  print(grid_plot_Others)
+cat("=== S_01.1 Grouped Descriptive Analysis ===\n")
+cat("Run timestamp:", format(Sys.time(), "%Y-%m-%d %H:%M:%S"), "\n")
+cat("Output directory:", result_dir, "\n")
+cat("Plots directory :", plot_dir, "\n\n")
+
+# --- Load data --------------------------------------------------------------
+data <- as.data.frame(read_excel("SecondDataSet/Source_DataSets_/SecondDataSet-Cleaned-Final-Analyzed.xlsx"))
+
+numaric_col <- c(10, 11, 12, 13, 14, 18, 19, 20, 21, 24, 25, 26,
+                 27, 28, 29, 30, 31, 32, 33, 35, 36, 38)
+qual_col    <- c(3, 4, 5, 6, 7, 8, 9, 15, 16, 17, 22, 23, 34, 37, 40, 41)
+
+numaric_col <- numaric_col[numaric_col <= ncol(data)]
+qual_col    <- qual_col[qual_col <= ncol(data)]
+
+for (idx in numaric_col) {
+  data[[idx]] <- suppressWarnings(as.numeric(as.character(data[[idx]])))
 }
 
+# --- Helper: safe plot save (PNG) -------------------------------------------
+save_plot <- function(p, filename, width = 9, height = 7) {
+  if (is.null(p)) return(invisible(NULL))
+  tryCatch(
+    ggsave(file.path(plot_dir, filename), plot = p,
+           width = width, height = height, dpi = 150),
+    error = function(e) cat("ggsave failed for", filename, ":", conditionMessage(e), "\n")
+  )
+  invisible(p)
+}
+
+# ============================================================
+# 1. Grouped summary statistics
+# ============================================================
+summary_rows <- list()
+for (j in qual_col) {
+  g_name <- colnames(data)[j]
+  g_vec  <- as.factor(data[[j]])
+  for (i in numaric_col) {
+    v_name <- colnames(data)[i]
+    v_vec  <- data[[i]]
+    valid  <- !is.na(v_vec) & !is.na(g_vec)
+    if (any(valid)) {
+      spl <- split(v_vec[valid], droplevels(g_vec[valid]))
+      for (lvl in names(spl)) {
+        vals <- spl[[lvl]]
+        summary_rows[[length(summary_rows) + 1]] <- data.frame(
+          group_var   = g_name,
+          group_level = lvl,
+          numeric_var = v_name,
+          n           = length(vals),
+          mean        = mean(vals, na.rm = TRUE),
+          sd          = if (length(vals) > 1) stats::sd(vals, na.rm = TRUE) else NA_real_,
+          median      = stats::median(vals, na.rm = TRUE),
+          min         = min(vals, na.rm = TRUE),
+          max         = max(vals, na.rm = TRUE),
+          stringsAsFactors = FALSE
+        )
+      }
+    }
+  }
+}
+
+grouped_summary_df <- if (length(summary_rows) > 0) do.call(rbind, summary_rows) else data.frame()
+csv_file <- file.path(result_dir, "S_01.1_grouped_summary_stats.csv")
+write.csv(grouped_summary_df, file = csv_file, row.names = FALSE)
+cat("Grouped summary rows exported:", nrow(grouped_summary_df), "\n")
+if (nrow(grouped_summary_df) > 0) print(head(grouped_summary_df, 20))
+
+# ============================================================
+# 2. Visual summary — group-level means (ggplot)
+# ============================================================
+if (nrow(grouped_summary_df) > 0) {
+  # Mean by group for each numeric variable, faceted by numeric_var
+  p_group_means <- ggplot(grouped_summary_df,
+                          aes(x = group_level, y = mean, fill = group_level)) +
+    geom_col(width = 0.7) +
+    geom_errorbar(aes(ymin = mean - sd, ymax = mean + sd),
+                  width = 0.2, na.rm = TRUE) +
+    facet_grid(numeric_var ~ group_var, scales = "free", space = "free") +
+    labs(title = "Grouped Means \u00b1 SD (numeric vars by categorical groups)",
+         x = NULL, y = "Mean \u00b1 SD") +
+    theme_minimal() +
+    theme(axis.text.x = element_text(angle = 60, hjust = 1, size = 7),
+          axis.text.y = element_text(size = 7),
+          strip.text = element_text(size = 7),
+          legend.position = "none")
+  save_plot(p_group_means, "summary_grouped_means.png", width = 18, height = 22)
+  
+  # Heatmap of means: numeric_var x (group_var + level)
+  grouped_summary_df$group_level <- factor(grouped_summary_df$group_level)
+  p_heat <- ggplot(grouped_summary_df,
+                   aes(x = group_level, y = numeric_var, fill = mean)) +
+    geom_tile() +
+    facet_grid(. ~ group_var, scales = "free_x", space = "free_x") +
+    scale_fill_gradient2(low = "blue", mid = "white", high = "red",
+                         midpoint = mean(grouped_summary_df$mean, na.rm = TRUE)) +
+    labs(title = "Mean Heatmap: Numeric Variables x Group Levels",
+         x = NULL, y = "Numeric Variable", fill = "Mean") +
+    theme_minimal() +
+    theme(axis.text.x = element_text(angle = 60, hjust = 1, size = 7),
+          axis.text.y = element_text(size = 8),
+          strip.text = element_text(size = 8))
+  save_plot(p_heat, "summary_grouped_means_heatmap.png", width = 18, height = 20)
+}
+
+# ============================================================
+# 3. Grouped density plots (original logic, kept)
+# ============================================================
+pdf_file <- file.path(result_dir, "S_01.1_descriptive_grouped_plots.pdf")
+pdf(pdf_file, width = 12, height = 9)
+
+# 3a. Named variable blocks
+var_blocks <- list(
+  sens   = if (ncol(data) >= 14) colnames(data)[11:14] else character(0),
+  effect = if (ncol(data) >= 21) colnames(data)[18:21] else character(0),
+  perf   = if (ncol(data) >= 29) colnames(data)[26:29] else character(0),
+  impact = if (ncol(data) >= 33) colnames(data)[30:33] else character(0)
+)
+
+for (j in qual_col) {
+  group_name <- colnames(data)[j]
+  
+  for (blk_name in names(var_blocks)) {
+    vars <- var_blocks[[blk_name]]
+    if (length(vars) == 0) next
+    
+    plot_list <- list()
+    for (v in vars) {
+      p <- tryCatch(
+        plot_density_by_group(
+          data, numeric_var = v, group_var = group_name,
+          caption_text = paste("Density plot of", v),
+          plot_title   = paste("Density by", group_name),
+          custom_colors = NULL
+        ),
+        error = function(e) { cat("plot_density_by_group failed for", v,
+                                  "/", group_name, ":", conditionMessage(e), "\n"); NULL }
+      )
+      if (!is.null(p)) {
+        plot_list[[length(plot_list) + 1]] <- p
+        save_plot(p, sprintf("density_%s_%s_%s.png",
+                             blk_name,
+                             gsub("[^A-Za-z0-9]", "_", group_name),
+                             gsub("[^A-Za-z0-9]", "_", v)),
+                  width = 9, height = 7)
+      }
+    }
+    
+    if (length(plot_list) > 0) {
+      print(wrap_plots(plot_list, ncol = 2))
+    }
+  }
+}
+
+# 3b. Other-variable block (original logic, kept)
+otherVar <- c(10, 24, 25, 35, 36, 38)
+otherVar <- otherVar[otherVar <= ncol(data)]
+
+for (j in qual_col) {
+  group_name <- colnames(data)[j]
+  plot_list_others <- list()
+  for (i in otherVar) {
+    v <- colnames(data)[i]
+    p <- tryCatch(
+      plot_density_by_group(
+        data, numeric_var = v, group_var = group_name,
+        caption_text = paste("Density plot of", v),
+        plot_title   = paste("Density by", group_name),
+        custom_colors = NULL
+      ),
+      error = function(e) { cat("plot_density_by_group failed for", v,
+                                "/", group_name, ":", conditionMessage(e), "\n"); NULL }
+    )
+    if (!is.null(p)) {
+      plot_list_others[[length(plot_list_others) + 1]] <- p
+      save_plot(p, sprintf("density_others_%s_%s.png",
+                           gsub("[^A-Za-z0-9]", "_", group_name),
+                           gsub("[^A-Za-z0-9]", "_", v)),
+                width = 9, height = 7)
+    }
+  }
+  if (length(plot_list_others) > 0) {
+    print(wrap_plots(plot_list_others, ncol = 2))
+  }
+}
+
+# ============================================================
+# 4. Categorical distribution overview (new)
+# ============================================================
+qual_long <- list()
+for (j in qual_col) {
+  col_name <- colnames(data)[j]
+  vec <- as.character(data[[j]])
+  freq <- table(vec, useNA = "ifany")
+  if (length(freq) == 0) next
+  qual_long[[col_name]] <- data.frame(
+    variable = col_name,
+    category = names(freq),
+    count    = as.integer(freq),
+    stringsAsFactors = FALSE
+  )
+}
+if (length(qual_long) > 0) {
+  qual_df <- do.call(rbind, qual_long)
+  qual_df$category <- factor(qual_df$category, levels = unique(qual_df$category))
+  
+  p_qual <- ggplot(qual_df, aes(x = category, y = count, fill = category)) +
+    geom_col(show.legend = FALSE) +
+    geom_text(aes(label = count), vjust = -0.4, size = 2.8) +
+    facet_wrap(~ variable, scales = "free_x", ncol = 3) +
+    labs(title = "Categorical Distributions per Grouping Variable",
+         x = NULL, y = "Count") +
+    theme_minimal() +
+    theme(axis.text.x = element_text(angle = 60, hjust = 1, size = 7),
+          strip.text = element_text(size = 8))
+  save_plot(p_qual, "summary_categorical_distributions.png", width = 16, height = 12)
+  print(p_qual)
+}
+
+# ============================================================
+# 5. Missingness per column (new, quick diagnostic)
+# ============================================================
+miss_df <- data.frame(
+  variable    = names(data),
+  pct_missing = round(100 * sapply(data, function(x) mean(is.na(x))), 2),
+  stringsAsFactors = FALSE
+)
+write.csv(miss_df, file.path(result_dir, "S_01.1_missingness.csv"), row.names = FALSE)
+
+p_miss <- ggplot(miss_df, aes(x = reorder(variable, pct_missing), y = pct_missing)) +
+  geom_col(fill = "tomato") +
+  coord_flip() +
+  labs(title = "Missing Data (%) per Variable",
+       x = "Variable", y = "% Missing") +
+  theme_minimal() +
+  theme(axis.text.y = element_text(size = 6))
+save_plot(p_miss, "summary_missingness.png", width = 10, height = 12)
+print(p_miss)
+
+# ============================================================
+# 6. Finish
+# ============================================================
+dev.off()
+
+cat("\nSaved PDF :", pdf_file, "\n")
+cat("Saved PNGs in:", plot_dir, "\n")
+cat("Saved TXT :", txt_file, "\n")
+cat("Saved CSV :", csv_file, "\n")
+cat("Saved missingness CSV:", file.path(result_dir, "S_01.1_missingness.csv"), "\n")
+cat("Files written (S_01.1 + plots):\n")
+print(list.files(result_dir, pattern = "^S_01\\.1", full.names = FALSE))
+
+while (sink.number() > 0) sink()

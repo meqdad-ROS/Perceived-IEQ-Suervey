@@ -1,0 +1,16 @@
+"predictor_level","outcome_level","n"
+"GCC","1",3
+"Mediterranean","1",3
+"Other","1",1
+"GCC","2",12
+"Mediterranean","2",4
+"Other","2",2
+"GCC","3",36
+"Mediterranean","3",12
+"Other","3",7
+"GCC","4",54
+"Mediterranean","4",10
+"Other","4",7
+"GCC","5",38
+"Mediterranean","5",6
+"Other","5",5

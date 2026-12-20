@@ -1,0 +1,66 @@
+Run started: 2026-12-20 16:32:01.177074 
+Output directory: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/BothdataSets/Results 
+
+Raw data dimensions: 572 rows x 21 cols
+Rows loaded: 572 | Complete rows on numeric block: 572 
+
+=== Subset Summaries ===
+ AQ.sensitivity  TC.sensitivity  SQ.sensitivity LQ.sensitivity 
+ Min.   :1.000   Min.   :1.000   Min.   :1.00   Min.   :1.000  
+ 1st Qu.:3.000   1st Qu.:3.000   1st Qu.:3.00   1st Qu.:3.000  
+ Median :4.000   Median :4.000   Median :4.00   Median :4.000  
+ Mean   :3.778   Mean   :4.007   Mean   :4.03   Mean   :3.911  
+ 3rd Qu.:5.000   3rd Qu.:5.000   3rd Qu.:5.00   3rd Qu.:5.000  
+ Max.   :5.000   Max.   :5.000   Max.   :5.00   Max.   :5.000  
+ Performance.under.AQ Performance.under.TC Performance.under.LQ Performance.under.SQ
+ Min.   :1.000        Min.   :1.000        Min.   :1.000        Min.   :1.000       
+ 1st Qu.:2.000        1st Qu.:2.000        1st Qu.:2.000        1st Qu.:2.000       
+ Median :3.000        Median :3.000        Median :3.000        Median :3.000       
+ Mean   :2.998        Mean   :2.792        Mean   :2.937        Mean   :2.892       
+ 3rd Qu.:4.000        3rd Qu.:4.000        3rd Qu.:4.000        3rd Qu.:4.000       
+ Max.   :5.000        Max.   :5.000        Max.   :5.000        Max.   :5.000       
+  Effect...LQ     Effect...SQ     Effect...AQ     Effect...TC   
+ Min.   :1.000   Min.   :1.000   Min.   :1.000   Min.   :1.000  
+ 1st Qu.:2.000   1st Qu.:2.000   1st Qu.:3.000   1st Qu.:3.000  
+ Median :3.000   Median :3.000   Median :4.000   Median :4.000  
+ Mean   :3.149   Mean   :3.362   Mean   :3.617   Mean   :3.552  
+ 3rd Qu.:4.000   3rd Qu.:4.000   3rd Qu.:5.000   3rd Qu.:5.000  
+ Max.   :5.000   Max.   :5.000   Max.   :5.000   Max.   :5.000  
+
+=== Rescaled Factor Score Summaries ===
+Sensitivity to IEQ change:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  2.044   3.616   3.987   3.934   4.359   4.668 
+High performance:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.446   2.368   2.866   2.903   3.519   4.510 
+Effect of IEQ on performance:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.448   3.038   3.503   3.434   4.013   4.686 
+
+=== Factor Loadings & Uniquenesses ===
+                   Factor                 Item   Loading Uniqueness
+1  Sensitivity_IEQ_Change       AQ.sensitivity 0.6860086  0.5293912
+2  Sensitivity_IEQ_Change       TC.sensitivity 0.7584234  0.4247940
+3  Sensitivity_IEQ_Change       SQ.sensitivity 0.7222487  0.4783558
+4  Sensitivity_IEQ_Change       LQ.sensitivity 0.7045837  0.5035624
+5        High_Performance Performance.under.AQ 0.6980567  0.5127167
+6        High_Performance Performance.under.TC 0.7362956  0.4578688
+7        High_Performance Performance.under.LQ 0.6460333  0.5826409
+8        High_Performance Performance.under.SQ 0.6849368  0.5308614
+9  Effect_IEQ_Performance          Effect...LQ 0.5842462  0.6586564
+10 Effect_IEQ_Performance          Effect...SQ 0.6568399  0.5685614
+11 Effect_IEQ_Performance          Effect...AQ 0.7170052  0.4859035
+12 Effect_IEQ_Performance          Effect...TC 0.6987632  0.5117300
+
+=== Factor Score Summary Table ===
+                                                   Factor   N     Mean        SD   Median       IQR
+sensitivity.IEQ.change             sensitivity.IEQ.change 572 3.934396 0.5758175 3.987129 0.7429039
+high.performance                         high.performance 572 2.902615 0.7679471 2.865911 1.1517390
+effect.of.IEQ.on.performance effect.of.IEQ.on.performance 572 3.433987 0.7700724 3.503372 0.9742936
+                                  Min      Max
+sensitivity.IEQ.change       2.044073 4.668086
+high.performance             1.445969 4.510273
+effect.of.IEQ.on.performance 1.447528 4.686182
+
+Run finished: 2026-12-20 16:32:31.338151 

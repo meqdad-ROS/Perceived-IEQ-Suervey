@@ -1,0 +1,439 @@
+ source("~/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/SRC_R_CodeSecondDataSets/S_10 main_SecondSurvey_Final.r")
+[01:46:34] Loading data
+Warning in scan(file = file, what = what, sep = sep, quote = quote, dec = dec,  :
+  EOF within quoted string[01:46:34] Continuous data : N = 9 | 6 numeric | 17 categorical                                           
+[01:46:34] Ranked data     : N = 219 | 22 numeric | 17 categorical | dropped free-text/ID columns: Time stamp, Top_IEQ_improvement_for_productivity_environment_Past_impact_Response
+[01:46:34] Output folder   : /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result
+[01:46:34] ===== T01  Descriptive statistics =====
+
+T01 Descriptive statistics - SUMMARY
+====================================
+ Dataset    What_It_Tests                                                                    N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                  Significant_Means                              
+ Continuous Univariate description and Shapiro-Wilk normality test of every numeric variable     6          1             0                   16.7               0                    |Skewness|         0.7418            1.266          Moderate skew           productivity (skew = -1.27)                       Shapiro-Wilk p < .05 (departure from normality)
+ Ranked     Univariate description and Shapiro-Wilk normality test of every numeric variable    22         22                22                100                 100                |Skewness|         0.5824            1.462          Moderate skew           IEQ_improvement_boosts_performance (skew = -1.46) Shapiro-Wilk p < .05 (departure from normality)
+
+Headline metrics
+================
+ Metric                                      Value                                                                            
+ Continuous dataset N                        9                                                                                
+ Ranked dataset N                            219                                                                              
+ Numeric variables (continuous / ranked)     6 / 22                                                                           
+ Categorical variables (continuous / ranked) 17 / 17                                                                          
+ Free-text columns dropped from ranked data  Time stamp; Top_IEQ_improvement_for_productivity_environment_Past_impact_Response
+ Figure pages                                264                                                                              
+
+Figure pages written: 264 
+[01:51:07] T01 OK in 272.3 s | tables: 6 | figure pages: 264
+[01:51:07] ===== T02  Pearson correlation =====
+
+T02 Pearson correlation - SUMMARY
+=================================
+ Dataset    What_It_Tests                                                     N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                           Significant_Means                      
+ Continuous Linear association between every pair of continuous factor scores    15          9                 6                 60                  40                r (Pearson)        0.6922            0.9621         Large                   performance decrease under th… ~ performance decrease under no… (r = 0.96) Pearson correlation different from zero
+
+Headline metrics
+================
+ Metric                                    Value          
+ Variable pairs                            15             
+ Pairs with |r| >= .80 (collinearity flag) 6              
+ Range of r                                -0.695 to 0.962
+
+Figure pages written: 2 
+[01:51:09] T02 OK in 2.5 s | tables: 6 | figure pages: 2
+[01:51:09] ===== T03  Multiple linear regression =====
+
+T03 Multiple linear regression - SUMMARY
+========================================
+ Dataset    What_It_Tests                                                        N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                                            Significant_Means                                        
+ Continuous Overall F-test of every OLS model (simple, 2-, 3-predictor and full)   156        109                23               69.9                14.7                R2 (= eta2)        0.8917            0.9881         Large                   performance_decrease_under_thermal_and_Air ~ productivity + performance decrease under noise and light +… (adj. R2 = 0.976) Model explains more variance than an intercept-only model
+
+Headline metrics
+================
+ Metric                                               Value                                                                                                      
+ Models fitted                                        156                                                                                                        
+ Outcomes                                             6                                                                                                          
+ Max VIF over all models                              78.34                                                                                                      
+ Models with non-normal residuals (Shapiro p<.05)     7                                                                                                          
+ Models with heteroscedasticity (Breusch-Pagan p<.05) 15                                                                                                         
+ Note                                                 Model p-values overlap (nested, same data) -- counts describe the model set, they are not independent tests
+
+Figure pages written: 23 
+
+---- WARNINGS (4 raised; unique messages with counts) ----
+  [4x] NaNs produced
+[01:51:29] T03 OK in 20 s | tables: 6 | figure pages: 23
+[01:51:29] ===== T04  ANCOVA demographic covariates =====
+
+T04 ANCOVA demographic covariates - SUMMARY
+===========================================
+ Dataset    What_It_Tests                                                      N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric     Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                             Significant_Means                                                 
+ Continuous Adjusted main effect of each demographic covariate (nested F-test)   102          2             0                      2               0                    partial eta2           0.7776                1          Large                   productivity ~ height (partial eta2 = 1.000) Demographic explains outcome variance beyond the other five scores
+ Continuous Predictor x demographic interaction (nested F-test)                   12      0                 0                  0                   0                    Delta R2 (interaction) 0.0005            0.0614         Negligible              NA                                           Slopes differ across demographic groups                           
+
+Headline metrics
+================
+ Metric                                                 Value                                                                           
+ Outcomes x covariates                                  102                                                                             
+ Covariates with a group of n < 5                       102                                                                             
+ Interaction models with aliased (rank-deficient) terms 102                                                                             
+ Note                                                   Groups with very small n make dummy-variable tests fragile; see Small_Group_Flag
+
+Figure pages written: 6 
+[01:51:39] T04 OK in 10.1 s | tables: 4 | figure pages: 6
+[01:51:39] ===== T05  Independent t-test =====
+
+*** ERROR in T05: not enough 'y' observations
+Call stack (innermost last):
+   run_test("T05", "Independent t-test", test_T05)
+   tryCatch(withCallingHandlers(fn(ctx), warning = function(w) {
+   tryCatchList(expr, classes, parentenv, handlers)
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   stats::t.test(x1, x2, var.equal = FALSE)
+   t.test.default(x1, x2, var.equal = FALSE)
+   stop("not enough 'y' observations")
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))
+[01:51:41] T05 FAILED in 1.7 s | tables: 0 | figure pages: 0 | not enough 'y' observations
+[01:51:41] ===== T06  Mann-Whitney U =====
+
+T06 Mann-Whitney U - SUMMARY
+============================
+ Dataset    What_It_Tests                                                                                 N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric                              Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                              Significant_Means                     
+ Continuous Distribution shift between two groups (rank-based) for every variable x two-level demographic    42          1             0                    2.4               0                    Rank-biserial r (signed; abs. value summarised)   0.5                 1          Large                   Work effectively by How_long_in_this_role_environment (r = -1.00, p = 0.0200) Group distributions differ in location
+ Ranked     Distribution shift between two groups (rank-based) for every variable x two-level demographic    44          6                 2               13.6                 4.5                Rank-biserial r (signed; abs. value summarised) 0.0895            0.3261         Negligible              Performance decrease if air q… by Language (r = 0.33, p = 0.0006)             Group distributions differ in location
+
+Headline metrics
+================
+ Metric             Value                                                                                                                                                                                                                                             
+ Tests              86                                                                                                                                                                                                                                                
+ Grouping variables Language; Gender; How_long_in_this_role_environment; Typical_daily_work_schedule; More_sensitive_to_IEQ_changes_due_to_health_conditions; Headache_sleepy_at_work_enough_sleep_due_to_light_air; IEQ_training_receivedWilling_to_join_IEQ_programs
+ Note               Normal approximation with continuity correction (ties present in Likert data)                                                                                                                                                                     
+
+Figure pages written: 88 
+[01:52:38] T06 OK in 57 s | tables: 3 | figure pages: 88
+[01:52:38] ===== T07  Kolmogorov-Smirnov two-sample =====
+
+T07 Kolmogorov-Smirnov two-sample - SUMMARY
+===========================================
+ Dataset    What_It_Tests                                                                               N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                             Significant_Means                        
+ Continuous Whole-distribution difference between two groups for every variable x two-level demographic    42          1             0                    2.4               0                    KS D (0-1)         0.6667                1          NA                      Work effectively by How_long_in_this_role_environment (D = 1.00, p = 0.0159) Group distributions differ in any respect
+ Ranked     Whole-distribution difference between two groups for every variable x two-level demographic    44          8                 3               18.2                 6.8                KS D (0-1)         0.0955            0.3115         NA                      IEQ improvement boosts perfor… by Language (D = 0.31, p = 0.0003)            Group distributions differ in any respect
+
+Headline metrics
+================
+ Metric Value                                                                                         
+ Tests  86                                                                                            
+ Note   With tied (Likert) data the KS p-value is conservative; interpret alongside Mann-Whitney (T06)
+
+Figure pages written: 87 
+[01:53:28] T07 OK in 49.7 s | tables: 3 | figure pages: 87
+[01:53:28] ===== T08  Kruskal-Wallis with post hoc =====
+
+T08 Kruskal-Wallis with post hoc - SUMMARY
+==========================================
+ Dataset    What_It_Tests                                                                                   N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric     Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                    Significant_Means         
+ Continuous Omnibus difference across >= 3 groups for every variable x demographic                             60          3             0                      5               0                    epsilon-squared        0.4568            0.8438         Large                   performance decrease under no… by profession (eps2 = 0.844, p = 0.0342)                             At least one group differs
+ Ranked     Omnibus difference across >= 3 groups for every variable x demographic                            330         82                 7               24.8                 2.1                epsilon-squared        0.0238            0.1531         Small                   Informed about IEQ parameters by Ever_requested_workplace_modifications (eps2 = 0.153, p = <0.0001) At least one group differs
+ Continuous Pairwise Mann-Whitney post hoc (only after a significant omnibus test; adjusted within omnibus)     9      0                 0                  0                   0                    Rank-biserial r (abs.)     1                 1          Large                   performance decrease …: Active-work vs More-Movement (r = 1.00, Holm p = 0.2104)                    Pair of groups differs    
+ Ranked     Pairwise Mann-Whitney post hoc (only after a significant omnibus test; adjusted within omnibus)   462        177                92               38.3                19.9                Rank-biserial r (abs.) 0.2356            0.977          Small                   Informed about IEQ pa…: >=131 kg vs 101-115 kg (r = -0.98, Holm p = 0.0741)                         Pair of groups differs    
+
+Headline metrics
+================
+ Metric                                               Value                                                                                                                              
+ Omnibus tests                                        390                                                                                                                                
+ Omnibus tests with a group of n < 5                  193                                                                                                                                
+ Significant omnibus tests that involve a small group 18                                                                                                                                 
+ Pairwise comparisons computed                        471                                                                                                                                
+ Note                                                 Post hoc runs only when the raw omnibus p < .05 (as in the original). Holm/Bonferroni are applied within each omnibus test's pairs.
+
+Figure pages written: 82 
+[01:55:01] T08 OK in 92.7 s | tables: 5 | figure pages: 82
+[01:55:01] ===== T09  Levene variance homogeneity =====
+
+T09 Levene variance homogeneity - SUMMARY
+=========================================
+ Dataset    What_It_Tests                                                        N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric     Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                 Significant_Means                                  
+ Continuous Equality of variances across groups for every variable x demographic   102          5             0                    4.9               0                    Max/min group SD ratio NA                NA             NA                      performance decrease under th… by Ever_requested_workplace_modifications (F = 17.71, p = 0.0030) Variances differ across groups (heteroscedasticity)
+ Ranked     Equality of variances across groups for every variable x demographic   374         29             0                    7.8               0                    Max/min group SD ratio 1.269              3.28          NA                      IEQ improvement boosts perfor… by Ever_requested_workplace_modifications (F = 4.86, p = 0.0027)  Variances differ across groups (heteroscedasticity)
+
+Headline metrics
+================
+ Metric Value                                                                                                                                         
+ Tests  476                                                                                                                                           
+ Note   car::leveneTest with median centring (Brown-Forsythe variant). Likert items are ordinal: read as a spread check, not a strict assumption test.
+
+Figure pages written: 36 
+[01:55:41] T09 OK in 40 s | tables: 3 | figure pages: 36
+[01:55:41] ===== T10  Anderson-Darling k-sample =====
+
+T10 Anderson-Darling k-sample - SUMMARY
+=======================================
+ Dataset    What_It_Tests                                                                  N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric               Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                                    Significant_Means                 
+ Continuous Equality of whole distributions across groups for every variable x demographic    84         10             0                   11.9               0                    Standardized AD statistic (T.AD) 0.7632             4.01          NA                      Work effectively by How_long_in_this_role_environment (T.AD = 4.01, p = 0.0083)                                     Distributions differ across groups
+ Ranked     Equality of whole distributions across groups for every variable x demographic   374        136                22               36.4                 5.9                Standardized AD statistic (T.AD)  1.31             17.44          NA                      If yes how much does it affec… by Headache_sleepy_at_work_enough_sleep_due_to_light_air (T.AD = 17.44, p = <0.0001) Distributions differ across groups
+
+Headline metrics
+================
+ Metric                                  Value                                                                                                          
+ Tests                                   458                                                                                                            
+ Groups with n < 2 dropped in some tests 80                                                                                                             
+ Note                                    Continuous scores: version 1 (no ties). Likert items: version 2 (tie-adjusted). Both versions are in the table.
+
+Figure pages written: 82 
+[01:56:48] T10 OK in 67.5 s | tables: 3 | figure pages: 82
+[01:56:48] ===== T11  Chi-square with Fisher fallback =====
+
+T11 Chi-square with Fisher fallback - SUMMARY
+=============================================
+ Dataset    What_It_Tests                                           N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                       Significant_Means            
+ Continuous Association between every pair of categorical variables   136          4             0                    2.9               0                    Cramer's V           0.5                 1          Strong                  Gender x height (V = 1.00, p = 0.0105) Variables are not independent
+
+Headline metrics
+================
+ Metric                                                                Value                                                                                                                                     
+ Variable pairs                                                        136                                                                                                                                       
+ Pairs violating the chi-square expected-count rule (any expected < 5) 136                                                                                                                                       
+ Pairs decided by Fisher (Monte-Carlo)                                 136                                                                                                                                       
+ Fisher Monte-Carlo replicates                                         10000                                                                                                                                     
+ Smallest attainable Monte-Carlo p                                     0.0001                                                                                                                                    
+ Note                                                                  Most pairs have sparse cells (small groups). Prefer Cramer's V (corrected) and the Holm column; treat sparse-cell associations cautiously.
+
+Figure pages written: 6 
+[01:56:56] T11 OK in 8.1 s | tables: 5 | figure pages: 6
+[01:56:56] ===== T12  Kendall tau-b =====
+
+T12 Kendall tau-b - SUMMARY
+===========================
+ Dataset What_It_Tests                                           N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                       Significant_Means              
+ Ranked  Monotone association between every pair of ranked items   231        165               134               71.4                  58                Kendall tau-b      0.2376            0.7147         Weak                    Work effectively if only … ~ Work effectively if only … (tau-b = 0.71) Association different from zero
+
+Headline metrics
+================
+ Metric            Value          
+ Item pairs        231            
+ Range of tau-b    -0.077 to 0.715
+ Median N per pair 219            
+
+Figure pages written: 2 
+[01:57:01] T12 OK in 4.4 s | tables: 4 | figure pages: 2
+[01:57:01] ===== T13  Goodman-Kruskal gamma =====
+
+T13 Goodman-Kruskal gamma - SUMMARY
+===================================
+ Dataset What_It_Tests                                                  N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric    Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                       Significant_Means                                                  
+ Ranked  Ordinal association (gamma) between every pair of ranked items   231        164               134                 71                  58                Goodman-Kruskal gamma 0.3235            0.8328         Moderate                Do air quality changes di… ~ Do thermal changes direct… (gamma = 0.83) Association different from zero (asymptotic z from the CI-based SE)
+
+Headline metrics
+================
+ Metric                                                    Value                                                                                                                                                            
+ Item pairs                                                231                                                                                                                                                              
+ Pairs with |gamma| > 0.7                                  11                                                                                                                                                               
+ Pairs where the CI collapsed (|gamma| = 1, p not defined) 0                                                                                                                                                                
+ Note                                                      The original script reported Kendall's p-value under the name 'Gamma_P_Value'. Here the gamma p-value comes from gamma / SE (SE recovered from the DescTools CI).
+
+Figure pages written: 2 
+[01:57:06] T13 OK in 5.3 s | tables: 4 | figure pages: 2
+[01:57:06] ===== T14  Ordinal logistic regression =====
+Numeric predictors dropped for collinearity (|gamma| > 0.7): Sensitive_to_light_level_changes, Work_effectively_if_only_thermal_comfort_is_not_optimal, Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences, Work_Effective_even_if_noise_sound_isnt_ideal, When_thermal_lighting_discomfort_combined_how_does_this_impact_work, Do_thermal_changes_directly_impact_productivity, Do_lighting_changes_directly_impact_productivity, Do_noise_changes_directly_impact_productivity 
+Categorical predictors retained (2-8 levels): Language, Gender, height, Age, Weight, How_long_in_this_role_environment, Typical_daily_work_schedule, Does_your_work_involve_high_cognitive_load, Actively_adjust_environment_during_IEQ_fluctuations, More_sensitive_to_IEQ_changes_due_to_health_conditions, How_quickly_notice_IEQ_parameter_change, Typical_response_to_IEQ_discomfort, Ever_requested_workplace_modifications, Headache_sleepy_at_work_enough_sleep_due_to_light_air, IEQ_training_receivedWilling_to_join_IEQ_programs, Country, profession 
+Outcome: Do_cultur_personal_preferences_affect_your_comfort 
+Outcome: Sensitive_to_air_quality_changes 
+Outcome: Sensitive_to_thermal_condition_changes 
+Outcome: Sensitive_to_noise_sound_changes 
+Outcome: Sensitive_to_light_level_changes 
+Outcome: Work_effectively_if_only_air_quality_is_not_optimal 
+Outcome: Work_effectively_if_only_thermal_comfort_is_not_optimal 
+Outcome: Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences 
+Outcome: Work_Effective_even_if_noise_sound_isnt_ideal 
+Outcome: How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor 
+Outcome: When_thermal_lighting_discomfort_combined_how_does_this_impact_work 
+Outcome: Performance_decrease_if_lighting_not_in_comfort_range 
+Outcome: Performance_decrease_if_thermal_conditions_not_in_comfort_range 
+Outcome: Performance_decrease_if_air_quality_is_poor 
+Outcome: Performance_decrease_if_excessive_noise_or_complete_silence 
+Outcome: Do_air_quality_changes_directly_impact_productivity 
+Outcome: Do_thermal_changes_directly_impact_productivity 
+Outcome: Do_noise_changes_directly_impact_productivity 
+Outcome: Do_lighting_changes_directly_impact_productivity 
+Outcome: IEQ_improvement_boosts_performance 
+Outcome: Informed_about_IEQ_parameters 
+Outcome: If_yes_how_much_does_it_affect_work 
+
+T14 Ordinal logistic regression - SUMMARY
+=========================================
+ Dataset What_It_Tests                                                                                N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                      Significant_Means                               
+ Ranked  Likelihood-ratio test of each single predictor on each ranked item (proportional-odds model)   668        327               172                 49                25.7                McFadden R2        0.0121            0.3197         Negligible              Work effectively if only thermal comfor… (R2 = 0.320) Predictor is associated with the ordinal outcome
+ Ranked  Global likelihood-ratio test of the multivariable model (screened numeric items)                22         21                21               95.5                95.5                McFadden R2        0.251             0.3916         Medium                  Do thermal changes directly impact prod… (R2 = 0.392) Model fits better than thresholds only          
+ Ranked  Global likelihood-ratio test of the multivariable model (items + demographics)                   2          2                 2                100                 100                McFadden R2        0.2318            0.3048         Medium                  Work Effective even if noise sound isnt… (R2 = 0.305) Model fits better than thresholds only          
+
+Headline metrics
+================
+ Metric                                                                 Value                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ Models fitted                                                          692                                                                                                                                                                                                                                                                                                                                                                                                                                              
+ Models that failed                                                     20                                                                                                                                                                                                                                                                                                                                                                                                                                               
+ Numeric predictors dropped (|gamma| > .7)                              Sensitive_to_light_level_changes; Work_effectively_if_only_thermal_comfort_is_not_optimal; Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences; Work_Effective_even_if_noise_sound_isnt_ideal; When_thermal_lighting_discomfort_combined_how_does_this_impact_work; Do_thermal_changes_directly_impact_productivity; Do_lighting_changes_directly_impact_productivity; Do_noise_changes_directly_impact_productivity
+ Multivariable models with < 10 observations per slope                  2                                                                                                                                                                                                                                                                                                                                                                                                                                                
+ Brant test available                                                   TRUE                                                                                                                                                                                                                                                                                                                                                                                                                                             
+ Multivariable models violating proportional odds (Brant omnibus p<.05) 6                                                                                                                                                                                                                                                                                                                                                                                                                                                
+ Note                                                                   Reference level of every categorical predictor is its largest group. The items + demographics model is heavily over-parameterised; treat it as exploratory.                                                                                                                                                                                                                                                                                      
+
+Figure pages written: 24 
+[01:58:11] T14 OK in 64.6 s | tables: 6 | figure pages: 24
+[01:58:11] ===== T15  Stratified regression =====
+
+*** ERROR in T15: 'by' must specify uniquely valid columns
+Call stack (innermost last):
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   merge(het, skipped, by = c("Outcome", "Stratifier"), all.x = TRUE)
+   merge.default(het, skipped, by = c("Outcome", "Stratifier"), all.x = TRUE)
+   merge(as.data.frame(x), as.data.frame(y), ...)
+   merge.data.frame(as.data.frame(x), as.data.frame(y), ...)
+   fix.by(by.x, x)
+   stop(ngettext(sum(bad), "'by' must specify a uniquely valid column", "'by' must specify uniquely valid columns
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))
+[01:58:13] T15 FAILED in 2 s | tables: 1 | figure pages: 0 | 'by' must specify uniquely valid columns
+[01:58:13] ===== T16  Response surface methodology =====
+
+*** ERROR in T16: n < m
+Call stack (innermost last):
+   eval(ei, envir)
+   run_test("T16", "Response surface methodology", test_T16)
+   tryCatch(withCallingHandlers(fn(ctx), warning = function(w) {
+   tryCatchList(expr, classes, parentenv, handlers)
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   utils::combn(elig, 2, simplify = FALSE)
+   stop("n < m", domain = NA)
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))
+[01:58:15] T16 FAILED in 1.9 s | tables: 0 | figure pages: 0 | n < m
+[01:58:15] ===== T17  K-means cluster analysis =====
+
+*** ERROR in T17: number of cluster centres must lie between 1 and nrow(x)
+Call stack (innermost last):
+   tryCatchList(expr, classes, parentenv, handlers)
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   vapply(seq_len(k_max), function(ki) stats::kmeans(X, centers = ki, nstart = 25, iter.max = 50)$tot.withinss, 
+   FUN(X[[i]], ...)
+   stats::kmeans(X, centers = ki, nstart = 25, iter.max = 50)
+   do_one(nmeth)
+   stop("number of cluster centres must lie between 1 and nrow(x)", call. = FALSE)
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))
+[01:58:16] T17 FAILED in 1.2 s | tables: 0 | figure pages: 0 | number of cluster centres must lie between 1 and nrow(x)
+[01:58:16] ===== T18  Mediation lavaan demographic X =====
+Mediation models: 153 | bootstrap draws each: 500 | worker processes: 6 
+
+T18 Mediation lavaan demographic X - SUMMARY
+============================================
+ Dataset    What_It_Tests                                                                               N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric                  Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                            Significant_Means                                                                   
+ Continuous Indirect effect (demographic -> mediator -> outcome), bootstrap CI (raw) / z-test with Holm   297         46                 1               15.5                 0.3                Indirect effect a*b (z-score units) 0.5497            2.918          NA                      Weight -> performance decre… -> productivity (Weight: 71-85 kg, ind = 2.92) Bootstrap 95% CI of a*b excludes 0 (raw); Holm column uses the lavaan z-test p-value
+
+Headline metrics
+================
+ Metric                                                  Value                                                                                                                                  
+ Mediation models                                        153                                                                                                                                    
+ Contrast-level indirect effects                         297                                                                                                                                    
+ Models that failed                                      0                                                                                                                                      
+ Contrasts involving a group with n < 5                  297                                                                                                                                    
+ Significant indirect effects that involve a small group 46                                                                                                                                     
+ Fits that fell back to ML standard errors               0                                                                                                                                      
+ Note                                                    Mediation with a demographic X is statistical, not causal. Sparse categories make bootstrap intervals unstable; check Small_Group_Flag.
+
+Figure pages written: 3 
+[02:05:48] T18 OK in 451.7 s | tables: 5 | figure pages: 3
+[02:05:48] ===== T19  Mediation numeric X bootstrap =====
+Mediation models: 24 | bootstrap draws each: 1000 
+
+*** ERROR in T19: numbers of columns of arguments do not match
+Call stack (innermost last):
+   tryCatch(withCallingHandlers(fn(ctx), warning = function(w) {
+   tryCatchList(expr, classes, parentenv, handlers)
+   tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   doTryCatch(return(expr), name, parentenv, handler)
+   withCallingHandlers(fn(ctx), warning = function(w) {
+   fn(ctx)
+   do.call(rbind, run_jobs(nrow(jobs), worker))
+   (function (..., deparse.level = 1) 
+   rbind(deparse.level, ...)
+   stop("numbers of columns of arguments do not match")
+   .handleSimpleError(function (e) 
+   h(simpleError(msg, call))
+[02:06:06] T19 FAILED in 18 s | tables: 0 | figure pages: 0 | numbers of columns of arguments do not match
+[02:06:06] ===== T20  Moderation interaction =====
+
+T20 Moderation interaction - SUMMARY
+====================================
+ Dataset    What_It_Tests                                                                                   N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric     Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                            Significant_Means                                     
+ Continuous Predictor x moderator interaction (nested F-test) for every outcome x IEQ predictor x moderator    88          4             0                    4.5               0                    Delta R2 (interaction) 0.0228            0.6533         Small                   Sensitivity ~ performance decrease … x Actively adjust envir… (dR2 = 0.653) Slope of the predictor differs across moderator levels
+
+Headline metrics
+================
+ Metric                                      Value                                                                                            
+ Interaction models                          88                                                                                               
+ Models with a moderator group of n < 5      88                                                                                               
+ Significant (raw) models with a small group 4                                                                                                
+ Note                                        Omnibus F replaces the original per-dummy p-values (one test per model instead of one per dummy).
+
+Figure pages written: 5 
+[02:06:19] T20 OK in 13.3 s | tables: 4 | figure pages: 5
+[02:06:19] ===== T21  Sensitivity robustness analysis =====
+
+T21 Sensitivity robustness analysis - SUMMARY
+=============================================
+ Dataset    What_It_Tests                                                                                                    N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric           Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                     Significant_Means                                       
+ Continuous Does any alternative scenario (outlier removal / missing-data method) change a predictor's sign or significance?     9          3             NA                  33.3               NA                   |Delta R2| vs original model 0                 0.1969         Negligible              Sensitivity: Outliers of Combined Effect of Air ther… (dR2 = -0.197) Conclusion changed (sign or p<.05 status of a predictor)
+ Continuous Regression assumption checks (normality of residuals, homoscedasticity)                                              6          1             NA                  16.7               NA                   NA                           NA                NA             NA                      NA                                                                   Assumption violated (p < .05)                           
+
+Headline metrics
+================
+ Metric                                     Value                                                                                                                        
+ Outcomes                                   productivity; Work_effectively; Sensitivity                                                                                  
+ Scenarios compared with the original model 9                                                                                                                            
+ Scenarios that changed a conclusion        3                                                                                                                            
+ Assumption checks violated                 1 of 6                                                                                                                       
+ Missing values in the analysed variables   0                                                                                                                            
+ Note                                       With no missing values in the analysed variables, listwise deletion and mean imputation reproduce the original model exactly.
+
+Figure pages written: 9 
+[02:06:28] T21 OK in 8.8 s | tables: 6 | figure pages: 9
+[02:06:28] ===== T22  Thematic analysis =====
+Continuous variables: productivity, Work_effectively, performance_decrease_under_thermal_and_Air, Sensitivity, performance_decrease_under_noise_and_light, Combined_Effect_of_Air_thermal_noise_light 
+Ordinal variables   : Do_cultur_personal_preferences_affect_your_comfort, Sensitive_to_air_quality_changes, Sensitive_to_thermal_condition_changes, Sensitive_to_noise_sound_changes, Sensitive_to_light_level_changes, Work_effectively_if_only_air_quality_is_not_optimal, Work_effectively_if_only_thermal_comfort_is_not_optimal, Work_Effictive_if_high_low_lighting_levels_not_optimal_despite_other_differences, Work_Effective_even_if_noise_sound_isnt_ideal, How_does_poor_air_quality_noise_impact_work_compared_to_a_single_factor, When_thermal_lighting_discomfort_combined_how_does_this_impact_work, Performance_decrease_if_lighting_not_in_comfort_range, Performance_decrease_if_thermal_conditions_not_in_comfort_range, Performance_decrease_if_air_quality_is_poor, Performance_decrease_if_excessive_noise_or_complete_silence, Do_air_quality_changes_directly_impact_productivity, Do_thermal_changes_directly_impact_productivity, Do_noise_changes_directly_impact_productivity, Do_lighting_changes_directly_impact_productivity, IEQ_improvement_boosts_performance, Informed_about_IEQ_parameters, If_yes_how_much_does_it_affect_work 
+
+T22 Thematic analysis - SUMMARY
+===============================
+ Dataset    What_It_Tests                                                                                           N_Analyses N_Significant_Raw N_Significant_Holm Pct_Significant_Raw Pct_Significant_Holm Effect_Size_Metric                      Median_Abs_Effect Max_Abs_Effect Median_Effect_Magnitude Strongest_Result                                                                                    Significant_Means                                                   
+ Continuous Suitability for factor analysis (Bartlett) and agreement between EFA themes and variable clusters (ARI)     1          1             NA                   100               NA                   Adjusted Rand Index (EFA vs clustering) 0                 0              NA                      1 theme(s), NA% cumulative variance, KMO = 0.58 (Miserable), EFA-cluster agreement 100% (ARI 0.00)  Bartlett's test of sphericity rejects an identity correlation matrix
+ Ranked     Suitability for factor analysis (Bartlett) and agreement between EFA themes and variable clusters (ARI)     1          1             NA                   100               NA                   Adjusted Rand Index (EFA vs clustering) 0.8972            0.8972         NA                      5 theme(s), 66% cumulative variance, KMO = 0.80 (Meritorious), EFA-cluster agreement 95% (ARI 0.90) Bartlett's test of sphericity rejects an identity correlation matrix
+
+Headline metrics
+================
+ Metric                         Value                                                                                                                                       
+ Continuous variables           6                                                                                                                                           
+ Ordinal variables              22                                                                                                                                          
+ Datasets analysed successfully Continuous + Ranked                                                                                                                         
+ Note                           Themes are exploratory; cross-validation (ARI) shows how stable the EFA grouping is against an independent clustering of the same variables.
+
+Figure pages written: 7 
+
+---- FIGURE ERRORS ----
+  k must be between 2 and 5
+[02:07:19] T22 OK in 51.3 s | tables: 10 | figure pages: 7
+[02:07:20] ===== 00  Master summary and cross-test comparison =====
+[02:07:33] Merged 18 figure PDFs -> All_Figures_Combined.pdf (exit 0)
+[02:07:33] ==================================================================
+[02:07:33] DONE. Tests OK: 17 / 22   FAILED: T05, T15, T16, T17, T19
+[02:07:35] Results folder: /home/meqdad/Dropbox/Code packages/Research result-Sreejt-Meqdad/Analysis/analysis with sreajeth/SecondDataSet/result

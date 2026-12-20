@@ -1,0 +1,114 @@
+lavaan 0.6-21 ended normally after 45 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        29
+
+  Number of observations                           364
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               315.553     278.531
+  Degrees of freedom                                62          62
+  P-value (Chi-square)                           0.000       0.000
+  Scaling correction factor                                  1.133
+    Yuan-Bentler correction (Mplus variant)                       
+
+Model Test Baseline Model:
+
+  Test statistic                              1088.819     889.068
+  Degrees of freedom                                78          78
+  P-value                                        0.000       0.000
+  Scaling correction factor                                  1.225
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.749       0.733
+  Tucker-Lewis Index (TLI)                       0.684       0.664
+                                                                  
+  Robust Comparative Fit Index (CFI)                         0.753
+  Robust Tucker-Lewis Index (TLI)                            0.689
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)              -6786.148   -6786.148
+  Scaling correction factor                                  1.262
+      for the MLR correction                                      
+  Loglikelihood unrestricted model (H1)      -6628.372   -6628.372
+  Scaling correction factor                                  1.174
+      for the MLR correction                                      
+                                                                  
+  Akaike (AIC)                               13630.297   13630.297
+  Bayesian (BIC)                             13743.314   13743.314
+  Sample-size adjusted Bayesian (SABIC)      13651.310   13651.310
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.106       0.098
+  90 Percent confidence interval - lower         0.095       0.087
+  90 Percent confidence interval - upper         0.118       0.109
+  P-value H_0: RMSEA <= 0.050                    0.000       0.000
+  P-value H_0: RMSEA >= 0.080                    1.000       0.996
+                                                                  
+  Robust RMSEA                                               0.104
+  90 Percent confidence interval - lower                     0.092
+  90 Percent confidence interval - upper                     0.117
+  P-value H_0: Robust RMSEA <= 0.050                         0.000
+  P-value H_0: Robust RMSEA >= 0.080                         0.999
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.075       0.075
+
+Parameter Estimates:
+
+  Standard errors                             Sandwich
+  Information bread                           Observed
+  Observed information based on                Hessian
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  Sensitivity =~                                                        
+    SEN_AQ            1.000                               0.643    0.627
+    SEN_TC            1.037    0.076   13.683    0.000    0.667    0.702
+    SEN_SQ            1.085    0.222    4.893    0.000    0.698    0.721
+    SEN_LQ            1.051    0.209    5.029    0.000    0.676    0.658
+  Performance =~                                                        
+    PER_AQ            1.000                               0.661    0.544
+    PER_TC            1.117    0.140    7.971    0.000    0.738    0.585
+    PER_LQ            1.099    0.364    3.017    0.003    0.727    0.613
+    PER_SQ            0.958    0.321    2.981    0.003    0.633    0.537
+  Effect =~                                                             
+    EFF_LQ            1.000                               0.420    0.363
+    EFF_SQ            1.235    0.191    6.449    0.000    0.519    0.438
+    EFF_AQ            1.632    0.417    3.912    0.000    0.686    0.635
+    EFF_TC            1.128    0.341    3.306    0.001    0.474    0.438
+    EFF_OTHER         1.712    0.387    4.418    0.000    0.719    0.680
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  Sensitivity ~~                                                        
+    Performance      -0.046    0.039   -1.176    0.240   -0.109   -0.109
+    Effect            0.090    0.025    3.540    0.000    0.333    0.333
+  Performance ~~                                                        
+    Effect           -0.066    0.031   -2.175    0.030   -0.239   -0.239
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+   .SEN_AQ            0.639    0.097    6.595    0.000    0.639    0.607
+   .SEN_TC            0.459    0.092    4.965    0.000    0.459    0.507
+   .SEN_SQ            0.450    0.093    4.823    0.000    0.450    0.480
+   .SEN_LQ            0.598    0.089    6.716    0.000    0.598    0.567
+   .PER_AQ            1.042    0.167    6.240    0.000    1.042    0.704
+   .PER_TC            1.049    0.181    5.786    0.000    1.049    0.658
+   .PER_LQ            0.877    0.169    5.187    0.000    0.877    0.624
+   .PER_SQ            0.988    0.146    6.773    0.000    0.988    0.711
+   .EFF_LQ            1.160    0.088   13.246    0.000    1.160    0.868
+   .EFF_SQ            1.132    0.097   11.636    0.000    1.132    0.808
+   .EFF_AQ            0.696    0.086    8.128    0.000    0.696    0.597
+   .EFF_TC            0.947    0.094   10.086    0.000    0.947    0.808
+   .EFF_OTHER         0.602    0.083    7.285    0.000    0.602    0.538
+    Sensitivity       0.414    0.103    4.000    0.000    1.000    1.000
+    Performance       0.437    0.168    2.600    0.009    1.000    1.000
+    Effect            0.177    0.071    2.495    0.013    1.000    1.000
+

@@ -1,0 +1,64 @@
+"Var1","Var2","Freq"
+"Australia","Active-work",-0.307254933899513
+"East Europ","Active-work",-0.349652335313364
+"GCC","Active-work",1.2669928443231
+"Mediterranean","Active-work",-1.20326552627471
+"North America","Active-work",0.490688571406149
+"Oceania","Active-work",-1.06436231278035
+"Sudan","Active-work",-0.307254933899513
+"Sweden","Active-work",-1.33929320677225
+"Yemen","Active-work",-0.307254933899513
+"Australia","House Wife",-0.167248402001418
+"East Europ","House Wife",-0.647750275631296
+"GCC","House Wife",-2.57458202826709
+"Mediterranean","House Wife",5.03160992074735
+"North America","House Wife",-0.647750275631296
+"Oceania","House Wife",-0.579365459502321
+"Sudan","House Wife",-0.167248402001418
+"Sweden","House Wife",-0.729018882792847
+"Yemen","House Wife",-0.167248402001418
+"Australia","Lab-Work",-0.110624419717177
+"East Europ","Lab-Work",-0.428446535248488
+"GCC","Lab-Work",0.246166350408178
+"Mediterranean","Lab-Work",-0.559656103388522
+"North America","Lab-Work",1.90556697105756
+"Oceania","Lab-Work",-0.383214231015951
+"Sudan","Lab-Work",-0.110624419717177
+"Sweden","Lab-Work",-0.482200666235005
+"Yemen","Lab-Work",-0.110624419717177
+"Australia","More-Movement",-0.471198442302149
+"East Europ","More-Movement",-1.8249437197951
+"GCC","More-Movement",2.07861154512258
+"Mediterranean","More-Movement",-1.51879006963285
+"North America","More-Movement",-0.729019512212111
+"Oceania","More-Movement",-1.63227928502927
+"Sudan","More-Movement",1.65104966003509
+"Sweden","More-Movement",-2.05390639234885
+"Yemen","More-Movement",1.65104966003509
+"Australia","office-work",3.85784524977419
+"East Europ","office-work",3.29191531343443
+"GCC","office-work",-0.161921952188669
+"Mediterranean","office-work",-0.49584457565919
+"North America","office-work",0.114791197656319
+"Oceania","office-work",-0.844563030973244
+"Sudan","office-work",-0.243804346640004
+"Sweden","office-work",-1.06271850899974
+"Yemen","office-work",-0.243804346640004
+"Australia","Office-work",-0.753778361444409
+"East Europ","Office-work",-0.521594292588221
+"GCC","Office-work",-0.828989173737433
+"Mediterranean","Office-work",0.258083153678321
+"North America","Office-work",-0.17905475715715
+"Oceania","Office-work",1.98448527789496
+"Sudan","Office-work",-0.753778361444409
+"Sweden","Office-work",2.49708921455653
+"Yemen","Office-work",-0.753778361444409
+"Australia","outdoor-work",-0.125436301501064
+"East Europ","outdoor-work",5.68940658762821
+"GCC","outdoor-work",-2.3997377479094
+"Mediterranean","outdoor-work",1.85030378768534
+"North America","outdoor-work",1.57259372472709
+"Oceania","outdoor-work",-0.434524094626741
+"Sudan","outdoor-work",-0.125436301501064
+"Sweden","outdoor-work",-0.546764162094636
+"Yemen","outdoor-work",-0.125436301501064
